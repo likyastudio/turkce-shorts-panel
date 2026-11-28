@@ -23,6 +23,10 @@ on:
         description: 'Bekleyen kapak görsellerini (sync-covers) ve kota dahilinde bekleyen YT kuyruğunu (sync-youtube-all) paylaş'
         type: boolean
         default: false
+      cover_only:
+        description: 'Sadece kapağı (/api/covers/upload) güncelle ve YouTube Studio küçük resmini (thumbnails.set) yenile'
+        type: boolean
+        default: false
 
 jobs:
   push_to_panel:
@@ -47,6 +51,7 @@ jobs:
           SYNC_YT: ${{ inputs.sync_youtube_now }}
           YT_ONLY: ${{ inputs.youtube_only }}
           SYNC_PENDING: ${{ inputs.sync_pending_queue }}
+          COVER_ONLY: ${{ inputs.cover_only }}
         run: |
           python3 - <<'PY'
           import json, os, subprocess, sys
@@ -74,7 +79,23 @@ jobs:
           print_schedule_summary("BEFORE")
 
           slug = os.environ.get("TARGET_SLUG", "").strip()
-          if slug:
+          cover_only = os.environ.get("COVER_ONLY", "false").lower() == "true"
+          if slug and cover_only:
+              cov_path = Path(f"files/{slug}/out/cover.jpg")
+              if not cov_path.is_file():
+                  sys.exit(f"ERROR: cover file not found: {cov_path}")
+              print(f"\n[COVER ONLY] Uploading {cov_path} -> /api/covers/upload (key={slug})...")
+              with cov_path.open("rb") as f:
+                  r_cov = requests.post(
+                      f"{API_URL}/api/covers/upload",
+                      headers=HDR,
+                      data={"key": slug},
+                      files={"file": (cov_path.name, f, "image/jpeg")},
+                      timeout=180,
+                  )
+              r_cov.raise_for_status()
+              print("  ✓ COVER UPDATED:", json.dumps(r_cov.json(), ensure_ascii=False))
+          elif slug:
               videos = json.loads(Path("videos.json").read_text(encoding="utf-8"))
               item = next((v for v in videos if v.get("slug") == slug), None)
               if not item:

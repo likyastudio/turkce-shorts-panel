@@ -673,6 +673,7 @@ const copyStore = {};
 const styleChoice = {};
 const customPrompts = {};
 const coverVersions = {};
+const coverTextPos = {};
 
 const BRANDS_LIST = [
   { id: 'akilalmaz',    label: 'AKILALMAZ',     icon: '⚡', handles: '@akilalmaz' },
@@ -700,10 +701,99 @@ const COVER_STYLES = [
 const _cleanTopicText = (s, maxLen = 140) =>
   String(s || '').replace(/#[^\s#]+/g, '').replace(/\s+/g, ' ').trim().slice(0, maxLen);
 
+const _stripEmojis = s =>
+  String(s || '').replace(/[\p{Extended_Pictographic}\uFE0F\u200D]/gu, '').replace(/\s+/g, ' ').trim();
+
+const _trUpper = s => String(s || '').toLocaleUpperCase('tr-TR');
+
+function stripNoTextDirectives(prompt) {
+  return String(prompt || '')
+    .replace(/,?\s*\b(strictly\s+)?(no|without|zero)\s+(text|words|letters|typography|captions)(\s+baked\s+into\s+(the\s+)?image|\s+in\s+(the\s+)?image|\s+on\s+(the\s+)?image)?\b\.?/gi, '')
+    .replace(/,?\s*\btext-free\b\.?/gi, '')
+    .replace(/\s+,/g, ',')
+    .replace(/,\s*,+/g, ',')
+    .replace(/\s{2,}/g, ' ')
+    .replace(/[\s,]+$/, '')
+    .trim();
+}
+
+function buildViralCoverHeadlines(title, brand = 'akilalmaz', desc = '') {
+  // Grounded in viral-hooks (2-4 concrete words, front-load numbers/stakes, zero emojis) & on-screen-text spec
+  const raw = _stripEmojis(_cleanTopicText(title, 120))
+    .replace(/^video\s*\d+\s*[-—:]\s*/i, '')
+    .replace(/\([^)]*\)/g, ' ')
+    .replace(/[|•·]+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  const words = raw.split(/\s+/).filter(Boolean);
+  const trailStop = /^(en|ve|ile|bir|bu|şu|o|da|de|için|gibi|ama|fakat|ya|mı|mi|mu|mü|\d+)$/i;
+  const trimTrail = arr => {
+    const out = arr.slice();
+    while (out.length > 1 && trailStop.test(out[out.length - 1].replace(/[,;:\-!?]+$/, ''))) out.pop();
+    return out;
+  };
+
+  // 1. Primary punchy hook (2-4 concrete words, preserving compound numbers like "12 bin yıllık" / "3 katlı")
+  let slice = [];
+  if (words.length <= 4) {
+    slice = words.slice();
+  } else {
+    const numIdx = words.findIndex(w => /\d/.test(w));
+    if (numIdx > 0 && numIdx <= 3) {
+      let end = numIdx + 2;
+      if (/^(bin|milyon|milyar|yüz)$/i.test(words[numIdx + 1] || '') && words[numIdx + 2]) end = numIdx + 3;
+      if (end > 4) {
+        slice = words.slice(Math.max(0, end - 4), end);
+      } else {
+        slice = words.slice(0, end);
+      }
+    } else {
+      slice = words.slice(0, 4);
+    }
+  }
+  slice = trimTrail(slice);
+  let primary = _trUpper(slice.join(' ').replace(/[,;:\-]+$/, '').trim());
+  if (primary && !/[!?]$/.test(primary) && primary.length <= 26) primary += '!';
+
+  // 2. Clean 1-2 word topic anchor + curiosity gap (Kallaway / Investigator)
+  const coreWords = trimTrail(words.slice(0, 2));
+  const core = _trUpper(coreWords.join(' ').replace(/[,;:\-!?]+$/, '').trim());
+  const curiosityByBrand = {
+    kadimanadolu: core ? `${core}: GİZLİ SIR!` : '12 BİN YILLIK SIR!',
+    foodballstv:  core ? `${core}: EFSANE TEST!` : 'BUNA DAYANILMAZ!',
+    likyastudios: core ? `${core}: PERDE ARKASI` : 'BÜYÜK FİNAL!',
+    akilalmaz:    core ? `${core}: GERÇEK Mİ?!` : 'BU GERÇEK Mİ?!',
+  };
+
+  // 3. Contrarian / stake punch (Hormozi / Kallaway Contrarian)
+  const numMatch = (raw + ' ' + _cleanTopicText(desc, 140)).match(/\b(\d{1,4}(?:\s+(?:bin|milyon|milyar))?\s+(?:yıl|dakika|dk|gün|kez|saat))\b/i);
+  const contrarianByBrand = {
+    kadimanadolu: numMatch ? `${_trUpper(numMatch[1])} SAKLANDI!` : 'TARİHİ DEĞİŞTİREN SIR!',
+    foodballstv:  '10 ÜZERİNDEN KAÇ?!',
+    likyastudios: 'KİMSE BUNU BEKLEMEDİ!',
+    akilalmaz:    numMatch ? `${_trUpper(numMatch[1])} SÜRDÜ!` : 'İMKÂNSIZ AMA GERÇEK!',
+  };
+
+  const out = [
+    { tag: '🎯 Ana Kanca', text: primary || 'BUNU KİMSE BİLMİYOR!' },
+    { tag: '❓ Merak',     text: curiosityByBrand[brand] || curiosityByBrand.akilalmaz },
+    { tag: '⚡ Şok',       text: contrarianByBrand[brand] || contrarianByBrand.akilalmaz },
+  ];
+  const seen = new Set();
+  return out.filter(x => {
+    const k = x.text.trim();
+    if (!k || seen.has(k)) return false;
+    seen.add(k);
+    return true;
+  });
+}
+
 const BRAND_COVER_CONFIG = {
   akilalmaz: {
-    tagline: 'Absürt tarih & gerçek hikâyeler · Yüksek kontrastlı 2D/3D çizgi kapak',
+    tagline: 'Absürt tarih & gerçek hikâyeler · Yüksek kontrastlı 2D/3D çizgi kapak + kalın sarı/beyaz tipografi',
     defaultStyle: 'akilalmaz_toon',
+    typographyPrompt: 'ultra-bold extra-heavy 800+ uppercase golden-yellow and crisp white 3D cartoon comic display lettering with thick dark purple-black ink outline (#1b141c) and strong punchy drop shadow',
+    canvasStyle: { fontFamily: '"Inter Tight", Impact, sans-serif', weight: '800', fill1: '#FFFFFF', fill2: '#FFD23F', stroke: '#1B141C', shadow: 'rgba(15,10,20,0.88)', accent: '#ED6F5C', italic: false },
     styles: [
       { id: 'akilalmaz_toon', label: '⚡ AKILALMAZ Çizgi', suffix: ', stylized painted 3D toon world with bold 2D inked cartoon character, thick dark purple-black outlines, expressive shocked eyes, vivid teal-coral-gold viral Shorts contrast' },
       { id: 'comic',          label: 'Çizgi Roman',        suffix: ', vibrant editorial comic-book illustration, crisp ink outlines, halftone shadows, dramatic studio contrast' },
@@ -714,12 +804,14 @@ const BRAND_COVER_CONFIG = {
     buildPrompt: (title, desc) => {
       const topic = _cleanTopicText(title, 110) || 'absurd real historical event';
       const ctx = _cleanTopicText(desc, 160);
-      return `Vertical 9:16 viral YouTube Shorts cover illustration depicting the unbelievable real story: "${topic}".${ctx ? ' Scene context: ' + ctx + '.' : ''} Expressive cartoon focal character in dynamic foreground action, punchy high-contrast lighting, vivid colors, clean vertical composition with breathing room at top and bottom, no text baked into image.`;
+      return `Vertical 9:16 click-to-unpause viral YouTube Shorts cover illustration depicting the peak dramatic mid-action moment of: "${topic}".${ctx ? ' Scene context: ' + ctx + '.' : ''} Expressive cartoon focal character in dynamic foreground action, punchy high-contrast lighting, vivid colors, clean composition with clear upper safe-zone breathing room for bold thumbnail typography.`;
     },
   },
   kadimanadolu: {
-    tagline: 'Anadolu tarihi, arkeoloji & mitoloji · Altın saat epik belgesel estetiği',
+    tagline: 'Anadolu tarihi, arkeoloji & mitoloji · Altın saat epik belgesel + antik altın afiş başlığı',
     defaultStyle: 'kadim_epic',
+    typographyPrompt: 'monumental cinematic antique-gold and warm ivory bold display serif movie-poster lettering with subtle carved stone bevel, dark obsidian outline, and rich dramatic shadow',
+    canvasStyle: { fontFamily: '"Playfair Display", Georgia, serif', weight: '700', fill1: '#FFF5DC', fill2: '#F3C969', stroke: '#18120B', shadow: 'rgba(10,7,4,0.92)', accent: '#D49A3A', italic: false },
     styles: [
       { id: 'kadim_epic',   label: '🏛️ Kadim Epik',     suffix: ', epic ancient Anatolian historical cinema illustration, golden-hour sunbeams over carved limestone ruins, antique gold and terracotta palette, museum-grade documentary atmosphere, volumetric dust motes' },
       { id: 'kadim_fresco', label: 'Fresk & Mozaik',      suffix: ', richly textured ancient Anatolian fresco and stone relief artwork, weathered gold-leaf accents, dramatic warm torchlight chiaroscuro' },
@@ -730,12 +822,14 @@ const BRAND_COVER_CONFIG = {
     buildPrompt: (title, desc) => {
       const topic = _cleanTopicText(title, 110) || 'ancient Anatolian mystery';
       const ctx = _cleanTopicText(desc, 160);
-      return `Vertical 9:16 epic historical editorial illustration for Kadim Anadolu about: "${topic}".${ctx ? ' Historical context: ' + ctx + '.' : ''} Monumental ancient Anatolian ruins, carved stone reliefs, dramatic sunset light rays, warm terracotta, obsidian and antique gold color grading, cinematic depth, clean vertical framing, no text baked into image.`;
+      return `Vertical 9:16 click-to-unpause epic historical cinema poster illustration for Kadim Anadolu depicting: "${topic}".${ctx ? ' Historical context: ' + ctx + '.' : ''} Monumental ancient Anatolian ruins, carved stone reliefs, dramatic sunset light rays, warm terracotta, obsidian and antique gold color grading, cinematic depth, clean upper safe-zone breathing room for title typography.`;
     },
   },
   likyastudios: {
-    tagline: 'Stüdyo & sinematik yapım · Anamorfik prestige film afişi & editoryal ton',
+    tagline: 'Stüdyo & sinematik yapım · Anamorfik prestige film afişi + editoryal beyaz-mercan tipografi',
     defaultStyle: 'likya_cinema',
+    typographyPrompt: 'prestige cinema poster extra-bold geometric sans-serif crisp warm-white display lettering with subtle coral-gold accent line and deep obsidian drop shadow',
+    canvasStyle: { fontFamily: '"Inter Tight", sans-serif', weight: '800', fill1: '#FFFAF0', fill2: '#F08E7C', stroke: '#11100D', shadow: 'rgba(10,10,12,0.9)', accent: '#ED6F5C', italic: false },
     styles: [
       { id: 'likya_cinema',    label: '🎬 Likya Sinematik', suffix: ', high-craft anamorphic cinema still, dramatic rim lighting, luxury studio art direction, rich filmic shadows with warm coral and amber key light, shallow depth of field' },
       { id: 'likya_noir',      label: 'Stüdyo Noir',        suffix: ', moody neo-noir architectural studio lighting, high-contrast obsidian shadows, sharp silver and gold specular highlights, prestige movie poster aesthetic' },
@@ -746,12 +840,14 @@ const BRAND_COVER_CONFIG = {
     buildPrompt: (title, desc) => {
       const topic = _cleanTopicText(title, 110) || 'cinematic studio story';
       const ctx = _cleanTopicText(desc, 160);
-      return `Vertical 9:16 prestige cinema poster visual for Likya Studios illustrating: "${topic}".${ctx ? ' Creative direction: ' + ctx + '.' : ''} Iconic dramatic focal subject, anamorphic studio lighting, rich atmospheric depth, warm ivory, obsidian and coral-gold accents, clean vertical framing, no text baked into image.`;
+      return `Vertical 9:16 click-to-unpause prestige cinema poster visual for Likya Studios capturing the peak dramatic frame of: "${topic}".${ctx ? ' Creative direction: ' + ctx + '.' : ''} Iconic focal subject, anamorphic studio lighting, rich atmospheric depth, warm ivory, obsidian and coral-gold accents, clean upper safe-zone breathing room for bold typography.`;
     },
   },
   foodballstv: {
-    tagline: 'Gastronomi & eğlenceli maskotlar · İştah açıcı parlak 3D Pop stüdyo',
+    tagline: 'Gastronomi & eğlenceli maskotlar · Parlak 3D Pop + iştah açıcı sarı-kırmızı kalın başlık',
     defaultStyle: 'foodballs_3d',
+    typographyPrompt: 'ultra-bold chunky glossy 3D pop-art bright yellow and white display lettering with thick dark espresso-crimson outline and energetic appetizing drop shadow',
+    canvasStyle: { fontFamily: '"Inter Tight", Impact, sans-serif', weight: '800', fill1: '#FFE047', fill2: '#FFFFFF', stroke: '#4A0F0A', shadow: 'rgba(30,6,4,0.9)', accent: '#FF5733', italic: false },
     styles: [
       { id: 'foodballs_3d',     label: '🍔 FoodBalls 3D Pop', suffix: ', ultra-appetizing Pixar-grade 3D glossy food mascot and gourmet close-up, playful dynamic sauce splash, crispy golden highlights, vibrant pop-art studio backdrop, juicy rim light' },
       { id: 'foodballs_street', label: 'Sokak Lezzeti',       suffix: ', mouth-watering commercial food photography with dynamic sizzling steam, melted cheese pull, dramatic warm neon street-food bokeh, ultra-sharp macro texture' },
@@ -762,7 +858,7 @@ const BRAND_COVER_CONFIG = {
     buildPrompt: (title, desc) => {
       const topic = _cleanTopicText(title, 110) || 'playful gourmet food character';
       const ctx = _cleanTopicText(desc, 160);
-      return `Vertical 9:16 ultra-appetizing playful 3D food entertainment Shorts cover for FoodBallsTV featuring: "${topic}".${ctx ? ' Scene details: ' + ctx + '.' : ''} Glossy crispy textures, rising steam, expressive fun character energy, vibrant warm orange-gold-red studio pop lighting, clean vertical composition, no text baked into image.`;
+      return `Vertical 9:16 click-to-unpause ultra-appetizing playful 3D food entertainment Shorts cover for FoodBallsTV showcasing: "${topic}".${ctx ? ' Scene details: ' + ctx + '.' : ''} Glossy crispy textures, rising steam, expressive fun character energy, vibrant warm orange-gold-red studio pop lighting, clean upper safe-zone breathing room for punchy display typography.`;
     },
   },
 };
@@ -819,8 +915,11 @@ const getCfg = () => ({ apiUrl: API_BASE, session: localStorage.getItem('likya_s
 localStorage.removeItem('likya_api_key');
 if (!IS_LOCAL) localStorage.removeItem('likya_api_url');
 
-const getCoverHeadline = key => localStorage.getItem('likya_cov_hl_' + key) || '';
-const setCoverHeadline = (key, val) => localStorage.setItem('likya_cov_hl_' + key, val || '');
+const getCoverHeadline = (key, fallbackDefault = '') => {
+  const saved = localStorage.getItem('likya_cov_hl_' + key);
+  return saved !== null ? saved : (fallbackDefault || '');
+};
+const setCoverHeadline = (key, val) => localStorage.setItem('likya_cov_hl_' + key, val ?? '');
 
 function toast(msg, type = 'info') {
   const root = document.getElementById('toast-root');
@@ -979,6 +1078,16 @@ document.addEventListener('input', e => { if (e.target.maxLength > 0) showCount(
 
 function setCoverStyle(key, styleId) { styleChoice[key] = styleId; renderAll(false); }
 function resetCoverPrompt(key) { delete customPrompts[key]; renderAll(false); }
+function setCoverTextPos(key, pos, modalPostId = null) {
+  coverTextPos[key] = pos;
+  if (modalPostId) { openScheduleCoverModal(modalPostId); return; }
+  renderAll(false);
+}
+function pickCoverHeadlineChip(key, text, inputId) {
+  setCoverHeadline(key, text);
+  const el = document.getElementById(inputId);
+  if (el) el.value = text;
+}
 
 function coverWorkbenchHtml(key, heading, defaultPrompt, aspectRatio = '9:16', helperNote = '', opts = {}) {
   const brand = opts.brand || 'akilalmaz';
@@ -990,12 +1099,19 @@ function coverWorkbenchHtml(key, heading, defaultPrompt, aspectRatio = '9:16', h
     ? chosenStyle
     : (styles.some(s => s.id === fallbackStyle) ? fallbackStyle : (styles[0]?.id || 'default'));
 
+  const isBrandAsset = key === 'brand_logo' || key === 'brand_banner';
+  const topicTitle = opts.topicTitle || schedPost?.title || heading;
+  const topicDesc = opts.topicDesc || schedPost?.description || '';
+  const viralChips = isBrandAsset ? [] : buildViralCoverHeadlines(topicTitle, brand, topicDesc);
+  const autoDefaultHl = isBrandAsset ? '' : (viralChips[0]?.text || '');
+
   const isGen = isCoverGenerating(key);
   const url = getCoverUrl(key, schedPost?.cover_url || '');
   const domKey = safeCoverKey(key);
   const promptId = 'prompt_' + domKey;
   const hlId = 'hl_' + domKey;
-  const savedHl = getCoverHeadline(key);
+  const savedHl = getCoverHeadline(key, autoDefaultHl);
+  const textPos = coverTextPos[key] || 'top';
   const promptVal = (customPrompts[key] !== undefined) ? customPrompts[key] : (defaultPrompt || '');
   copyStore[promptId] = promptVal;
   const cfClass = aspectRatio === '9:16' ? 'cf-916' : aspectRatio === '1:1' ? 'cf-11' : 'cf-169';
@@ -1022,8 +1138,8 @@ function coverWorkbenchHtml(key, heading, defaultPrompt, aspectRatio = '9:16', h
           <b>📅 Yayın Planı Bağlantısı:</b> <span class="mono" style="color:var(--coral)">${esc(schedPost.label_tr || schedPost.scheduled_at)}</span>
           <div class="panel-sub" style="margin-top:2px">
             ${schedPost.yt_uploaded
-              ? 'YouTube Studio\'da planlı — yeni 9:16 kapak üretilince otomatik olarak cover_url + YouTube thumbnails.set (/api/schedule/sync-covers) güncellenir.'
-              : 'Yeni 9:16 kapak üretilince bu planlı kaydın cover_url alanına otomatik olarak bağlanır.'}
+              ? 'YouTube Studio\'da planlı — yeni kapak üretilince veya yazı basılınca otomatik olarak cover_url + YouTube thumbnails.set güncellenir.'
+              : 'Yeni kapak üretilince veya yazı basılınca bu planlı kaydın cover_url alanına otomatik bağlanır.'}
           </div>
         </div>
         ${schedPost.yt_uploaded
@@ -1034,10 +1150,16 @@ function coverWorkbenchHtml(key, heading, defaultPrompt, aspectRatio = '9:16', h
 
     <div class="fld">
       <label for="${hlId}">
-        <span>Kapak Üzeri / Görsel Başlığı</span>
-        <span class="hint">Video başlığından bağımsızdır · Boşsa yazısız üretilir</span>
+        <span>Kapak Üzeri Viral Başlık (2–4 Kelime)</span>
+        <span class="hint">Viral Hooks kuralı · Boş bırakırsan yazısız üretilir</span>
       </label>
-      <input id="${hlId}" type="text" placeholder="Örn: GÖRÜNMEZ SOYGUNCU? veya 12 BİN YILLIK SIR!" value="${esc(savedHl)}" oninput="setCoverHeadline('${jsKey}', this.value)">
+      <input id="${hlId}" type="text" placeholder="Örn: GÖRÜNMEZ SOYGUNCU! veya 12 BİN YILLIK SIR!" value="${esc(savedHl)}" oninput="setCoverHeadline('${jsKey}', this.value)">
+      ${viralChips.length ? `
+        <div class="style-pills" style="margin-top:6px">
+          ${viralChips.map(c => `<button type="button" class="style-pill" onclick="pickCoverHeadlineChip('${jsKey}', '${escJsAttr(c.text)}', '${escJsAttr(hlId)}')" title="Tek tıkla kapak başlığı yap">${esc(c.tag)}: ${esc(c.text)}</button>`).join('')}
+          <button type="button" class="style-pill" onclick="pickCoverHeadlineChip('${jsKey}', '', '${escJsAttr(hlId)}')" title="Yazısız üretmek için temizle">✕ Yazısız</button>
+        </div>
+      ` : ''}
     </div>
 
     <div class="fld">
@@ -1060,7 +1182,7 @@ function coverWorkbenchHtml(key, heading, defaultPrompt, aspectRatio = '9:16', h
 
     <div class="row">
       <button class="btn primary" ${isGen ? 'disabled' : ''} onclick="generateCover('${jsKey}', '${aspectRatio}', '${jsBrand}', '${escJsAttr(activeStyle)}')">
-        ${isGen ? '<span class="spinner"></span> Vertex AI üretiyor…' : (url ? '🔄 Yeniden Üret' : '✨ Görsel Kapağı Üret')}
+        ${isGen ? '<span class="spinner"></span> İşleniyor…' : (url ? (savedHl ? '🔄 Yeniden Üret (Yazılı)' : '🔄 Yeniden Üret') : '✨ Görsel Kapağı Üret')}
       </button>
       <label class="btn ink-btn" style="cursor:pointer;margin:0">
         📁 Kapak Ekle (JPG/PNG)
@@ -1075,6 +1197,26 @@ function coverWorkbenchHtml(key, heading, defaultPrompt, aspectRatio = '9:16', h
       ` : ''}
     </div>
 
+    ${url && !isBrandAsset ? `
+      <div class="block" style="margin:0">
+        <div class="block-head" style="margin-bottom:6px">
+          <span class="block-label">✍️ Mevcut Kapağa %100 Hatasız Türkçe Yazı Bas (Sıfır AI Maliyeti)</span>
+          <span class="badge b-ok">4:5 Güvenli Alan</span>
+        </div>
+        <div class="panel-sub" style="margin-bottom:8px">Yukarıdaki başlığı mevcut kapağın üstüne <b>Ç, Ğ, İ, Ö, Ş, Ü</b> sıfır harf hatasıyla, markaya özel kalın tipografiyle basıp doğrudan Stüdyo + YouTube'a kaydeder.</div>
+        <div class="row" style="justify-content:space-between">
+          <div class="style-pills">
+            <button type="button" class="style-pill ${textPos==='top'?'on':''}" onclick="setCoverTextPos('${jsKey}', 'top')">Üst (4:5 Güvenli)</button>
+            <button type="button" class="style-pill ${textPos==='center'?'on':''}" onclick="setCoverTextPos('${jsKey}', 'center')">Orta</button>
+            <button type="button" class="style-pill ${textPos==='bottom'?'on':''}" onclick="setCoverTextPos('${jsKey}', 'bottom')">Alt (UI Üstü)</button>
+          </div>
+          <button type="button" class="btn sm ink-btn" ${isGen ? 'disabled' : ''} onclick="stampTurkishHeadlineOnCover('${jsKey}', '${jsBrand}', '${aspectRatio}', '${escJsAttr(hlId)}')">
+            ${isGen ? '<span class="spinner"></span> Basılıyor…' : '✍️ Yazıyı Kapağa Bas & Kaydet'}
+          </button>
+        </div>
+      </div>
+    ` : ''}
+
     ${url ? `
       <div class="cover-preview-stage">
         <div class="cover-frame ${cfClass}" onclick="openLightbox('${escJsAttr(url)}', '${escJsAttr(heading)}')" title="Tam boyutta büyüt">
@@ -1088,7 +1230,7 @@ function coverWorkbenchHtml(key, heading, defaultPrompt, aspectRatio = '9:16', h
               ? (schedPost?.yt_uploaded
                 ? 'Planlı kaydın cover_url alanına ve YouTube küçük resmine (thumbnails.set) bağlıdır.'
                 : 'Planlı kaydın cover_url alanına ve Instagram Reels / YouTube paylaşımlarına otomatik bağlanır.')
-              : 'Kanal profil veya banner alanına doğrudan yükleyebilirsiniz.'}
+              : 'Kanal profil, 16:9 video veya banner alanına doğrudan yükleyebilirsiniz.'}
           </div>
           <div class="panel-sub">Önizlemeye tıklayarak tam boyutta inceleyin.</div>
         </div>
@@ -1097,16 +1239,214 @@ function coverWorkbenchHtml(key, heading, defaultPrompt, aspectRatio = '9:16', h
   </div>`;
 }
 
+function _wrapCanvasLines(ctx, text, maxWidth, maxLines = 3) {
+  const words = String(text || '').trim().split(/\s+/).filter(Boolean);
+  if (!words.length) return [];
+  const lines = [];
+  let cur = words[0];
+  for (let i = 1; i < words.length; i++) {
+    const cand = cur + ' ' + words[i];
+    if (ctx.measureText(cand).width <= maxWidth) {
+      cur = cand;
+    } else {
+      lines.push(cur);
+      cur = words[i];
+    }
+  }
+  if (cur) lines.push(cur);
+  if (lines.length <= maxLines) return lines;
+  const merged = lines.slice(0, maxLines - 1);
+  merged.push(lines.slice(maxLines - 1).join(' '));
+  return merged;
+}
+
+async function stampTurkishHeadlineOnCover(key, brand = 'akilalmaz', aspectRatio = '9:16', hlInputId = null, postId = null) {
+  const domKey = safeCoverKey(key);
+  const hlEl = hlInputId ? document.getElementById(hlInputId) : document.getElementById('hl_' + domKey);
+  const rawHl = (hlEl ? hlEl.value : getCoverHeadline(key)).trim();
+  if (!rawHl) {
+    toast('Önce kapak üzeri için 2–4 kelimelik kısa bir Türkçe başlık yazın veya yukarıdaki önerilerden birini seçin.', 'err');
+    return;
+  }
+  const schedPost = scheduledPosts.find(p => p.video_id === key || safeCoverKey(p.video_id) === domKey) || null;
+  const coverUrl = getCoverUrl(key, schedPost?.cover_url || '');
+  if (!coverUrl) { toast('Önce bir kapak görseli üretin veya yükleyin.', 'err'); return; }
+
+  const { apiUrl, session } = getCfg();
+  if (!apiUrl) { toast('Cloud Run API URL tanımlı değil.', 'err'); return; }
+
+  const sk = safeCoverKey(key);
+  generatingCovers[key] = true;
+  generatingCovers[sk] = true;
+  renderAll(false);
+  toast('Hatasız Türkçe tipografi basılıyor ve Stüdyo + YouTube güncelleniyor…', 'info');
+
+  let objUrl = null;
+  try {
+    if (document.fonts && document.fonts.ready) await document.fonts.ready;
+    const imgResp = await fetch(coverUrl, { cache: 'no-store' });
+    if (!imgResp.ok) throw new Error(`Kapak görseli alınamadı (HTTP ${imgResp.status})`);
+    const imgBlob = await imgResp.blob();
+    objUrl = URL.createObjectURL(imgBlob);
+    const img = await new Promise((resolve, reject) => {
+      const im = new Image();
+      im.onload = () => resolve(im);
+      im.onerror = () => reject(new Error('Kapak görseli çözümlenemedi.'));
+      im.src = objUrl;
+    });
+
+    const isWide = aspectRatio === '16:9' || img.naturalWidth > img.naturalHeight;
+    const W = isWide ? Math.max(1280, img.naturalWidth) : Math.max(1080, img.naturalWidth);
+    const H = Math.round(W * (img.naturalHeight / Math.max(1, img.naturalWidth)));
+    const canvas = document.createElement('canvas');
+    canvas.width = W;
+    canvas.height = H;
+    const ctx = canvas.getContext('2d');
+    ctx.drawImage(img, 0, 0, W, H);
+
+    const pos = coverTextPos[key] || 'top';
+    const cs = getBrandConfig(brand).canvasStyle || BRAND_COVER_CONFIG.akilalmaz.canvasStyle;
+    const headline = _trUpper(rawHl);
+    const maxTextW = W * (isWide ? 0.82 : 0.80);
+
+    // Auto-fit bold display font inside safe zone
+    let fontSize = Math.round(W * (isWide ? 0.082 : 0.105));
+    let lines = [];
+    while (fontSize >= Math.round(W * 0.048)) {
+      ctx.font = `${cs.italic ? 'italic ' : ''}${cs.weight} ${fontSize}px ${cs.fontFamily}`;
+      lines = _wrapCanvasLines(ctx, headline, maxTextW, 3);
+      const widest = Math.max(...lines.map(l => ctx.measureText(l).width), 0);
+      if (widest <= maxTextW && lines.length <= 3) break;
+      fontSize -= 4;
+    }
+
+    const lineH = Math.round(fontSize * 1.14);
+    const blockH = lines.length * lineH;
+
+    // Platform safe-zone Y placement (Instagram 4:5 grid + YouTube Shorts/Reels UI safe)
+    let centerY;
+    if (isWide) {
+      centerY = pos === 'top' ? H * 0.22 : pos === 'bottom' ? H * 0.78 : H * 0.50;
+    } else {
+      centerY = pos === 'top' ? H * 0.25 : pos === 'bottom' ? H * 0.61 : H * 0.47;
+    }
+    const startY = centerY - blockH / 2 + lineH * 0.52;
+
+    // Subtle high-contrast gradient scrim behind text zone (on-screen-text readability rule)
+    const scrimTop = Math.max(0, startY - lineH * 1.15);
+    const scrimBot = Math.min(H, startY + blockH + lineH * 0.65);
+    const grad = ctx.createLinearGradient(0, scrimTop, 0, scrimBot);
+    grad.addColorStop(0, 'rgba(12, 10, 14, 0)');
+    grad.addColorStop(0.28, 'rgba(12, 10, 14, 0.56)');
+    grad.addColorStop(0.72, 'rgba(12, 10, 14, 0.56)');
+    grad.addColorStop(1, 'rgba(12, 10, 14, 0)');
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, scrimTop, W, scrimBot - scrimTop);
+
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.lineJoin = 'round';
+    ctx.miterLimit = 2;
+    const strokeW = Math.max(8, Math.round(fontSize * 0.17));
+
+    lines.forEach((line, idx) => {
+      const y = startY + idx * lineH;
+      const fillCol = (lines.length > 1 && idx === lines.length - 1) ? cs.fill2 : cs.fill1;
+
+      // Deep drop shadow pass
+      ctx.save();
+      ctx.shadowColor = cs.shadow;
+      ctx.shadowBlur = Math.round(fontSize * 0.22);
+      ctx.shadowOffsetX = 0;
+      ctx.shadowOffsetY = Math.round(fontSize * 0.08);
+      ctx.strokeStyle = cs.stroke;
+      ctx.lineWidth = strokeW;
+      ctx.strokeText(line, W / 2, y);
+      ctx.restore();
+
+      // Clean stroke + vibrant fill pass
+      ctx.strokeStyle = cs.stroke;
+      ctx.lineWidth = strokeW;
+      ctx.strokeText(line, W / 2, y);
+      ctx.fillStyle = fillCol;
+      ctx.fillText(line, W / 2, y);
+    });
+
+    // Subtle brand accent underline bar
+    const barW = Math.min(W * 0.24, 220);
+    const barH = Math.max(6, Math.round(fontSize * 0.085));
+    const barY = startY + (lines.length - 1) * lineH + lineH * 0.52;
+    ctx.fillStyle = cs.accent;
+    ctx.beginPath();
+    ctx.roundRect((W - barW) / 2, barY, barW, barH, barH / 2);
+    ctx.fill();
+
+    const outBlob = await new Promise((resolve, reject) =>
+      canvas.toBlob(b => (b ? resolve(b) : reject(new Error('PNG oluşturulamadı.'))), 'image/png')
+    );
+
+    const fd = new FormData();
+    fd.append('key', key);
+    fd.append('file', new File([outBlob], `${domKey}_kapak.png`, { type: 'image/png' }));
+    const resp = await fetch(apiUrl + '/api/covers/upload', {
+      method: 'POST',
+      headers: { 'X-Session': session },
+      body: fd,
+    });
+    const res = await resp.json().catch(() => ({}));
+    if (resp.status === 401) endSession('Oturumunuzun süresi doldu. Yeniden giriş yapın.');
+    if (!resp.ok) throw new Error(res.detail || `Kapak yükleme hatası (${resp.status})`);
+
+    const resKey = res.key || sk;
+    coverVersions[sk] = Date.now();
+    coverVersions[resKey] = coverVersions[sk];
+    const bustedUrl = withCoverBust(key, res.image_url);
+    savedCovers[key] = bustedUrl;
+    savedCovers[sk] = bustedUrl;
+    savedCovers[resKey] = bustedUrl;
+    setCoverHeadline(key, rawHl);
+
+    const ytOk = (res.yt_thumbnails_applied || []).length;
+    const ytErrs = res.yt_thumbnail_errors || [];
+    if (ytOk) {
+      toast(`✅ Hatasız Türkçe kapak yazısı basıldı ve YouTube Studio (${ytOk} video) güncellendi!`, 'ok');
+    } else if (ytErrs.length) {
+      toast(`✅ Yazılı kapak kaydedildi, YT uyarısı: ${ytErrs[0].error || 'Yetki/işleme kontrolü'}`, 'info');
+    } else {
+      toast('✅ Hatasız Türkçe kapak yazısı basıldı ve yayın planına bağlandı!', 'ok');
+    }
+    await load(true);
+    if (postId) openScheduleCoverModal(postId);
+  } catch (e) {
+    toast('Kapak yazı basma hatası: ' + (e.message || e), 'err');
+  } finally {
+    if (objUrl) URL.revokeObjectURL(objUrl);
+    generatingCovers[key] = false;
+    generatingCovers[sk] = false;
+    renderAll(false);
+  }
+}
+
 async function runCoverGeneration({ key, aspectRatio = '9:16', prompt, headline = '', brand = 'akilalmaz', styleId = 'default', onStep = null }) {
   let finalPrompt = String(prompt || '').trim();
   if (!finalPrompt) throw new Error('Lütfen bir görsel promptu girin.');
 
+  const brandCfg = getBrandConfig(brand);
   const styles = getCoverStylesForBrand(brand);
   const st = styles.find(s => s.id === styleId) || COVER_STYLES.find(s => s.id === styleId);
   if (st && st.suffix) finalPrompt += st.suffix;
+
   const cleanHl = String(headline || '').trim();
+  const isBrandAsset = key === 'brand_logo' || key === 'brand_banner';
   if (cleanHl) {
-    finalPrompt += `. Include bold, ultra-legible high-contrast display thumbnail title text reading "${cleanHl}" cleanly integrated into the composition with strong drop shadow and clear margins.`;
+    // Remove any contradictory "no text" clauses so Vertex AI renders the viral cover headline cleanly
+    finalPrompt = stripNoTextDirectives(finalPrompt);
+    const safeZone = aspectRatio === '16:9'
+      ? 'STRICT YOUTUBE 16:9 SAFE-ZONE TYPOGRAPHY: Place the headline cleanly in the upper-left or upper-center safe area (clear of outer 8% margins and bottom-right duration badge)'
+      : 'STRICT MOBILE 4:5 & SHORTS SAFE-ZONE TYPOGRAPHY: Place the headline centered in the upper safe band (between 18% and 36% from top, well inside Instagram 4:5 profile grid crop and far above the bottom 35% Shorts/Reels UI area, with generous 10% left/right margins)';
+    finalPrompt += `. ${safeZone}. Render crisp, ultra-legible display thumbnail title text reading "${_trUpper(cleanHl)}" in ${brandCfg.typographyPrompt}. Spell every Turkish character (Ç, Ğ, İ, Ö, Ş, Ü) with 100% accuracy and include no other random text or watermarks.`;
+  } else if (!isBrandAsset && !/\bno text\b/i.test(finalPrompt)) {
+    finalPrompt += ', no text baked into image';
   }
 
   const sk = safeCoverKey(key);
@@ -1115,7 +1455,7 @@ async function runCoverGeneration({ key, aspectRatio = '9:16', prompt, headline 
   renderAll(false);
 
   try {
-    onStep?.('1/2 · Vertex AI 9:16 kapak üretiliyor…');
+    onStep?.(`1/2 · Vertex AI ${aspectRatio} ${cleanHl ? 'yazılı ' : ''}kapak üretiliyor…`);
     const res = await apiFetch('/api/covers/generate', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
@@ -2054,8 +2394,14 @@ function renderVideoCoverTab(v) {
     'Görsel Kapak & Thumbnail Üretimi',
     m.flow_prompt || buildDefaultCoverPrompt(brand, v.title, m.youtube?.description || ''),
     isWide ? '16:9' : '9:16',
-    `${v.title} için ${isWide ? '16:9 yatay' : '9:16 dikey'} kapak tasarımı · Başlığı video başlığından ayrı özelleştirebilirsiniz`,
-    { brand, scheduledPost: sch, defaultStyle: (v.source === 'archive' && m.flow_prompt) ? 'default' : getBrandConfig(brand).defaultStyle }
+    `${v.title} için ${isWide ? '16:9 yatay' : '9:16 dikey'} kapak tasarımı · Viral 2–4 kelimelik kapak başlığını özelleştirebilirsiniz`,
+    {
+      brand,
+      scheduledPost: sch,
+      topicTitle: v.title,
+      topicDesc: m.youtube?.description || sch?.description || '',
+      defaultStyle: (v.source === 'archive' && m.flow_prompt) ? 'default' : getBrandConfig(brand).defaultStyle,
+    }
   );
 }
 
@@ -2341,6 +2687,8 @@ function renderCoverStudio(el) {
             ${coverWorkbenchHtml(current.key, current.title, current.prompt, current.aspect, current.subtitle, {
               brand: current.brand,
               scheduledPost: current.scheduledPost,
+              topicTitle: current.title,
+              topicDesc: current.scheduledPost?.description || (videos.find(v => v.slug === current.key)?.meta?.youtube?.description || ''),
               defaultStyle: current.defaultStyle,
             })}
           </div>
@@ -2737,7 +3085,7 @@ function openUploadModal(defaultBrand, platformMode = 'ALL') {
           <label for="u_cov_file">Kapak Görseli Dosyası (JPG/PNG — opsiyonel, YouTube Studio'ya otomatik eklenir)</label>
           <input id="u_cov_file" type="file" accept="image/jpeg,image/png,image/webp" style="padding:8px;background:var(--paper);border:1px dashed var(--line-strong);border-radius:6px;width:100%">
         </div>
-        <div class="fld"><label for="u_cov">veya Vertex AI 9:16 Kapak Promptu (opsiyonel — dosya seçilmediyse üretir)</label><textarea id="u_cov" class="mono-input" rows="2" placeholder="Bold vertical 9:16 illustration..., no text"></textarea></div>
+        <div class="fld"><label for="u_cov">veya Vertex AI 9:16 Kapak Promptu (opsiyonel — dosya seçilmediyse üretir)</label><textarea id="u_cov" class="mono-input" rows="2" placeholder="Vertical 9:16 click-to-unpause dramatic cover visual illustrating the topic, bold uppercase Turkish display title in upper 4:5 safe zone"></textarea></div>
         <div id="u_msg" class="panel-sub" style="margin-bottom:10px"></div>
         <div class="row">
           <button id="u_btn" data-mode="schedule" data-platform="${pm}" class="btn primary" onclick="submitUploadAndSchedule()">📅 Yükle & Planla</button>
@@ -2893,6 +3241,7 @@ function openScheduleCoverModal(postId, lastResult = null) {
   const brand = p.brand || 'akilalmaz';
   const key = p.video_id;
   const jsKey = escJsAttr(key);
+  const jsBrand = escJsAttr(brand);
   const styles = getCoverStylesForBrand(brand);
   const arch = videos.find(v => safeCoverKey(v.slug) === safeCoverKey(key)) || null;
   const hasFlow = !!(arch?.meta?.flow_prompt && arch.meta.flow_prompt.trim());
@@ -2906,7 +3255,9 @@ function openScheduleCoverModal(postId, lastResult = null) {
     ? chosen
     : (styles.some(s => s.id === fallbackStyle) ? fallbackStyle : (styles[0]?.id || 'default'));
   const covUrl = lastResult?.imageUrl || getCoverUrl(key, p.cover_url || '');
-  const savedHl = getCoverHeadline(key);
+  const viralChips = buildViralCoverHeadlines(p.title, brand, p.description || p.ig_caption || '');
+  const savedHl = getCoverHeadline(key, viralChips[0]?.text || '');
+  const textPos = coverTextPos[key] || 'top';
   const isGen = isCoverGenerating(key);
 
   let resultBanner = '';
@@ -2945,9 +3296,9 @@ function openScheduleCoverModal(postId, lastResult = null) {
             <div style="font-size:12.5px;line-height:1.5">
               <div><b class="mono" style="color:var(--coral)">${esc(p.label_tr || p.scheduled_at)}</b> · <span class="mono">${esc(key)}</span></div>
               <div class="panel-sub" style="margin-top:3px">
-                Üretilen 9:16 Vertex AI kapağı otomatik olarak bu kaydın <code class="mono">cover_url</code> alanına yazılır.
+                Üretilen veya yazı basılan 9:16 kapak otomatik olarak bu kaydın <code class="mono">cover_url</code> alanına yazılır.
                 ${p.yt_uploaded
-                  ? `<br><b style="color:var(--ok)">YouTube'a yüklü:</b> üretim bitince <code class="mono">/api/schedule/sync-covers</code> (<code class="mono">thumbnails.set</code>) otomatik çağrılıp YouTube küçük resmi güncellenir.`
+                  ? `<br><b style="color:var(--ok)">YouTube'a yüklü:</b> üretim/yazı basma bitince YouTube küçük resmi (<code class="mono">thumbnails.set</code>) otomatik güncellenir.`
                   : `<br>YouTube Studio'ya yüklendiğinde bu kapak otomatik küçük resim olarak gönderilir.`}
               </div>
             </div>
@@ -2962,12 +3313,35 @@ function openScheduleCoverModal(postId, lastResult = null) {
         </div>
 
         <div class="fld">
-          <label for="sc_hl"><span>Kapak Üzeri Başlık (opsiyonel)</span><span class="hint">Boş bırakılırsa yazısız 9:16 üretilir</span></label>
+          <label for="sc_hl"><span>Kapak Üzeri Viral Başlık (2–4 Kelime)</span><span class="hint">Viral Hooks kuralı · Boşsa yazısız üretilir</span></label>
           <input id="sc_hl" type="text" placeholder="Örn: 12 BİN YILLIK SIR!" value="${esc(savedHl)}" oninput="setCoverHeadline('${jsKey}', this.value)">
+          <div class="style-pills" style="margin-top:6px">
+            ${viralChips.map(c => `<button type="button" class="style-pill" onclick="pickCoverHeadlineChip('${jsKey}', '${escJsAttr(c.text)}', 'sc_hl')">${esc(c.tag)}: ${esc(c.text)}</button>`).join('')}
+            <button type="button" class="style-pill" onclick="pickCoverHeadlineChip('${jsKey}', '', 'sc_hl')">✕ Yazısız</button>
+          </div>
         </div>
 
+        ${covUrl ? `
+          <div class="block" style="margin-bottom:12px">
+            <div class="block-head" style="margin-bottom:6px">
+              <span class="block-label">✍️ Mevcut Kapağa Hatasız Türkçe Yazı Bas</span>
+              <span class="badge b-ok">4:5 Güvenli Alan</span>
+            </div>
+            <div class="row" style="justify-content:space-between">
+              <div class="style-pills">
+                <button type="button" class="style-pill ${textPos==='top'?'on':''}" onclick="setCoverTextPos('${jsKey}', 'top', ${Number(p.id)})">Üst</button>
+                <button type="button" class="style-pill ${textPos==='center'?'on':''}" onclick="setCoverTextPos('${jsKey}', 'center', ${Number(p.id)})">Orta</button>
+                <button type="button" class="style-pill ${textPos==='bottom'?'on':''}" onclick="setCoverTextPos('${jsKey}', 'bottom', ${Number(p.id)})">Alt</button>
+              </div>
+              <button type="button" class="btn sm ink-btn" ${!apiUrl || isGen ? 'disabled' : ''} onclick="stampTurkishHeadlineOnCover('${jsKey}', '${jsBrand}', '9:16', 'sc_hl', ${Number(p.id)})">
+                ${isGen ? '<span class="spinner"></span> Basılıyor…' : '✍️ Yazıyı Bas & Kaydet'}
+              </button>
+            </div>
+          </div>
+        ` : ''}
+
         <div class="fld">
-          <label for="sc_prompt"><span>Vertex AI 9:16 Kapak Promptu</span><span class="hint">Düzenleyebilirsiniz</span></label>
+          <label for="sc_prompt"><span>Vertex AI 9:16 Kapak Promptu</span><span class="hint">Başlık doluysa "no text" otomatik temizlenir</span></label>
           <textarea id="sc_prompt" class="mono-input" rows="4" oninput="customPrompts['${jsKey}']=this.value">${esc(promptVal)}</textarea>
         </div>
 
@@ -2975,13 +3349,13 @@ function openScheduleCoverModal(postId, lastResult = null) {
 
         <div class="row">
           <button id="sc_btn" data-style="${esc(activeStyle)}" class="btn primary" ${!apiUrl || isGen ? 'disabled' : ''} onclick="submitScheduleCoverModal(${Number(p.id)})">
-            ${isGen ? '<span class="spinner"></span> Üretiliyor…' : (covUrl ? '🔄 9:16 Kapağı Yenile & Bağla' : '✨ 9:16 Kapak Üret & Bağla')}
+            ${isGen ? '<span class="spinner"></span> Üretiliyor…' : (covUrl ? '🔄 9:16 Kapağı Yenile (Yazılı)' : '✨ 9:16 Kapak Üret & Bağla')}
           </button>
           <label class="btn ink-btn" style="cursor:pointer;margin:0">
             📁 Kapak Ekle (JPG/PNG)
             <input type="file" accept="image/jpeg,image/png,image/webp" style="display:none" onchange="uploadCoverFileForKey('${jsKey}', this, ${Number(p.id)})">
           </label>
-          <button class="btn" onclick="openInCoverStudio('${jsKey}', '${escJsAttr(brand)}')">🎨 Stüdyoda Aç</button>
+          <button class="btn" onclick="openInCoverStudio('${jsKey}', '${jsBrand}')">🎨 Stüdyoda Aç</button>
           ${covUrl ? `<a class="btn" href="${esc(covUrl)}" download="${esc(safeCoverKey(key))}_kapak.png" target="_blank">⬇ PNG</a>` : ''}
           <button class="btn ghost" onclick="closeModal()">Kapat</button>
         </div>

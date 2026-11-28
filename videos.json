@@ -741,6 +741,34 @@
     "duration": 59.554
   },
   {
+    "slug": "v28_sulun_osman",
+    "title": "Galata Köprüsü'nü Satmaya Çalışıp Hapiste 'Alınteri' Konferansı Veren Adam: Sülün Osman!",
+    "status": "Hazır",
+    "script": "Türkiye'de bir adam, koca Galata Köprüsü'nü ve şehir tramvaylarını benim diyerek satmaya kalktı! Yetmedi, yakalanıp hapse girince bir de Alınteri ile Yaşamak konulu konferans verdi! Peki bu inanılmaz olay gerçekten nasıl yaşandı? Bin dokuz yüz ellili yılların İstanbul'unda, Osman Ziya Sülün yani meşhur Sülün Osman sahneye çıktı. Anadolu'dan şehre yeni gelen vatandaşları gözüne kestiriyor, şık takım elbisesi ve sahte belgelerle devletin meydan saatlerini, vapurlarını ve tramvaylarını onlara kiralıyordu! En ünlü hamlesi ise Galata Köprüsü'nü geçiş ücreti toplama hakkıyla birlikte satmaya çalışırken tesadüfen yakalanması oldu! Ama asıl bombası yirmi Nisan bin dokuz yüz altmış ikide patladı: Hapisteyken mahkûmlara Alınteri ile Yaşamak dersi verdi, hatta Aziz Nesin'e bile manevi tazminat davası açtı! Kemal Sunal filmlerine ilham olan Sülün Osman'ın bu hikâyesi hâlâ dilden dile dolaşıyor. İşte bu yüzden Türkiye'de bir adam, koca Galata Köprüsü'nü satmaya kalktı!",
+    "meta": {
+      "youtube": {
+        "title": "Galata Köprüsü'nü Satan Adam Hapiste 'Alınteri' Konferansı Verdi! 🤯 #shorts",
+        "description": "1950'ler İstanbul'unda Sülün Osman, Galata Köprüsü'nü, tramvayları ve şehir saatlerini saf vatandaşlara kiralayıp sattı; yetmedi 20 Nisan 1962'de hapisteyken 'Alınteri ile Yaşamak' konulu konferans verdi! Kemal Sunal filmlerine bile ilham olan bu gerçek hikâyeyi biliyor muydunuz?\n\n#shorts #tarih #sülünosman #istanbul #ilginçbilgiler #akılalmaz"
+      },
+      "instagram": {
+        "caption": "Galata Köprüsü'nü satmaya çalışırken yakalandı, hapisteyken 'Alınteri ile Yaşamak' konferansı verdi! 😂🇹🇷 Sülün Osman'ın gerçek hikâyesi! Kaydet & arkadaşına gönder 👇\n\n#reels #keşfet #tarih #sülünosman #istanbul #ilginçbilgiler #akılalmaz"
+      },
+      "cover_title": "GALATA KÖPRÜSÜ'NÜ SATTI!",
+      "flow_prompt": "Vibrant 3D Pixar-style stylized historical cartoon illustration in 9:16 vertical, 1950s sunny Istanbul Golden Horn, charming Turkish con artist Sulun Osman in dark vintage suit, neat mustache and fedora hat grinning slyly while holding a golden deed scroll and pointing at Galata Bridge with a red tram and Galata Tower behind him, bewildered citizen clutching banknotes beside him, zero text."
+    },
+    "words": 134,
+    "frames": 1779,
+    "voice": "files/v28_sulun_osman/work/voice.mp3",
+    "qa": "files/v28_sulun_osman/out/qa_sheet.jpg",
+    "video": "files/v28_sulun_osman/out/AKILALMAZ_v28_Sulun_Osman_Galata_Koprusu.mp4",
+    "fileName": "AKILALMAZ_v28_Sulun_Osman_Galata_Koprusu.mp4",
+    "sizeMB": 14.9,
+    "updated": "2026-11-28T19:33:18.308094+00:00",
+    "width": 1080,
+    "height": 1920,
+    "duration": 59.29
+  },
+  {
     "slug": "long01_1453_karadan_gemiler",
     "title": "1453: Fatih 70 Gemiyi Bir Gecede Karadan Nasıl Yürüttü?",
     "status": "Hazır",

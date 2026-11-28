@@ -702,6 +702,63 @@ function bosphorusPhysics(ctx) {
   };
 }
 
+// === SÜLÜN OSMAN — 1950'LER GALATA KÖPRÜSÜ & TRAMVAY DIORAMASI ===
+function galataBridge(ctx) {
+  const { THREE, heroGroup, tbox, tcyl, toonMat } = ctx;
+  const water = makeWater(THREE, toonMat, 26, 12, '#2b82c4');
+  water.position.set(0, 0.04, 1.0);
+  heroGroup.add(water);
+
+  // Iconic Galata Tower rising behind on the left bank
+  heroGroup.add(tcyl(0.95, 1.08, 5.2, 16, '#c9b48a', -3.6, 2.7, -3.2));
+  heroGroup.add(tcyl(1.22, 1.18, 0.32, 16, '#8b6b45', -3.6, 5.35, -3.2));
+  const roof = new THREE.Mesh(new THREE.ConeGeometry(1.18, 1.9, 16), toonMat('#5c677d'));
+  roof.position.set(-3.6, 6.45, -3.2);
+  roof.castShadow = true;
+  heroGroup.add(roof);
+
+  // Classic Galata Bridge deck & steel pontoon arches spanning across the Golden Horn
+  heroGroup.add(tbox(14.5, 0.48, 2.0, '#6c757d', 0, 2.05, -0.4));
+  heroGroup.add(tbox(14.5, 0.22, 0.14, '#e63946', 0, 2.55, 0.56)); // red bridge railing
+  for (const px of [-5.2, -2.6, 0, 2.6, 5.2]) {
+    heroGroup.add(tbox(0.65, 2.0, 2.1, '#495057', px, 1.0, -0.4));
+  }
+  // Vintage bridge street lamps
+  for (const lx of [-4.2, -1.4, 1.4, 4.2]) {
+    heroGroup.add(tcyl(0.05, 0.06, 1.35, 8, '#212529', lx, 3.1, 0.45));
+    const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.16, 10, 8), new THREE.MeshBasicMaterial({ color: 0xffe066 }));
+    bulb.position.set(lx, 3.82, 0.45);
+    heroGroup.add(bulb);
+  }
+
+  // Moving red vintage Istanbul tram crossing Galata Bridge!
+  const tram = new THREE.Group();
+  tram.add(tbox(2.5, 1.15, 0.92, '#d62828', 0, 0.65, 0));
+  tram.add(tbox(2.6, 0.16, 0.98, '#f8f9fa', 0, 1.28, 0));
+  for (const wx of [-0.78, -0.26, 0.26, 0.78]) {
+    tram.add(tbox(0.36, 0.42, 0.96, '#ffe8a3', wx, 0.82, 0));
+  }
+  tram.add(tcyl(0.04, 0.04, 0.75, 6, '#343a40', 0, 1.72, 0));
+  tram.position.set(0, 2.3, -0.25);
+  heroGroup.add(tram);
+
+  // Classic white Istanbul Şehir Hatları ferry gliding in the foreground water
+  const ferry = new THREE.Group();
+  ferry.add(tbox(2.8, 0.45, 0.85, '#f8f9fa', 0, 0.25, 0));
+  ferry.add(tbox(1.6, 0.55, 0.72, '#f1f3f5', 0, 0.72, 0));
+  ferry.add(tcyl(0.16, 0.18, 0.95, 10, '#ffd60a', 0.1, 1.38, 0));
+  ferry.add(tcyl(0.17, 0.17, 0.22, 10, '#212529', 0.1, 1.78, 0));
+  ferry.position.set(2.2, 0.06, 2.3);
+  heroGroup.add(ferry);
+
+  return (t) => {
+    tram.position.x = Math.sin(t * 0.55) * 4.2;
+    ferry.position.x = -Math.sin(t * 0.38) * 3.6;
+    ferry.position.y = 0.06 + Math.sin(t * 2.2) * 0.06;
+    ferry.rotation.z = Math.sin(t * 1.7) * 0.04;
+  };
+}
+
 export const EXTRA_HEROES = {
   halic_chain: halicChain,
   ships_hill: shipsHill,
@@ -715,4 +772,5 @@ export const EXTRA_HEROES = {
   okmeydani_test: okmeydaniTest,
   lagari_rocket: lagariRocket,
   bosphorus_physics: bosphorusPhysics,
+  galata_bridge: galataBridge,
 };

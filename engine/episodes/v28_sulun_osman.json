@@ -1,0 +1,318 @@
+{
+  "slug": "v28_sulun_osman",
+  "title": "Galata Köprüsü'nü Satmaya Çalışıp Hapiste 'Alınteri' Konferansı Veren Adam: Sülün Osman!",
+  "mp4_name": "AKILALMAZ_v28_Sulun_Osman_Galata_Koprusu.mp4",
+  "stability": 0.5,
+  "bpm": 124,
+  "music_seed": 28,
+  "youtube_title": "Galata Köprüsü'nü Satan Adam Hapiste 'Alınteri' Konferansı Verdi! 🤯 #shorts",
+  "youtube_desc": "1950'ler İstanbul'unda Sülün Osman, Galata Köprüsü'nü, tramvayları ve şehir saatlerini saf vatandaşlara kiralayıp sattı; yetmedi 20 Nisan 1962'de hapisteyken 'Alınteri ile Yaşamak' konulu konferans verdi! Kemal Sunal filmlerine bile ilham olan bu gerçek hikâyeyi biliyor muydunuz?\n\n#shorts #tarih #sülünosman #istanbul #ilginçbilgiler #akılalmaz",
+  "ig_caption": "Galata Köprüsü'nü satmaya çalışırken yakalandı, hapisteyken 'Alınteri ile Yaşamak' konferansı verdi! 😂🇹🇷 Sülün Osman'ın gerçek hikâyesi! Kaydet & arkadaşına gönder 👇\n\n#reels #keşfet #tarih #sülünosman #istanbul #ilginçbilgiler #akılalmaz",
+  "cover_title": "GALATA KÖPRÜSÜ'NÜ SATTI!",
+  "flow_prompt": "Vibrant 3D Pixar-style stylized historical cartoon illustration in 9:16 vertical, 1950s sunny Istanbul Golden Horn, charming Turkish con artist Sulun Osman in dark vintage suit, neat mustache and fedora hat grinning slyly while holding a golden deed scroll and pointing at Galata Bridge with a red tram and Galata Tower behind him, bewildered citizen clutching banknotes beside him, zero text.",
+  "script_v4": "[excited] Türkiye'de bir adam, koca Galata Köprüsü'nü ve şehir tramvaylarını benim diyerek satmaya kalktı! [amused] Yetmedi, yakalanıp hapse girince bir de Alınteri ile Yaşamak konulu konferans verdi! [curious] Peki bu inanılmaz olay gerçekten nasıl yaşandı? [dramatic] Bin dokuz yüz ellili yılların İstanbul'unda, Osman Ziya Sülün yani meşhur Sülün Osman sahneye çıktı. [excited] Anadolu'dan şehre yeni gelen vatandaşları gözüne kestiriyor, şık takım elbisesi ve sahte belgelerle devletin meydan saatlerini, vapurlarını ve tramvaylarını onlara kiralıyordu! [surprised] En ünlü hamlesi ise Galata Köprüsü'nü geçiş ücreti toplama hakkıyla birlikte satmaya çalışırken tesadüfen yakalanması oldu! [amused] Ama asıl bombası yirmi Nisan bin dokuz yüz altmış ikide patladı: Hapisteyken mahkûmlara Alınteri ile Yaşamak dersi verdi, hatta Aziz Nesin'e bile manevi tazminat davası açtı! [confident] Kemal Sunal filmlerine ilham olan Sülün Osman'ın bu hikâyesi hâlâ dilden dile dolaşıyor. İşte bu yüzden Türkiye'de bir adam, koca Galata Köprüsü'nü satmaya kalktı!",
+  "stage": {
+    "fogColor": "#98d4e8",
+    "skyTop": "#3580c9",
+    "skyMid": "#8cc8e8",
+    "skyBot": "#f7d486",
+    "groundA": "#668f48",
+    "groundB": "#527838",
+    "stoneA": "#857a66",
+    "stoneB": "#6b6251",
+    "stoneGrout": "#343028",
+    "curbColor": "#7f735d",
+    "plasterA": "#c9ad70",
+    "plasterB": "#b89b5d",
+    "plasterSpot": "#9e8145",
+    "horizonWall": false,
+    "sign": {
+      "title": "İSTANBUL • 1950'LER",
+      "subtitle": "SÜLÜN OSMAN • GALATA KÖPRÜSÜ",
+      "bg": "#9b111e",
+      "border": "#ffd60a",
+      "titleColor": "#ffd60a",
+      "subColor": "#ffffff"
+    },
+    "boards": [
+      {
+        "header": "İSTANBUL'U SATAN ADAM!",
+        "line1": "GALATA KÖPRÜSÜ + TRAMVAY!",
+        "line2": "MEYDAN SAATLERİ VE VAPURLAR",
+        "line3": "SAHTE TAPU + ŞIK TAKIM ELBİSE!",
+        "bg": "#0c3c78",
+        "accent": "#4dabf7",
+        "headerColor": "#ffd60a",
+        "desk": true
+      },
+      {
+        "header": "20 NİSAN 1962 BOMBASI!",
+        "line1": "HAPİSTE KONFERANS VERDİ!",
+        "line2": "KONU: \"ALINTERİ İLE YAŞAMAK\"",
+        "line3": "AZİZ NESİN'E BİLE DAVA AÇTI!",
+        "bg": "#9b111e",
+        "accent": "#ff6b6b",
+        "headerColor": "#ffd60a",
+        "desk": false
+      },
+      {
+        "header": "YEŞİLÇAM'A İLHAM OLDU!",
+        "line1": "OSMAN ZİYA SÜLÜN (1923–1984)",
+        "line2": "KEMAL SUNAL FİLMLERİNE KONU!",
+        "line3": "TÜRKİYE'NİN EN ÜNLÜ HİKÂYESİ!",
+        "bg": "#114b34",
+        "accent": "#51cf66",
+        "headerColor": "#ffd60a",
+        "desk": true
+      }
+    ]
+  },
+  "heroProp": {
+    "kind": "galata_bridge"
+  },
+  "characters": [
+    {
+      "id": "osman",
+      "coat": "#1d2d44",
+      "pants": "#121c2b",
+      "skin": "#f4be91",
+      "hat": "fedora",
+      "hatColor": "#1d2d44",
+      "hatAccent": "#ffd60a",
+      "collar": true,
+      "collarColor": "#f8f9fa",
+      "tie": "#c92a2a",
+      "beard": "#2b1b12",
+      "seed": 3
+    },
+    {
+      "id": "vatandas",
+      "coat": "#6b705c",
+      "pants": "#3f4238",
+      "skin": "#f2c196",
+      "hat": "beanie",
+      "hatColor": "#a66b38",
+      "collar": true,
+      "collarColor": "#fff3bf",
+      "seed": 9
+    }
+  ],
+  "fx": {
+    "year": { "year": "1950", "place": "İSTANBUL" },
+    "mark": { "symbol": "?", "bg": "#ffd60a" },
+    "badges": {
+      "hookBadge": { "top": "SATILIK KÖPRÜ!", "bottom": "GALATA + TRAMVAY!", "bg": "#e63946", "fg": "#ffffff" },
+      "board1Badge": { "top": "SAHTE TAPU!", "bottom": "VAPUR & SAAT KULESİ!", "bg": "#ffd60a", "fg": "#1b141c" },
+      "board2Badge": { "top": "20 NİSAN 1962!", "bottom": "ALINTERİ KONFERANSI!", "bg": "#22b8cf", "fg": "#1b141c" },
+      "recordBadge": { "top": "KEMAL SUNAL!", "bottom": "FİLMLERE KONU OLDU!", "bg": "#40c057", "fg": "#1b141c" }
+    }
+  },
+  "scenes": [
+    {
+      "id": "s0",
+      "note": "Hook Outdoor (x=0 — Sülün Osman selling Galata Bridge to wide-eyed citizen)",
+      "fallback_frac": 0.0,
+      "flash": false,
+      "camA": [0.0, 2.02, 6.15],
+      "camB": [0.0, 2.10, 5.65],
+      "lookA": [0.0, 1.98, -2.2],
+      "lookB": [0.0, 2.06, -2.2],
+      "focusDist": 5.8,
+      "focusRange": 2.9,
+      "maxBlur": 2.4,
+      "actors": {
+        "osman": { "x": -0.62, "z": 0.2, "face": "grin", "armL": "hip", "armR": "point", "propR": "scroll", "talk": true },
+        "vatandas": { "x": 0.62, "z": 0.2, "face": "shock", "armL": "up", "armR": "up", "sweat": true, "talk": false }
+      }
+    },
+    {
+      "id": "s1",
+      "note": "Quick Final Flash (x=180 — Conference twist + SATILIK KÖPRÜ badge)",
+      "anchor": "Yetmedi",
+      "fallback_frac": 0.13,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [180.0, 2.15, 4.95],
+      "camB": [180.0, 2.22, 4.5],
+      "lookA": [180.0, 2.12, -4.4],
+      "lookB": [180.0, 2.20, -4.4],
+      "focusDist": 6.5,
+      "focusRange": 5.0,
+      "maxBlur": 1.4,
+      "actors": {
+        "osman": { "x": 179.42, "z": -0.65, "face": "smug", "armL": "up", "armR": "wave", "propL": "scroll", "talk": true },
+        "vatandas": { "x": 180.58, "z": -0.65, "face": "pained", "armL": "facepalm", "armR": "shrug", "sweat": true, "talk": false }
+      },
+      "fx": [
+        { "id": "hookBadge", "pos": [180.0, 1.72, -2.6], "scale": 0.72, "delay": 0.14, "sfx": "pop" }
+      ]
+    },
+    {
+      "id": "s2",
+      "note": "Question Mark Close-Up (x=0 — Confused citizen + ?)",
+      "anchor": "Peki bu inanılmaz",
+      "fallback_frac": 0.23,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [0.1, 1.92, 4.75],
+      "camB": [0.1, 1.98, 4.25],
+      "lookA": [0.1, 1.88, -2.0],
+      "lookB": [0.1, 1.94, -2.0],
+      "focusDist": 4.5,
+      "focusRange": 2.4,
+      "maxBlur": 2.6,
+      "actors": {
+        "osman": { "hidden": true },
+        "vatandas": { "x": 0.1, "z": 0.2, "face": "nervous", "armL": "shrug", "armR": "shrug", "sweat": true, "talk": true }
+      },
+      "fx": [
+        { "id": "mark", "pos": [0.15, 2.92, -0.25], "scale": 0.80, "delay": 0.10, "sfx": "pop" }
+      ]
+    },
+    {
+      "id": "s3",
+      "note": "Year Card 1950 İstanbul (x=0)",
+      "anchor": "Bin dokuz yüz ellili",
+      "fallback_frac": 0.31,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [0.0, 2.05, 5.95],
+      "camB": [0.0, 2.0, 5.45],
+      "lookA": [0.0, 2.02, -2.2],
+      "lookB": [0.0, 1.98, -2.2],
+      "focusDist": 6.0,
+      "focusRange": 5.5,
+      "maxBlur": 1.2,
+      "actors": {
+        "osman": { "x": -0.60, "z": 0.2, "face": "smug", "armL": "hip", "armR": "point", "propR": "scroll", "talk": true },
+        "vatandas": { "x": 0.60, "z": 0.2, "face": "smile", "armL": "wave", "talk": false }
+      },
+      "fx": [
+        { "id": "year", "pos": [0.55, 3.05, -1.6], "scale": 0.88, "delay": 0.14, "sfx": "pop" }
+      ]
+    },
+    {
+      "id": "s4",
+      "note": "Board 1 — Selling clocks, ferries & trams with fake deeds (x=60)",
+      "anchor": "Anadolu'dan şehre",
+      "fallback_frac": 0.42,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [60.0, 2.15, 4.95],
+      "camB": [60.0, 2.22, 4.45],
+      "lookA": [60.0, 2.12, -4.4],
+      "lookB": [60.0, 2.20, -4.4],
+      "focusDist": 6.5,
+      "focusRange": 5.5,
+      "maxBlur": 1.1,
+      "actors": {
+        "osman": { "x": 59.42, "z": -0.65, "face": "grin", "armL": "up", "armR": "point", "propR": "scroll", "talk": true },
+        "vatandas": { "x": 60.58, "z": -0.65, "face": "shock", "armL": "up", "armR": "hip", "sweat": true, "talk": false }
+      },
+      "fx": [
+        { "id": "board1Badge", "pos": [60.0, 1.72, -2.6], "scale": 0.74, "delay": 0.18, "sfx": "pop" }
+      ]
+    },
+    {
+      "id": "s5",
+      "note": "Outdoor Caught Selling Galata Bridge! (x=0)",
+      "anchor": "En ünlü hamlesi",
+      "fallback_frac": 0.56,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [0.0, 2.08, 5.55],
+      "camB": [0.0, 2.16, 6.05],
+      "lookA": [0.0, 2.02, -2.2],
+      "lookB": [0.0, 2.10, -2.2],
+      "focusDist": 5.8,
+      "focusRange": 4.2,
+      "maxBlur": 1.8,
+      "actors": {
+        "osman": { "x": -0.62, "z": 0.2, "face": "nervous", "armL": "up", "armR": "up", "sweat": true, "hop": 12, "talk": true },
+        "vatandas": { "x": 0.62, "z": 0.2, "face": "shock", "armL": "point", "armR": "facepalm", "sweat": true, "talk": false }
+      }
+    },
+    {
+      "id": "s6",
+      "note": "Board 2 — 20 Nisan 1962 Prison Conference 'Alınteri ile Yaşamak' & Aziz Nesin Lawsuit (x=120)",
+      "anchor": "Ama asıl bombası",
+      "fallback_frac": 0.67,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [120.0, 2.15, 4.95],
+      "camB": [120.0, 2.22, 4.45],
+      "lookA": [120.0, 2.12, -4.4],
+      "lookB": [120.0, 2.20, -4.4],
+      "focusDist": 6.2,
+      "focusRange": 5.5,
+      "maxBlur": 1.1,
+      "actors": {
+        "osman": { "x": 119.42, "z": -0.65, "face": "confident", "armL": "hip", "armR": "up", "propR": "clipboard", "talk": true },
+        "vatandas": { "x": 120.58, "z": -0.65, "face": "pained", "armL": "facepalm", "armR": "shrug", "sweat": true, "hop": 10, "talk": false }
+      },
+      "fx": [
+        { "id": "board2Badge", "pos": [120.0, 1.72, -2.6], "scale": 0.76, "delay": 0.14, "sfx": "boing" }
+      ]
+    },
+    {
+      "id": "s7",
+      "note": "Final Board 3a — Kemal Sunal movies inspiration (x=180)",
+      "anchor": "Kemal Sunal",
+      "fallback_frac": 0.82,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [180.0, 2.12, 5.05],
+      "camB": [180.0, 2.20, 4.55],
+      "lookA": [180.0, 2.14, -4.4],
+      "lookB": [180.0, 2.22, -4.4],
+      "focusDist": 6.4,
+      "focusRange": 5.5,
+      "maxBlur": 1.0,
+      "actors": {
+        "osman": { "x": 179.42, "z": -0.65, "face": "grin", "armL": "wave", "armR": "up", "talk": true },
+        "vatandas": { "x": 180.58, "z": -0.65, "face": "smile", "armL": "up", "armR": "wave", "talk": false }
+      }
+    },
+    {
+      "id": "s8",
+      "note": "Final Board 3b — Record Badge + Golden Sparkles (x=180)",
+      "anchor": "hâlâ dilden",
+      "fallback_frac": 0.89,
+      "flash": false,
+      "camA": [180.0, 2.20, 4.55],
+      "camB": [180.0, 2.16, 4.75],
+      "lookA": [180.0, 2.22, -4.4],
+      "lookB": [180.0, 2.18, -4.4],
+      "focusDist": 6.4,
+      "focusRange": 5.5,
+      "maxBlur": 1.0,
+      "actors": {
+        "osman": { "x": 179.42, "z": -0.65, "face": "grin", "armL": "up", "armR": "up", "hop": 10, "talk": true },
+        "vatandas": { "x": 180.58, "z": -0.65, "face": "grin", "armL": "wave", "armR": "up", "hop": 10, "talk": false }
+      },
+      "fx": [
+        { "id": "recordBadge", "pos": [180.0, 1.72, -2.6], "scale": 0.78, "delay": 0.12, "sfx": "ding" }
+      ],
+      "sparkles": [180.0, 1.72, -2.5]
+    },
+    {
+      "id": "s9",
+      "note": "Seamless Loop Return to exact s0 Outdoor Framing (x=0)",
+      "anchor": "İşte bu yüzden",
+      "fallback_frac": 0.94,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [0.0, 2.10, 5.75],
+      "camB": [0.0, 2.02, 6.15],
+      "lookA": [0.0, 2.06, -2.2],
+      "lookB": [0.0, 1.98, -2.2],
+      "focusDist": 5.8,
+      "focusRange": 2.9,
+      "maxBlur": 2.4,
+      "actors": {
+        "osman": { "x": -0.62, "z": 0.2, "face": "grin", "armL": "hip", "armR": "point", "propR": "scroll", "talk": true },
+        "vatandas": { "x": 0.62, "z": 0.2, "face": "shock", "armL": "up", "armR": "up", "sweat": true, "talk": false }
+      }
+    }
+  ]
+}

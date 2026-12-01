@@ -1,0 +1,323 @@
+{
+  "slug": "v29_kuzey_kore_volvo",
+  "title": "1.000 Volvo Alıp 52 Yıldır Tek Kuruş Ödemeyen Ülke: Kuzey Kore ve İsveç!",
+  "mp4_name": "AKILALMAZ_v29_Kuzey_Kore_1000_Volvo.mp4",
+  "stability": 0.5,
+  "bpm": 124,
+  "music_seed": 29,
+  "youtube_title": "1.000 Volvo Alıp 52 Yıldır Tek Kuruş Ödemeyen Ülke! 🚗💸 #shorts",
+  "youtube_desc": "1974'te İsveç'ten 1.000 adet Volvo 144 alan Kuzey Kore 52 yıldır tek kuruş ödemedi. Faizle 342 milyon dolara ulaşan borç için İsveç hâlâ yılda iki kez fatura yolluyor — arabalar ise hâlâ Pyongyang'da taksi olarak çalışıyor!\n\n#Shorts #tarih #volvo #ilginçbilgiler #akılalmaz",
+  "ig_caption": "Borç isteyip 52 yıl görmezden gelen o arkadaşına gönder 👇\n\n1974'te Kuzey Kore, İsveç'ten 1.000 adet sıfır Volvo 144 sipariş etti ve tek kuruş ödemedi. Borç faizle 342 milyon dolara ulaştı; İsveç devleti hâlâ yılda iki kez fatura yolluyor, arabalar ise yarım milyon kilometrede hâlâ taksi olarak çalışıyor.\n\n#tarih #volvo #ilginçbilgiler #akılalmaz",
+  "cover_title": "1.000 VOLVO ALDI ÖDEMEDİ!",
+  "flow_prompt": "Vibrant 3D Pixar-style stylized historical cartoon illustration in 9:16 vertical, 1974 harbor pier with shiny vintage green Volvo 144 sedans unloaded from a cargo ship, stressed sweating Swedish diplomat holding an overflowing stack of unpaid invoices while a smug official in sunglasses dangles car keys, bold uppercase Turkish display title in upper 4:5 safe zone.",
+  "script_v4": "[excited] Bir ülke bin tane sıfır Volvo aldı ve elli iki yıldır tek bir kuruş bile ödemedi! [amused] Üstelik satan ülke hâlâ yılda iki kez düzenli fatura yolluyor! [curious] Tarihin en büyük araba vurgunu nasıl yaşandı? [dramatic] Bin dokuz yüz yetmiş dörtte İsveçli şirketler, hızla büyüyen yeni pazar görerek Kuzey Kore'ye bin adet yeşil Volvo yüz kırk dört ve maden ekipmanı sattı. [surprised] Gemiler limana indi, arabalar Pyongyang sokaklarına çıktı ama ödeme günü gelince tek kuruş ödenmedi! [dramatic] Volvo batmasın diye parayı İsveç devleti karşıladı, borç ise faizlerle tam üç yüz kırk iki milyon dolara fırladı! [amused] İsveç ihracat kurumu bugün bile altı ayda bir hatırlatma faturası gönderiyor, Kuzey Kore ise elli iki yıldır görüldü atıyor! [excited] Asıl komik detay: O arabalar o kadar sağlam çıktı ki, yarım milyon kilometreyi devirmiş hâlde hâlâ Pyongyang'da taksi olarak çalışıyor! [confident] İşte bu yüzden, bir ülke bin tane sıfır Volvo aldı ve elli iki yıldır tek kuruş ödemedi!",
+  "stage": {
+    "fogColor": "#98d4e8",
+    "skyTop": "#2c7ac4",
+    "skyMid": "#8cc8e8",
+    "skyBot": "#f7d486",
+    "groundA": "#5b8a47",
+    "groundB": "#4a7338",
+    "stoneA": "#827c72",
+    "stoneB": "#69645b",
+    "stoneGrout": "#34312d",
+    "curbColor": "#7d776d",
+    "plasterA": "#c9ad70",
+    "plasterB": "#b89b5d",
+    "plasterSpot": "#9e8145",
+    "horizonWall": false,
+    "sign": {
+      "title": "İSVEÇ → KUZEY KORE",
+      "subtitle": "1974 • 1.000 VOLVO 144 GL",
+      "bg": "#0c3c78",
+      "border": "#ffd60a",
+      "titleColor": "#ffd60a",
+      "subColor": "#ffffff"
+    },
+    "boards": [
+      {
+        "header": "1974: 1.000 SIFIR VOLVO!",
+        "line1": "İSVEÇ GEMİLERLE TESLİM ETTİ!",
+        "line2": "VOLVO 144 GL + MADEN MAKİNESİ",
+        "line3": "ÖDEME GÜNÜ: TEK KURUŞ YOK!",
+        "bg": "#0c3c78",
+        "accent": "#4dabf7",
+        "headerColor": "#ffd60a",
+        "desk": true
+      },
+      {
+        "header": "52 YILDIR $342 MİLYON!",
+        "line1": "PARAYI İSVEÇ DEVLETİ ÖDEDİ!",
+        "line2": "HER 6 AYDA BİR FATURA GİDİYOR",
+        "line3": "KUZEY KORE: 52 YILDIR GÖRÜLDÜ!",
+        "bg": "#9b111e",
+        "accent": "#ff6b6b",
+        "headerColor": "#ffd60a",
+        "desk": false
+      },
+      {
+        "header": "HÂLÂ TAKSİ OLARAK ÇALIŞIYOR!",
+        "line1": "500.000 KM'Yİ DEVİREN VOLVO'LAR!",
+        "line2": "İSVEÇ ELÇİLİĞİ: \"TAŞ GİBİ GİDİYOR\"",
+        "line3": "TARİHİN EN BÜYÜK ARABA VURGUNU!",
+        "bg": "#114b34",
+        "accent": "#51cf66",
+        "headerColor": "#ffd60a",
+        "desk": true
+      }
+    ]
+  },
+  "heroProp": {
+    "kind": "volvo_harbor"
+  },
+  "characters": [
+    {
+      "id": "isvec",
+      "coat": "#1d3557",
+      "pants": "#122138",
+      "skin": "#f5cbb0",
+      "hat": "hair",
+      "hatColor": "#e9c46a",
+      "glasses": "round",
+      "collar": true,
+      "collarColor": "#ffffff",
+      "tie": "#ffd60a",
+      "seed": 4
+    },
+    {
+      "id": "kore",
+      "coat": "#495057",
+      "pants": "#343a40",
+      "skin": "#f4c298",
+      "hat": "hair",
+      "hatColor": "#212529",
+      "glasses": "shades",
+      "collar": true,
+      "collarColor": "#343a40",
+      "seed": 11
+    }
+  ],
+  "fx": {
+    "year": { "year": "1974", "place": "İSVEÇ" },
+    "mark": { "symbol": "?", "bg": "#ffd60a" },
+    "badges": {
+      "hookBadge": { "top": "1.000 VOLVO!", "bottom": "52 YILDIR 0 TL!", "bg": "#e63946", "fg": "#ffffff" },
+      "board1Badge": { "top": "ÖDENMEDİ!", "bottom": "$73M → $342M!", "bg": "#ffd60a", "fg": "#1b141c" },
+      "board2Badge": { "top": "YILDA 2 FATURA!", "bottom": "52 YILDIR GÖRÜLDÜ!", "bg": "#22b8cf", "fg": "#1b141c" },
+      "recordBadge": { "top": "500.000 KM!", "bottom": "HÂLÂ TAKSİDE!", "bg": "#40c057", "fg": "#1b141c" }
+    }
+  },
+  "scenes": [
+    {
+      "id": "s0",
+      "note": "Three-Layer Hook Outdoor (x=0 — 1.000 Volvo + 0 TL badge visible from 0.05s for muted viewers!)",
+      "fallback_frac": 0.0,
+      "flash": false,
+      "camA": [0.0, 2.02, 6.15],
+      "camB": [0.0, 2.10, 5.65],
+      "lookA": [0.0, 1.98, -2.2],
+      "lookB": [0.0, 2.06, -2.2],
+      "focusDist": 5.8,
+      "focusRange": 3.0,
+      "maxBlur": 2.2,
+      "actors": {
+        "isvec": { "x": -0.62, "z": 0.2, "face": "shock", "armL": "up", "armR": "point", "propR": "clipboard", "sweat": true, "talk": true },
+        "kore": { "x": 0.62, "z": 0.2, "face": "smug", "armL": "hip", "armR": "wave", "talk": false }
+      },
+      "fx": [
+        { "id": "hookBadge", "pos": [0.68, 3.68, -1.6], "scale": 0.85, "delay": 0.05, "sfx": "pop" }
+      ]
+    },
+    {
+      "id": "s1",
+      "note": "Quick Final Flash (x=180 — Twice-a-year invoice punch)",
+      "anchor": "Üstelik satan",
+      "fallback_frac": 0.12,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [180.0, 2.15, 4.95],
+      "camB": [180.0, 2.22, 4.5],
+      "lookA": [180.0, 2.12, -4.4],
+      "lookB": [180.0, 2.20, -4.4],
+      "focusDist": 6.5,
+      "focusRange": 5.0,
+      "maxBlur": 1.3,
+      "actors": {
+        "isvec": { "x": 179.42, "z": -0.65, "face": "pained", "armL": "facepalm", "armR": "up", "propR": "clipboard", "sweat": true, "talk": true },
+        "kore": { "x": 180.58, "z": -0.65, "face": "grin", "armL": "wave", "armR": "hip", "talk": false }
+      },
+      "fx": [
+        { "id": "board2Badge", "pos": [180.0, 1.72, -2.6], "scale": 0.74, "delay": 0.12, "sfx": "pop" }
+      ]
+    },
+    {
+      "id": "s2",
+      "note": "Curiosity Gap Close-Up (x=0 — ? Mark)",
+      "anchor": "Tarihin en büyük",
+      "fallback_frac": 0.21,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [0.1, 1.92, 4.75],
+      "camB": [0.1, 1.98, 4.25],
+      "lookA": [0.1, 1.88, -2.0],
+      "lookB": [0.1, 1.94, -2.0],
+      "focusDist": 4.5,
+      "focusRange": 2.4,
+      "maxBlur": 2.6,
+      "actors": {
+        "isvec": { "x": 0.1, "z": 0.2, "face": "nervous", "armL": "shrug", "armR": "shrug", "propR": "clipboard", "sweat": true, "talk": true },
+        "kore": { "hidden": true }
+      },
+      "fx": [
+        { "id": "mark", "pos": [0.15, 2.92, -0.25], "scale": 0.80, "delay": 0.10, "sfx": "pop" }
+      ]
+    },
+    {
+      "id": "s3",
+      "note": "Year Card 1974 İsveç (x=0 — Green Volvo 144 harbor delivery)",
+      "anchor": "Bin dokuz yüz yetmiş",
+      "fallback_frac": 0.29,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [0.0, 2.05, 5.95],
+      "camB": [0.0, 2.0, 5.45],
+      "lookA": [0.0, 2.02, -2.2],
+      "lookB": [0.0, 1.98, -2.2],
+      "focusDist": 6.0,
+      "focusRange": 5.5,
+      "maxBlur": 1.2,
+      "actors": {
+        "isvec": { "x": -0.60, "z": 0.2, "face": "smile", "armL": "hip", "armR": "point", "propR": "clipboard", "talk": true },
+        "kore": { "x": 0.60, "z": 0.2, "face": "grin", "armL": "wave", "talk": false }
+      },
+      "fx": [
+        { "id": "year", "pos": [0.55, 3.05, -1.6], "scale": 0.88, "delay": 0.14, "sfx": "pop" }
+      ]
+    },
+    {
+      "id": "s4",
+      "note": "Board 1 — Ships landed, 0 payment! (x=60)",
+      "anchor": "Gemiler limana",
+      "fallback_frac": 0.42,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [60.0, 2.15, 4.95],
+      "camB": [60.0, 2.22, 4.45],
+      "lookA": [60.0, 2.12, -4.4],
+      "lookB": [60.0, 2.20, -4.4],
+      "focusDist": 6.5,
+      "focusRange": 5.5,
+      "maxBlur": 1.1,
+      "actors": {
+        "isvec": { "x": 59.42, "z": -0.65, "face": "shock", "armL": "up", "armR": "point", "propR": "clipboard", "sweat": true, "talk": true },
+        "kore": { "x": 60.58, "z": -0.65, "face": "smug", "armL": "hip", "armR": "wave", "talk": false }
+      },
+      "fx": [
+        { "id": "board1Badge", "pos": [60.0, 1.72, -2.6], "scale": 0.74, "delay": 0.18, "sfx": "pop" }
+      ]
+    },
+    {
+      "id": "s5",
+      "note": "Board 2a — Sweden State Covered & $342M Debt! (x=120)",
+      "anchor": "Volvo batmasın",
+      "fallback_frac": 0.54,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [120.0, 2.12, 4.85],
+      "camB": [120.0, 2.18, 4.35],
+      "lookA": [120.0, 2.14, -4.4],
+      "lookB": [120.0, 2.22, -4.4],
+      "focusDist": 6.2,
+      "focusRange": 5.5,
+      "maxBlur": 1.1,
+      "actors": {
+        "isvec": { "x": 119.42, "z": -0.65, "face": "pained", "armL": "facepalm", "armR": "up", "sweat": true, "hop": 10, "talk": true },
+        "kore": { "x": 120.58, "z": -0.65, "face": "grin", "armL": "hip", "armR": "hip", "talk": false }
+      }
+    },
+    {
+      "id": "s6",
+      "note": "Board 2b — EKN Twice-a-Year Reminder, Ghosted for 52 Years! (x=120)",
+      "anchor": "İsveç ihracat",
+      "fallback_frac": 0.66,
+      "flash": false,
+      "camA": [120.0, 2.18, 4.45],
+      "camB": [120.0, 2.12, 4.85],
+      "lookA": [120.0, 2.18, -4.4],
+      "lookB": [120.0, 2.12, -4.4],
+      "focusDist": 6.2,
+      "focusRange": 5.5,
+      "maxBlur": 1.1,
+      "actors": {
+        "isvec": { "x": 119.42, "z": -0.65, "face": "stern", "armL": "up", "armR": "point", "propR": "clipboard", "sweat": true, "talk": true },
+        "kore": { "x": 120.58, "z": -0.65, "face": "smug", "armL": "shrug", "armR": "wave", "hop": 10, "talk": false }
+      },
+      "fx": [
+        { "id": "board2Badge", "pos": [120.0, 1.72, -2.6], "scale": 0.76, "delay": 0.14, "sfx": "boing" }
+      ]
+    },
+    {
+      "id": "s7",
+      "note": "Final Board 3a — Still Running as Taxis at 500,000 km! (x=180)",
+      "anchor": "Asıl komik detay",
+      "fallback_frac": 0.78,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [180.0, 2.12, 5.05],
+      "camB": [180.0, 2.20, 4.55],
+      "lookA": [180.0, 2.14, -4.4],
+      "lookB": [180.0, 2.22, -4.4],
+      "focusDist": 6.4,
+      "focusRange": 5.5,
+      "maxBlur": 1.0,
+      "actors": {
+        "isvec": { "x": 179.42, "z": -0.65, "face": "smile", "armL": "up", "armR": "wave", "talk": true },
+        "kore": { "x": 180.58, "z": -0.65, "face": "grin", "armL": "wave", "armR": "up", "talk": false }
+      }
+    },
+    {
+      "id": "s8",
+      "note": "Final Board 3b — 500.000 KM Record Badge + Golden Sparkles (x=180)",
+      "anchor": "yarım milyon",
+      "fallback_frac": 0.86,
+      "flash": false,
+      "camA": [180.0, 2.20, 4.55],
+      "camB": [180.0, 2.16, 4.75],
+      "lookA": [180.0, 2.22, -4.4],
+      "lookB": [180.0, 2.18, -4.4],
+      "focusDist": 6.4,
+      "focusRange": 5.5,
+      "maxBlur": 1.0,
+      "actors": {
+        "isvec": { "x": 179.42, "z": -0.65, "face": "grin", "armL": "up", "armR": "up", "hop": 10, "talk": true },
+        "kore": { "x": 180.58, "z": -0.65, "face": "grin", "armL": "wave", "armR": "up", "hop": 10, "talk": false }
+      },
+      "fx": [
+        { "id": "recordBadge", "pos": [180.0, 1.72, -2.6], "scale": 0.78, "delay": 0.12, "sfx": "ding" }
+      ],
+      "sparkles": [180.0, 1.72, -2.5]
+    },
+    {
+      "id": "s9",
+      "note": "Seamless Loop Return to exact s0 Outdoor Framing (x=0)",
+      "anchor": "İşte bu yüzden",
+      "fallback_frac": 0.93,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [0.0, 2.10, 5.75],
+      "camB": [0.0, 2.02, 6.15],
+      "lookA": [0.0, 2.06, -2.2],
+      "lookB": [0.0, 1.98, -2.2],
+      "focusDist": 5.8,
+      "focusRange": 3.0,
+      "maxBlur": 2.2,
+      "actors": {
+        "isvec": { "x": -0.62, "z": 0.2, "face": "shock", "armL": "up", "armR": "point", "propR": "clipboard", "sweat": true, "talk": true },
+        "kore": { "x": 0.62, "z": 0.2, "face": "smug", "armL": "hip", "armR": "wave", "talk": false }
+      },
+      "fx": [
+        { "id": "hookBadge", "pos": [0.68, 3.68, -1.6], "scale": 0.85, "delay": 0.05, "sfx": "pop" }
+      ]
+    }
+  ]
+}

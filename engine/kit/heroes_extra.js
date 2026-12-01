@@ -759,6 +759,86 @@ function galataBridge(ctx) {
   };
 }
 
+// === 1974 İSVEÇ – KUZEY KORE: 1.000 VOLVO 144 LİMAN DİORAMASI ===
+function makeVolvo144(ctx, color = '#2f7a4d') {
+  const { THREE, tbox, tcyl } = ctx;
+  const g = new THREE.Group();
+  // Classic boxy 1974 Volvo 144 sedan silhouette
+  g.add(tbox(2.35, 0.56, 1.08, color, 0, 0.44, 0));
+  g.add(tbox(1.32, 0.48, 0.98, color, -0.05, 0.92, 0));
+  g.add(tbox(1.18, 0.34, 1.02, '#a8dadc', -0.05, 0.92, 0)); // windows
+  g.add(tbox(0.08, 0.24, 0.92, '#dee2e6', 1.18, 0.48, 0));  // chrome grille
+  g.add(tbox(2.44, 0.12, 1.14, '#adb5bd', 0, 0.22, 0));     // bumpers
+  // Yellow headlights
+  g.add(tbox(0.08, 0.14, 0.18, '#ffd60a', 1.2, 0.52, -0.34));
+  g.add(tbox(0.08, 0.14, 0.18, '#ffd60a', 1.2, 0.52, 0.34));
+  // 4 chunky cartoon wheels
+  for (const [wx, wz] of [[-0.72, 0.56], [0.72, 0.56], [-0.72, -0.56], [0.72, -0.56]]) {
+    const w = tcyl(0.24, 0.24, 0.18, 12, '#212529', wx, 0.24, wz);
+    w.rotation.x = Math.PI / 2;
+    g.add(w);
+  }
+  return g;
+}
+
+function volvoHarbor(ctx) {
+  const { THREE, heroGroup, tbox, tcyl, toonMat } = ctx;
+  // Sea water + concrete harbor pier
+  const water = makeWater(THREE, toonMat, 26, 12, '#2678b8');
+  water.position.set(0, 0.04, -1.5);
+  heroGroup.add(water);
+  heroGroup.add(tbox(16, 0.55, 3.6, '#adb5bd', 0, 0.28, 1.6));
+
+  // Cargo freighter docked behind pier + harbor crane
+  heroGroup.add(tbox(9.5, 1.8, 2.6, '#c92a2a', -0.6, 0.95, -2.6));
+  heroGroup.add(tbox(9.6, 0.45, 2.7, '#212529', -0.6, 2.0, -2.6));
+  heroGroup.add(tbox(2.4, 2.1, 2.2, '#f8f9fa', 2.4, 3.1, -2.6));
+  heroGroup.add(tcyl(0.32, 0.36, 1.4, 12, '#ffd60a', 2.4, 4.7, -2.6));
+  // Shipping containers on deck
+  heroGroup.add(tbox(2.2, 1.0, 1.4, '#1d3557', -3.2, 2.7, -2.6));
+  heroGroup.add(tbox(2.2, 1.0, 1.4, '#2f7a4d', -0.7, 2.7, -2.6));
+
+  // Harbor crane swinging on left
+  heroGroup.add(tbox(0.5, 5.2, 0.5, '#ffd60a', -4.2, 2.8, -0.4));
+  const jib = tbox(4.8, 0.32, 0.32, '#ffd60a', -2.2, 5.3, -0.4);
+  jib.rotation.z = 0.14;
+  heroGroup.add(jib);
+
+  // 3 classic green 1974 Volvo 144 sedans rolling off the pier!
+  const cars = [];
+  const colors = ['#2f7a4d', '#3a8f5c', '#26633e'];
+  for (let i = 0; i < 3; i++) {
+    const car = makeVolvo144(ctx, colors[i]);
+    car.position.set(-4.2 + i * 3.8, 0.56, 1.8);
+    car.scale.setScalar(0.86);
+    heroGroup.add(car);
+    cars.push({ car, i });
+  }
+
+  // Floating unpaid invoice sheets drifting upward in the air
+  const bills = [];
+  for (let i = 0; i < 4; i++) {
+    const b = new THREE.Group();
+    b.add(tbox(0.68, 0.88, 0.04, '#fff9db', 0, 0, 0));
+    b.add(tbox(0.52, 0.16, 0.06, '#e63946', 0, 0.14, 0.02));
+    heroGroup.add(b);
+    bills.push({ b, i });
+  }
+
+  return (t) => {
+    for (const c of cars) {
+      const x = (((t * 1.15 + c.i * 3.8) % 11.4) - 5.7);
+      c.car.position.x = x;
+      c.car.position.y = 0.56 + Math.abs(Math.sin(t * 7 + c.i)) * 0.04;
+    }
+    for (const B of bills) {
+      const cyc = (t * 0.35 + B.i * 0.25) % 1;
+      B.b.position.set(-2.4 + B.i * 1.6 + Math.sin(t * 2.5 + B.i) * 0.3, 2.8 + cyc * 3.8, 0.4);
+      B.b.rotation.z = Math.sin(t * 3.2 + B.i) * 0.28;
+    }
+  };
+}
+
 export const EXTRA_HEROES = {
   halic_chain: halicChain,
   ships_hill: shipsHill,
@@ -773,4 +853,5 @@ export const EXTRA_HEROES = {
   lagari_rocket: lagariRocket,
   bosphorus_physics: bosphorusPhysics,
   galata_bridge: galataBridge,
+  volvo_harbor: volvoHarbor,
 };

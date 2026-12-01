@@ -769,6 +769,34 @@
     "duration": 59.29
   },
   {
+    "slug": "v29_kuzey_kore_volvo",
+    "title": "1.000 Volvo Alıp 52 Yıldır Tek Kuruş Ödemeyen Ülke: Kuzey Kore ve İsveç!",
+    "status": "Hazır",
+    "script": "Bir ülke bin tane sıfır Volvo aldı ve elli iki yıldır tek bir kuruş bile ödemedi! Üstelik satan ülke hâlâ yılda iki kez düzenli fatura yolluyor! Tarihin en büyük araba vurgunu nasıl yaşandı? Bin dokuz yüz yetmiş dörtte İsveçli şirketler, hızla büyüyen yeni pazar görerek Kuzey Kore'ye bin adet yeşil Volvo yüz kırk dört ve maden ekipmanı sattı. Gemiler limana indi, arabalar Pyongyang sokaklarına çıktı ama ödeme günü gelince tek kuruş ödenmedi! Volvo batmasın diye parayı İsveç devleti karşıladı, borç ise faizlerle tam üç yüz kırk iki milyon dolara fırladı! İsveç ihracat kurumu bugün bile altı ayda bir hatırlatma faturası gönderiyor, Kuzey Kore ise elli iki yıldır görüldü atıyor! Asıl komik detay: O arabalar o kadar sağlam çıktı ki, yarım milyon kilometreyi devirmiş hâlde hâlâ Pyongyang'da taksi olarak çalışıyor! İşte bu yüzden, bir ülke bin tane sıfır Volvo aldı ve elli iki yıldır tek kuruş ödemedi!",
+    "meta": {
+      "youtube": {
+        "title": "1.000 Volvo Alıp 52 Yıldır Tek Kuruş Ödemeyen Ülke! 🚗💸 #shorts",
+        "description": "1974'te İsveç'ten 1.000 adet Volvo 144 alan Kuzey Kore 52 yıldır tek kuruş ödemedi. Faizle 342 milyon dolara ulaşan borç için İsveç hâlâ yılda iki kez fatura yolluyor — arabalar ise hâlâ Pyongyang'da taksi olarak çalışıyor!\n\n#Shorts #tarih #volvo #ilginçbilgiler #akılalmaz"
+      },
+      "instagram": {
+        "caption": "Borç isteyip 52 yıl görmezden gelen o arkadaşına gönder 👇\n\n1974'te Kuzey Kore, İsveç'ten 1.000 adet sıfır Volvo 144 sipariş etti ve tek kuruş ödemedi. Borç faizle 342 milyon dolara ulaştı; İsveç devleti hâlâ yılda iki kez fatura yolluyor, arabalar ise yarım milyon kilometrede hâlâ taksi olarak çalışıyor.\n\n#tarih #volvo #ilginçbilgiler #akılalmaz"
+      },
+      "cover_title": "1.000 VOLVO ALDI ÖDEMEDİ!",
+      "flow_prompt": "Vibrant 3D Pixar-style stylized historical cartoon illustration in 9:16 vertical, 1974 harbor pier with shiny vintage green Volvo 144 sedans unloaded from a cargo ship, stressed sweating Swedish diplomat holding an overflowing stack of unpaid invoices while a smug official in sunglasses dangles car keys, bold uppercase Turkish display title in upper 4:5 safe zone."
+    },
+    "words": 146,
+    "frames": 1630,
+    "voice": "files/v29_kuzey_kore_volvo/work/voice.mp3",
+    "qa": "files/v29_kuzey_kore_volvo/out/qa_sheet.jpg",
+    "video": "files/v29_kuzey_kore_volvo/out/AKILALMAZ_v29_Kuzey_Kore_1000_Volvo.mp4",
+    "fileName": "AKILALMAZ_v29_Kuzey_Kore_1000_Volvo.mp4",
+    "sizeMB": 14.0,
+    "updated": "2026-12-01T12:52:15.501819+00:00",
+    "width": 1080,
+    "height": 1920,
+    "duration": 54.33
+  },
+  {
     "slug": "long01_1453_karadan_gemiler",
     "title": "1453: Fatih 70 Gemiyi Bir Gecede Karadan Nasıl Yürüttü?",
     "status": "Hazır",

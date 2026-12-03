@@ -36,6 +36,8 @@ AUTO_SCHEDULE = os.getenv("AUTO_SCHEDULE", "true").lower() == "true"
 REPO_DIR = Path(__file__).resolve().parent.parent
 VIDEOS_JSON = REPO_DIR / "videos.json"
 HEADERS = {"X-API-Key": API_KEY, "Content-Type": "application/json"}
+STORY_REQUEST_ATTEMPTS = 4
+RETRYABLE_STORY_STATUS_CODES = {429, 500, 502, 503, 504}
 
 
 def load_videos() -> list[dict]:
@@ -54,14 +56,26 @@ def next_video_number(videos: list[dict]) -> int:
 
 
 def fetch_story(existing_titles: list[str]) -> dict:
-    r = requests.post(
-        f"{API_URL}/api/ai/generate-story",
-        headers=HEADERS,
-        json={"existing_titles": existing_titles, "topic_hint": TOPIC_HINT},
-        timeout=90,
-    )
-    r.raise_for_status()
-    return r.json()["story"]
+    for attempt in range(STORY_REQUEST_ATTEMPTS):
+        try:
+            r = requests.post(
+                f"{API_URL}/api/ai/generate-story",
+                headers=HEADERS,
+                json={"existing_titles": existing_titles, "topic_hint": TOPIC_HINT},
+                timeout=90,
+            )
+            r.raise_for_status()
+            return r.json()["story"]
+        except requests.HTTPError as exc:
+            status_code = getattr(getattr(exc, "response", None), "status_code", None)
+            if status_code not in RETRYABLE_STORY_STATUS_CODES or attempt == STORY_REQUEST_ATTEMPTS - 1:
+                raise
+        except (requests.ConnectionError, requests.Timeout):
+            if attempt == STORY_REQUEST_ATTEMPTS - 1:
+                raise
+        time.sleep(2**attempt)
+
+    raise RuntimeError("Story generation retry loop exited unexpectedly")
 
 
 def synthesize_elevenlabs(text: str, out_mp3: Path) -> tuple[float, list[dict]]:

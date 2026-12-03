@@ -148,7 +148,7 @@ BRAND_DEFAULT_TAGS: dict[str, list[str]] = {
     "akilalmaz": ["shorts", "akılalmaz", "ilginç bilgiler", "absürt tarih", "gerçek hikayeler", "kısa animasyon", "keşfet"],
     "kadimanadolu": ["shorts", "kadim anadolu", "anadolu tarihi", "tarih", "arkeoloji", "türkiye tarihi", "belgesel", "keşfet"],
     "likyastudios": ["shorts", "likya studios", "yapay zeka", "animasyon", "kısa film", "keşfet"],
-    "foodballstv": ["shorts", "foodballstv", "food animation", "cute food", "3d animation", "funny shorts", "viral"],
+    "foodballstv": ["shorts", "whoownsfood", "foodballstv", "food animation", "cute food", "3d animation", "funny shorts", "viral"],
 }
 
 

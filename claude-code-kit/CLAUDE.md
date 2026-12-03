@@ -8,7 +8,7 @@ ve ilgili **YouTube + Instagram** kanallarına otomatik planla.
 - `akilalmaz` → AKILALMAZ (Absürt tarih & gerçek hikâyeler)
 - `kadimanadolu` → Kadim Anadolu (`@kadimanadoluu` / `@kadimanadollu`)
 - `likyastudios` → Likya Studios (`@likyastudios`)
-- `foodballstv` → FoodBallsTV (`@FoodBallsTV` / `@foodballstv`)
+- `foodballstv` → WhoOwnsFood / FoodBallsTV (YT `@WhoOwnsFood` · IG `@foodballstv`)
 
 ## Komut Şablonu
 ```bash

@@ -679,7 +679,7 @@ const BRANDS_LIST = [
   { id: 'akilalmaz',    label: 'AKILALMAZ',     icon: '⚡', handles: '@akilalmaz' },
   { id: 'kadimanadolu', label: 'Kadim Anadolu', icon: '🏛️', handles: '@kadimanadoluu · @kadimanadollu' },
   { id: 'likyastudios', label: 'Likya Studios', icon: '🎬', handles: '@likyastudios' },
-  { id: 'foodballstv',  label: 'FoodBallsTV',   icon: '🍔', handles: '@FoodBallsTV · @foodballstv' },
+  { id: 'foodballstv',  label: 'WhoOwnsFood',   icon: '🍔', handles: 'YT @WhoOwnsFood · IG @foodballstv' },
 ];
 const brandLabel = id => {
   const b = BRANDS_LIST.find(x => x.id === id);
@@ -849,7 +849,7 @@ const BRAND_COVER_CONFIG = {
     typographyPrompt: 'ultra-bold chunky glossy 3D pop-art bright yellow and white display lettering with thick dark espresso-crimson outline and energetic appetizing drop shadow',
     canvasStyle: { fontFamily: '"Inter Tight", Impact, sans-serif', weight: '800', fill1: '#FFE047', fill2: '#FFFFFF', stroke: '#4A0F0A', shadow: 'rgba(30,6,4,0.9)', accent: '#FF5733', italic: false },
     styles: [
-      { id: 'foodballs_3d',     label: '🍔 FoodBalls 3D Pop', suffix: ', ultra-appetizing Pixar-grade 3D glossy food mascot and gourmet close-up, playful dynamic sauce splash, crispy golden highlights, vibrant pop-art studio backdrop, juicy rim light' },
+      { id: 'foodballs_3d',     label: '🍔 WhoOwnsFood 3D Pop', suffix: ', ultra-appetizing Pixar-grade 3D glossy food mascot and gourmet close-up, playful dynamic sauce splash, crispy golden highlights, vibrant pop-art studio backdrop, juicy rim light' },
       { id: 'foodballs_street', label: 'Sokak Lezzeti',       suffix: ', mouth-watering commercial food photography with dynamic sizzling steam, melted cheese pull, dramatic warm neon street-food bokeh, ultra-sharp macro texture' },
       { id: 'foodballs_toon',   label: 'Maskot Karikatür',    suffix: ', energetic bold 2D/3D hybrid cartoon food character illustration, thick glossy outlines, explosive comic action lines, bright sunny saturated colors' },
       { id: 'minimal',          label: 'Pop Vektör',          suffix: ', vibrant bold pop-art vector food poster, punchy complementary colors, clean high-contrast silhouette' },
@@ -858,7 +858,7 @@ const BRAND_COVER_CONFIG = {
     buildPrompt: (title, desc) => {
       const topic = _cleanTopicText(title, 110) || 'playful gourmet food character';
       const ctx = _cleanTopicText(desc, 160);
-      return `Vertical 9:16 click-to-unpause ultra-appetizing playful 3D food entertainment Shorts cover for FoodBallsTV showcasing: "${topic}".${ctx ? ' Scene details: ' + ctx + '.' : ''} Glossy crispy textures, rising steam, expressive fun character energy, vibrant warm orange-gold-red studio pop lighting, clean upper safe-zone breathing room for punchy display typography.`;
+      return `Vertical 9:16 click-to-unpause ultra-appetizing playful 3D food entertainment Shorts cover for WhoOwnsFood (FoodBallsTV) showcasing: "${topic}".${ctx ? ' Scene details: ' + ctx + '.' : ''} Glossy crispy textures, rising steam, expressive fun character energy, vibrant warm orange-gold-red studio pop lighting, clean upper safe-zone breathing room for punchy display typography.`;
     },
   },
 };
@@ -2630,7 +2630,7 @@ function renderCoverStudio(el) {
         <div>
           <div class="eyebrow">BÖLÜM II · 4 MARKA GÖRSEL ATÖLYE</div>
           <h2>Kapak & <span class="serif">Thumbnail</span> Stüdyosu</h2>
-          <p>4 markanın (<b>AKILALMAZ, Kadim Anadolu, Likya Studios, FoodBallsTV</b>) <code class="mono">/api/schedule</code> üzerinden yüklenen/planlanan tüm videolarını ve arşiv içeriklerini markaya özel kapak stilleriyle Vertex AI'da üretin.</p>
+          <p>4 markanın (<b>AKILALMAZ, Kadim Anadolu, Likya Studios, WhoOwnsFood / FoodBallsTV</b>) <code class="mono">/api/schedule</code> üzerinden yüklenen/planlanan tüm videolarını ve arşiv içeriklerini markaya özel kapak stilleriyle Vertex AI'da üretin.</p>
         </div>
         <div class="row">
           <span class="badge b-coral mono">${readyCount} / ${filtered.length} Görsel Hazır</span>
@@ -3607,7 +3607,7 @@ function renderSchedule(el) {
         <div>
           <div class="eyebrow">BÖLÜM III · 4 MARKA YOUTUBE & INSTAGRAM YAYIN MERKEZİ</div>
           <h2>Yayın Planı & <span class="serif">YouTube / Instagram</span> Masası</h2>
-          <p>Her marka (<b>AKILALMAZ, Kadim Anadolu, Likya Studios, FoodBallsTV</b>) için <b>YouTube Shorts</b> ve <b>Instagram Reels</b> videolarını ayrı ayrı veya birlikte planlayıp yayınlayın.</p>
+          <p>Her marka (<b>AKILALMAZ, Kadim Anadolu, Likya Studios, WhoOwnsFood / FoodBallsTV</b>) için <b>YouTube Shorts</b> ve <b>Instagram Reels</b> videolarını ayrı ayrı veya birlikte planlayıp yayınlayın.</p>
         </div>
         <div class="row">
           <button class="btn primary" ${!apiUrl?'disabled':''} onclick="openUploadModal('${activeBrand}', 'ALL')">➕ Ortak (YT + IG) Planla</button>
@@ -3784,7 +3784,7 @@ function renderSettings(el) {
         <div>
           <div class="eyebrow">BÖLÜM VI · SİSTEM & ÇOKLU MARKA OAUTH</div>
           <h2>Stüdyo <span class="serif">Ayarları</span></h2>
-          <p>Cloud Run API bağlantısını ve 4 markanızın (<b>AKILALMAZ, Kadim Anadolu, Likya Studios, FoodBallsTV</b>) YouTube & Instagram kanallarını buradan eşleştirin.</p>
+          <p>Cloud Run API bağlantısını ve 4 markanızın (<b>AKILALMAZ, Kadim Anadolu, Likya Studios, WhoOwnsFood / FoodBallsTV</b>) YouTube & Instagram kanallarını buradan eşleştirin.</p>
         </div>
         ${stBadge}
       </div>

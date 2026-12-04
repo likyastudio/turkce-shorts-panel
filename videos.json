@@ -879,5 +879,33 @@
     "width": 1920,
     "height": 1080,
     "duration": 218.83
+  },
+  {
+    "slug": "long04_yapay_zeka_halusinasyon",
+    "title": "Yapay Zekâ Gerçekte Nasıl Düşünüyor? Neden Kendinden Emin Yalan Söylüyor?",
+    "status": "Hazır",
+    "script": "[dramatic] Bir yapay zekâ, hiç var olmayan altı mahkeme kararını uydurdu ve iki avukat bunları gerçek diye mahkemeye sundu! [surprised] Başka bir yapay zekâ ise tek bir yanlış cevapla Google'ın şirket değerinden yaklaşık yüz milyar dolar sildi. [curious] Peki yapay zekâ gerçekte nasıl düşünüyor ve neden bu kadar kendinden emin yalan söylüyor?\n\n[dramatic] Önce işin sırrını söyleyeyim: ChatGPT gibi sohbet yapay zekâları aslında bir sonraki parçayı tahmin eden dev makinelerdir. [curious] Bu parçalara token deniyor, bir token kabaca bir kelimenin bir kısmı. Model cümleni token'lara böler ve sadece tek bir soru sorar: Bundan sonra hangi token gelir? [excited] Milyarlarca sayfa metinle eğitilen model, her adımda binlerce olasılığı puanlar ve içlerinden birini seçer. Cümle böyle token token kurulur! [amused] Yani sen bir soru sorduğunda aslında bir sayı oyunu başlıyor: Türkçe gibi eklemeli dillerde kelimeler daha çok parçaya bölünür, ama mantık değişmez. Model, cevabın ilk token'ını seçer, onu cümleye ekler ve aynı soruyu yeniden sorar. Bu döngü cevap bitene kadar saniyede onlarca kez tekrarlanır.\n\n[serious] Bu sistemin mimarisinin adı Transformer ve iki bin on yedide yayımlanan Attention Is All You Need makalesiyle doğdu. [curious] Model, cümledeki hangi kelimenin hangisine dikkat etmesi gerektiğini öğrenir. Örneğin banka kelimesinde para mı yoksa nehir kıyısı mı kastedildiğini çevresindeki kelimelerden anlar. [dramatic] Ama tek başına bir model, bir veri tabanına bakıp doğrulama yapmaz. Öğrendiği örüntülerden tahmin üretir! [curious] Bu yüzden akıcı yazması, doğru yazdığı anlamına gelmez. Dil bilgisi kusursuz, ses tonu güvenli, ama içerik uydurma olabilir. İnsan beyni akıcı konuşanı bilgili sanma eğilimindedir ve işte tuzak da burada!\n\n[dramatic] İşte halüsinasyon tam burada doğuyor! [curious] Model bilmediği bir konuyla karşılaşsa bile bir sonraki token'ı seçmek zorunda ve en akla yatkın görünen devamı yazar. İçinde, doğru mu diye kontrol eden bir iç ses yok! [surprised] Haziran iki bin yirmi üçte New York'ta iki avukat ve hukuk büroları, ChatGPT'nin uydurduğu altı sahte dava kararını mahkemeye sundu. Hâkim toplam beş bin dolar para cezası kesti! [amused] Şubat iki bin yirmi üçte ise Google'ın Bard'ı, James Webb teleskobu hakkında yanlış bilgi verdi ve Alphabet yaklaşık yüz milyar dolar piyasa değeri kaybetti.\n\n[serious] Peki neden hâlâ sürüyor? Eylül iki bin yirmi beşte OpenAI araştırmacıları bir makale yayımladı. [confident] Sonuç şaşırtıcı: Çoğu test yalnızca doğru cevabı puanlıyor, bilmiyorum demenin ise puanı sıfır. Yani model, sınavda boş bırakmaktansa tahmin yürüten bir öğrenci gibi eğitiliyor. [curious] Tahmin ederse bazen doğru çıkar, bilmiyorum derse kesin sıfır alır! [dramatic] Araştırmacılara göre çözüm de burada: Testlerin puanlama kuralını değiştirip emin olmadan verilen yanlış cevabı cezalandırmak, belirsizliği dürüstçe söylemeyi ödüllendirmek gerekiyor. [serious] Yani halüsinasyon gizemli bir arıza değil, modelin nasıl öğrendiğinin ve nasıl notlandırıldığının doğal sonucu!\n\n[confident] Peki ne yapmalı? Önemli bir bilgiyi mutlaka kaynağından kontrol et. Sayılara, tarihlere ve alıntılara özellikle şüpheyle bak ve yapay zekânın verdiği kaynağı kendin aç. [excited] Yapay zekâ harika bir yardımcı, ama düşünen bir bilge değil, olasılıkla konuşan bir tahmin ustası! [curious] Bir sonraki sefer ondan bir cevap aldığında şunu sor: Bu bilgi nereden geliyor ve ben bunu nereden doğrulayabilirim? [excited] Sana en çok hangi cevabı uydurdu? Yorumlarda anlat!",
+    "meta": {
+      "youtube": {
+        "title": "Yapay Zekâ Neden Kendinden Emin Yalan Söylüyor? Token, Halüsinasyon ve 100 Milyar Dolarlık Hata",
+        "description": "Bir yapay zekâ hiç var olmayan 6 mahkeme kararı uydurdu, bir başkası ise tek bir yanlış cevapla Google'ın değerinden yaklaşık 100 milyar dolar sildi. Peki yapay zekâ gerçekte nasıl çalışıyor ve neden bu kadar kendinden emin yalan söylüyor?\n\nBu videoda token mantığını, Transformer mimarisini, 2023'teki sahte dava kararları olayını, Google Bard hatasını ve OpenAI'nin Eylül 2025 tarihli \"Why Language Models Hallucinate\" makalesinin bulgularını sade bir dille anlatıyoruz.\n\n00:00 Mahkemeye Giden Sahte Kararlar ve 100 Milyar Dolarlık Hata\n00:20 Token Nedir? Yapay Zekâ Sıradaki Parçayı Tahmin Eder\n01:05 Transformer ve \"Attention Is All You Need\"\n01:43 Halüsinasyon Nasıl Doğar? Avukat ve Bard Vakaları\n02:16 Neden Hâlâ Yalan Söylüyor? OpenAI Araştırması\n02:55 Yapay Zekâya Nasıl Güvenmeli?\n\nKaynaklar: Mata v. Avianca (S.D.N.Y., 22 Haziran 2023), Reuters/CNN Bard haberleri (Şubat 2023), Kalai ve diğerleri, \"Why Language Models Hallucinate\" (arXiv:2509.04664).\n\n#yapayzeka #chatgpt #halüsinasyon #teknoloji #bilim"
+      },
+      "instagram": {
+        "caption": ""
+      },
+      "cover_title": "YAPAY ZEKÂ NEDEN YALAN SÖYLÜYOR?",
+      "flow_prompt": "Vibrant 3D Pixar-style stylized tech cartoon YouTube thumbnail in 16:9 widescreen, a friendly glowing robot head with a neural network of golden and blue nodes confidently pointing at a floating fake legal document stamped with a red question mark, a small shocked cartoon lawyer beside it, dark navy futuristic server room background, clear empty dark upper area, zero text."
+    },
+    "words": 496,
+    "frames": 6046,
+    "voice": "files/long04_yapay_zeka_halusinasyon/work/voice.mp3",
+    "qa": "files/long04_yapay_zeka_halusinasyon/out/qa_sheet.jpg",
+    "video": "files/long04_yapay_zeka_halusinasyon/out/AKILALMAZ_Yapay_Zeka_Neden_Yalan_Soyluyor_16x9.mp4",
+    "fileName": "AKILALMAZ_Yapay_Zeka_Neden_Yalan_Soyluyor_16x9.mp4",
+    "sizeMB": 39.6,
+    "updated": "2026-12-04T14:12:45.924442+00:00",
+    "width": 1920,
+    "height": 1080,
+    "duration": 201.37
   }
 ]

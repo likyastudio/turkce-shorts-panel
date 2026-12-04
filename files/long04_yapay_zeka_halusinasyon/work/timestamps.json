@@ -1,0 +1,2985 @@
+{
+  "voice_id": "jdpQqF5lMnLWcXlPOnAU",
+  "model": "eleven_v4",
+  "duration": 201.168,
+  "words": [
+    {
+      "word": "Bir",
+      "start": 0.16,
+      "end": 0.32
+    },
+    {
+      "word": "yapay",
+      "start": 0.4,
+      "end": 0.72
+    },
+    {
+      "word": "zekâ,",
+      "start": 0.88,
+      "end": 1.44
+    },
+    {
+      "word": "hiç",
+      "start": 1.52,
+      "end": 1.68
+    },
+    {
+      "word": "var",
+      "start": 1.76,
+      "end": 1.92
+    },
+    {
+      "word": "olmayan",
+      "start": 2.0,
+      "end": 2.4
+    },
+    {
+      "word": "altı",
+      "start": 2.48,
+      "end": 2.72
+    },
+    {
+      "word": "mahkeme",
+      "start": 2.8,
+      "end": 3.2
+    },
+    {
+      "word": "kararını",
+      "start": 3.28,
+      "end": 3.68
+    },
+    {
+      "word": "uydurdu",
+      "start": 3.76,
+      "end": 4.16
+    },
+    {
+      "word": "ve",
+      "start": 4.48,
+      "end": 4.64
+    },
+    {
+      "word": "iki",
+      "start": 4.76,
+      "end": 4.88
+    },
+    {
+      "word": "avukat",
+      "start": 4.96,
+      "end": 5.28
+    },
+    {
+      "word": "bunları",
+      "start": 5.36,
+      "end": 5.76
+    },
+    {
+      "word": "gerçek",
+      "start": 5.88,
+      "end": 6.16
+    },
+    {
+      "word": "diye",
+      "start": 6.24,
+      "end": 6.4
+    },
+    {
+      "word": "mahkemeye",
+      "start": 6.52,
+      "end": 6.96
+    },
+    {
+      "word": "sundu!",
+      "start": 7.0,
+      "end": 7.56
+    },
+    {
+      "word": "Başka",
+      "start": 7.897,
+      "end": 8.08
+    },
+    {
+      "word": "bir",
+      "start": 8.16,
+      "end": 8.24
+    },
+    {
+      "word": "yapay",
+      "start": 8.293,
+      "end": 8.48
+    },
+    {
+      "word": "zekâ",
+      "start": 8.56,
+      "end": 8.88
+    },
+    {
+      "word": "ise",
+      "start": 9.04,
+      "end": 9.2
+    },
+    {
+      "word": "tek",
+      "start": 9.28,
+      "end": 9.52
+    },
+    {
+      "word": "bir",
+      "start": 9.6,
+      "end": 9.68
+    },
+    {
+      "word": "yanlış",
+      "start": 9.8,
+      "end": 10.04
+    },
+    {
+      "word": "cevapla",
+      "start": 10.08,
+      "end": 10.56
+    },
+    {
+      "word": "Google'ın",
+      "start": 10.64,
+      "end": 11.04
+    },
+    {
+      "word": "şirket",
+      "start": 11.12,
+      "end": 11.36
+    },
+    {
+      "word": "değerinden",
+      "start": 11.44,
+      "end": 11.92
+    },
+    {
+      "word": "yaklaşık",
+      "start": 12.0,
+      "end": 12.48
+    },
+    {
+      "word": "yüz",
+      "start": 12.56,
+      "end": 12.72
+    },
+    {
+      "word": "milyar",
+      "start": 12.8,
+      "end": 13.12
+    },
+    {
+      "word": "dolar",
+      "start": 13.2,
+      "end": 13.44
+    },
+    {
+      "word": "sildi.",
+      "start": 13.52,
+      "end": 13.92
+    },
+    {
+      "word": "Peki",
+      "start": 14.304,
+      "end": 14.56
+    },
+    {
+      "word": "yapay",
+      "start": 14.8,
+      "end": 15.12
+    },
+    {
+      "word": "zekâ",
+      "start": 15.24,
+      "end": 15.44
+    },
+    {
+      "word": "gerçekte",
+      "start": 15.52,
+      "end": 16.0
+    },
+    {
+      "word": "nasıl",
+      "start": 16.08,
+      "end": 16.24
+    },
+    {
+      "word": "düşünüyor",
+      "start": 16.32,
+      "end": 16.8
+    },
+    {
+      "word": "ve",
+      "start": 17.04,
+      "end": 17.12
+    },
+    {
+      "word": "neden",
+      "start": 17.2,
+      "end": 17.44
+    },
+    {
+      "word": "bu",
+      "start": 17.52,
+      "end": 17.6
+    },
+    {
+      "word": "kadar",
+      "start": 17.64,
+      "end": 17.84
+    },
+    {
+      "word": "kendinden",
+      "start": 17.92,
+      "end": 18.32
+    },
+    {
+      "word": "emin",
+      "start": 18.44,
+      "end": 18.56
+    },
+    {
+      "word": "yalan",
+      "start": 18.64,
+      "end": 18.8
+    },
+    {
+      "word": "söylüyor?",
+      "start": 18.88,
+      "end": 19.6
+    },
+    {
+      "word": "Önce",
+      "start": 20.02,
+      "end": 20.34
+    },
+    {
+      "word": "işin",
+      "start": 20.42,
+      "end": 20.58
+    },
+    {
+      "word": "sırrını",
+      "start": 20.74,
+      "end": 21.06
+    },
+    {
+      "word": "söyleyeyim:",
+      "start": 21.14,
+      "end": 22.02
+    },
+    {
+      "word": "ChatGPT",
+      "start": 22.14,
+      "end": 22.66
+    },
+    {
+      "word": "gibi",
+      "start": 22.74,
+      "end": 22.9
+    },
+    {
+      "word": "sohbet",
+      "start": 22.98,
+      "end": 23.3
+    },
+    {
+      "word": "yapay",
+      "start": 23.38,
+      "end": 23.62
+    },
+    {
+      "word": "zekâları",
+      "start": 23.7,
+      "end": 24.26
+    },
+    {
+      "word": "aslında",
+      "start": 24.58,
+      "end": 25.06
+    },
+    {
+      "word": "bir",
+      "start": 25.14,
+      "end": 25.22
+    },
+    {
+      "word": "sonraki",
+      "start": 25.3,
+      "end": 25.54
+    },
+    {
+      "word": "parçayı",
+      "start": 25.62,
+      "end": 26.02
+    },
+    {
+      "word": "tahmin",
+      "start": 26.073,
+      "end": 26.34
+    },
+    {
+      "word": "eden",
+      "start": 26.46,
+      "end": 26.58
+    },
+    {
+      "word": "dev",
+      "start": 26.74,
+      "end": 26.9
+    },
+    {
+      "word": "makinelerdir.",
+      "start": 26.98,
+      "end": 27.9
+    },
+    {
+      "word": "Bu",
+      "start": 28.164,
+      "end": 28.244
+    },
+    {
+      "word": "parçalara",
+      "start": 28.26,
+      "end": 28.74
+    },
+    {
+      "word": "token",
+      "start": 28.82,
+      "end": 29.14
+    },
+    {
+      "word": "deniyor,",
+      "start": 29.22,
+      "end": 29.86
+    },
+    {
+      "word": "bir",
+      "start": 29.94,
+      "end": 30.02
+    },
+    {
+      "word": "token",
+      "start": 30.22,
+      "end": 30.42
+    },
+    {
+      "word": "kabaca",
+      "start": 30.58,
+      "end": 30.9
+    },
+    {
+      "word": "bir",
+      "start": 30.98,
+      "end": 31.06
+    },
+    {
+      "word": "kelimenin",
+      "start": 31.14,
+      "end": 31.46
+    },
+    {
+      "word": "bir",
+      "start": 31.54,
+      "end": 31.62
+    },
+    {
+      "word": "kısmı.",
+      "start": 31.7,
+      "end": 32.42
+    },
+    {
+      "word": "Model",
+      "start": 32.58,
+      "end": 32.74
+    },
+    {
+      "word": "cümleni",
+      "start": 32.82,
+      "end": 33.14
+    },
+    {
+      "word": "token'lara",
+      "start": 33.3,
+      "end": 33.62
+    },
+    {
+      "word": "böler",
+      "start": 33.7,
+      "end": 34.02
+    },
+    {
+      "word": "ve",
+      "start": 34.26,
+      "end": 34.42
+    },
+    {
+      "word": "sadece",
+      "start": 34.5,
+      "end": 34.98
+    },
+    {
+      "word": "tek",
+      "start": 35.06,
+      "end": 35.14
+    },
+    {
+      "word": "bir",
+      "start": 35.22,
+      "end": 35.3
+    },
+    {
+      "word": "soru",
+      "start": 35.353,
+      "end": 35.46
+    },
+    {
+      "word": "sorar:",
+      "start": 35.54,
+      "end": 36.26
+    },
+    {
+      "word": "Bundan",
+      "start": 36.313,
+      "end": 36.58
+    },
+    {
+      "word": "sonra",
+      "start": 36.66,
+      "end": 36.98
+    },
+    {
+      "word": "hangi",
+      "start": 37.1,
+      "end": 37.3
+    },
+    {
+      "word": "token",
+      "start": 37.46,
+      "end": 37.62
+    },
+    {
+      "word": "gelir?",
+      "start": 37.7,
+      "end": 38.14
+    },
+    {
+      "word": "Milyarlarca",
+      "start": 38.407,
+      "end": 39.06
+    },
+    {
+      "word": "sayfa",
+      "start": 39.14,
+      "end": 39.38
+    },
+    {
+      "word": "metinle",
+      "start": 39.46,
+      "end": 39.78
+    },
+    {
+      "word": "eğitilen",
+      "start": 39.82,
+      "end": 40.18
+    },
+    {
+      "word": "model,",
+      "start": 40.34,
+      "end": 40.82
+    },
+    {
+      "word": "her",
+      "start": 40.9,
+      "end": 40.98
+    },
+    {
+      "word": "adımda",
+      "start": 41.02,
+      "end": 41.46
+    },
+    {
+      "word": "binlerce",
+      "start": 41.54,
+      "end": 41.94
+    },
+    {
+      "word": "olasılığı",
+      "start": 42.06,
+      "end": 42.42
+    },
+    {
+      "word": "puanlar",
+      "start": 42.5,
+      "end": 43.06
+    },
+    {
+      "word": "ve",
+      "start": 43.14,
+      "end": 43.22
+    },
+    {
+      "word": "içlerinden",
+      "start": 43.26,
+      "end": 43.78
+    },
+    {
+      "word": "birini",
+      "start": 43.86,
+      "end": 44.1
+    },
+    {
+      "word": "seçer.",
+      "start": 44.18,
+      "end": 44.82
+    },
+    {
+      "word": "Cümle",
+      "start": 44.86,
+      "end": 45.22
+    },
+    {
+      "word": "böyle",
+      "start": 45.3,
+      "end": 45.46
+    },
+    {
+      "word": "token",
+      "start": 45.54,
+      "end": 45.86
+    },
+    {
+      "word": "token",
+      "start": 45.94,
+      "end": 46.26
+    },
+    {
+      "word": "kurulur!",
+      "start": 46.34,
+      "end": 46.98
+    },
+    {
+      "word": "Yani",
+      "start": 47.06,
+      "end": 47.38
+    },
+    {
+      "word": "sen",
+      "start": 47.46,
+      "end": 47.54
+    },
+    {
+      "word": "bir",
+      "start": 47.62,
+      "end": 47.7
+    },
+    {
+      "word": "soru",
+      "start": 47.753,
+      "end": 47.86
+    },
+    {
+      "word": "sorduğunda",
+      "start": 47.94,
+      "end": 48.58
+    },
+    {
+      "word": "aslında",
+      "start": 48.66,
+      "end": 48.98
+    },
+    {
+      "word": "bir",
+      "start": 49.06,
+      "end": 49.14
+    },
+    {
+      "word": "sayı",
+      "start": 49.22,
+      "end": 49.34
+    },
+    {
+      "word": "oyunu",
+      "start": 49.38,
+      "end": 49.62
+    },
+    {
+      "word": "başlıyor:",
+      "start": 49.66,
+      "end": 50.42
+    },
+    {
+      "word": "Türkçe",
+      "start": 50.5,
+      "end": 50.74
+    },
+    {
+      "word": "gibi",
+      "start": 50.78,
+      "end": 50.98
+    },
+    {
+      "word": "eklemeli",
+      "start": 51.06,
+      "end": 51.38
+    },
+    {
+      "word": "dillerde",
+      "start": 51.46,
+      "end": 52.02
+    },
+    {
+      "word": "kelimeler",
+      "start": 52.1,
+      "end": 52.5
+    },
+    {
+      "word": "daha",
+      "start": 52.54,
+      "end": 52.74
+    },
+    {
+      "word": "çok",
+      "start": 52.793,
+      "end": 52.9
+    },
+    {
+      "word": "parçaya",
+      "start": 53.02,
+      "end": 53.3
+    },
+    {
+      "word": "bölünür,",
+      "start": 53.38,
+      "end": 53.94
+    },
+    {
+      "word": "ama",
+      "start": 54.02,
+      "end": 54.1
+    },
+    {
+      "word": "mantık",
+      "start": 54.22,
+      "end": 54.42
+    },
+    {
+      "word": "değişmez.",
+      "start": 54.5,
+      "end": 55.38
+    },
+    {
+      "word": "Model,",
+      "start": 55.54,
+      "end": 55.86
+    },
+    {
+      "word": "cevabın",
+      "start": 55.94,
+      "end": 56.34
+    },
+    {
+      "word": "ilk",
+      "start": 56.42,
+      "end": 56.5
+    },
+    {
+      "word": "token'ını",
+      "start": 56.58,
+      "end": 56.98
+    },
+    {
+      "word": "seçer,",
+      "start": 57.06,
+      "end": 57.62
+    },
+    {
+      "word": "onu",
+      "start": 57.7,
+      "end": 57.86
+    },
+    {
+      "word": "cümleye",
+      "start": 57.9,
+      "end": 58.26
+    },
+    {
+      "word": "ekler",
+      "start": 58.34,
+      "end": 58.58
+    },
+    {
+      "word": "ve",
+      "start": 58.82,
+      "end": 58.98
+    },
+    {
+      "word": "aynı",
+      "start": 59.06,
+      "end": 59.22
+    },
+    {
+      "word": "soruyu",
+      "start": 59.3,
+      "end": 59.62
+    },
+    {
+      "word": "yeniden",
+      "start": 59.7,
+      "end": 60.02
+    },
+    {
+      "word": "sorar.",
+      "start": 60.06,
+      "end": 60.74
+    },
+    {
+      "word": "Bu",
+      "start": 60.78,
+      "end": 60.86
+    },
+    {
+      "word": "döngü",
+      "start": 60.9,
+      "end": 61.22
+    },
+    {
+      "word": "cevap",
+      "start": 61.3,
+      "end": 61.54
+    },
+    {
+      "word": "bitene",
+      "start": 61.62,
+      "end": 61.94
+    },
+    {
+      "word": "kadar",
+      "start": 62.047,
+      "end": 62.26
+    },
+    {
+      "word": "saniyede",
+      "start": 62.34,
+      "end": 62.98
+    },
+    {
+      "word": "onlarca",
+      "start": 63.1,
+      "end": 63.46
+    },
+    {
+      "word": "kez",
+      "start": 63.54,
+      "end": 63.7
+    },
+    {
+      "word": "tekrarlanır.",
+      "start": 63.78,
+      "end": 64.58
+    },
+    {
+      "word": "Bu",
+      "start": 65.0,
+      "end": 65.08
+    },
+    {
+      "word": "sistemin",
+      "start": 65.16,
+      "end": 65.56
+    },
+    {
+      "word": "mimarisinin",
+      "start": 65.64,
+      "end": 66.28
+    },
+    {
+      "word": "adı",
+      "start": 66.36,
+      "end": 66.6
+    },
+    {
+      "word": "Transformer",
+      "start": 67.0,
+      "end": 67.4
+    },
+    {
+      "word": "ve",
+      "start": 67.64,
+      "end": 67.8
+    },
+    {
+      "word": "iki",
+      "start": 67.88,
+      "end": 68.04
+    },
+    {
+      "word": "bin",
+      "start": 68.08,
+      "end": 68.16
+    },
+    {
+      "word": "on",
+      "start": 68.2,
+      "end": 68.28
+    },
+    {
+      "word": "yedide",
+      "start": 68.36,
+      "end": 68.6
+    },
+    {
+      "word": "yayımlanan",
+      "start": 68.68,
+      "end": 69.24
+    },
+    {
+      "word": "Attention",
+      "start": 69.4,
+      "end": 69.88
+    },
+    {
+      "word": "Is",
+      "start": 69.96,
+      "end": 70.04
+    },
+    {
+      "word": "All",
+      "start": 70.12,
+      "end": 70.28
+    },
+    {
+      "word": "You",
+      "start": 70.36,
+      "end": 70.44
+    },
+    {
+      "word": "Need",
+      "start": 70.52,
+      "end": 70.76
+    },
+    {
+      "word": "makalesiyle",
+      "start": 70.88,
+      "end": 71.48
+    },
+    {
+      "word": "doğdu.",
+      "start": 71.6,
+      "end": 71.88
+    },
+    {
+      "word": "Model,",
+      "start": 72.52,
+      "end": 72.72
+    },
+    {
+      "word": "cümledeki",
+      "start": 72.84,
+      "end": 73.32
+    },
+    {
+      "word": "hangi",
+      "start": 73.4,
+      "end": 73.64
+    },
+    {
+      "word": "kelimenin",
+      "start": 73.72,
+      "end": 74.2
+    },
+    {
+      "word": "hangisine",
+      "start": 74.28,
+      "end": 74.76
+    },
+    {
+      "word": "dikkat",
+      "start": 74.813,
+      "end": 75.0
+    },
+    {
+      "word": "etmesi",
+      "start": 75.08,
+      "end": 75.36
+    },
+    {
+      "word": "gerektiğini",
+      "start": 75.4,
+      "end": 75.88
+    },
+    {
+      "word": "öğrenir.",
+      "start": 75.92,
+      "end": 76.36
+    },
+    {
+      "word": "Örneğin",
+      "start": 76.76,
+      "end": 77.16
+    },
+    {
+      "word": "banka",
+      "start": 77.32,
+      "end": 77.6
+    },
+    {
+      "word": "kelimesinde",
+      "start": 77.64,
+      "end": 78.36
+    },
+    {
+      "word": "para",
+      "start": 78.52,
+      "end": 78.76
+    },
+    {
+      "word": "mı",
+      "start": 78.84,
+      "end": 79.0
+    },
+    {
+      "word": "yoksa",
+      "start": 79.16,
+      "end": 79.48
+    },
+    {
+      "word": "nehir",
+      "start": 79.56,
+      "end": 79.8
+    },
+    {
+      "word": "kıyısı",
+      "start": 79.88,
+      "end": 80.12
+    },
+    {
+      "word": "mı",
+      "start": 80.2,
+      "end": 80.28
+    },
+    {
+      "word": "kastedildiğini",
+      "start": 80.32,
+      "end": 81.08
+    },
+    {
+      "word": "çevresindeki",
+      "start": 81.24,
+      "end": 81.8
+    },
+    {
+      "word": "kelimelerden",
+      "start": 81.88,
+      "end": 82.44
+    },
+    {
+      "word": "anlar.",
+      "start": 82.52,
+      "end": 83.0
+    },
+    {
+      "word": "Ama",
+      "start": 83.227,
+      "end": 83.4
+    },
+    {
+      "word": "tek",
+      "start": 83.48,
+      "end": 83.64
+    },
+    {
+      "word": "başına",
+      "start": 83.72,
+      "end": 83.96
+    },
+    {
+      "word": "bir",
+      "start": 84.04,
+      "end": 84.12
+    },
+    {
+      "word": "model,",
+      "start": 84.32,
+      "end": 84.68
+    },
+    {
+      "word": "bir",
+      "start": 84.72,
+      "end": 84.8
+    },
+    {
+      "word": "veri",
+      "start": 84.84,
+      "end": 85.0
+    },
+    {
+      "word": "tabanına",
+      "start": 85.08,
+      "end": 85.48
+    },
+    {
+      "word": "bakıp",
+      "start": 85.56,
+      "end": 85.8
+    },
+    {
+      "word": "doğrulama",
+      "start": 85.88,
+      "end": 86.28
+    },
+    {
+      "word": "yapmaz.",
+      "start": 86.333,
+      "end": 86.96
+    },
+    {
+      "word": "Öğrendiği",
+      "start": 87.16,
+      "end": 87.64
+    },
+    {
+      "word": "örüntülerden",
+      "start": 87.72,
+      "end": 88.36
+    },
+    {
+      "word": "tahmin",
+      "start": 88.44,
+      "end": 88.84
+    },
+    {
+      "word": "üretir!",
+      "start": 88.88,
+      "end": 89.32
+    },
+    {
+      "word": "Bu",
+      "start": 89.72,
+      "end": 89.8
+    },
+    {
+      "word": "yüzden",
+      "start": 89.84,
+      "end": 90.2
+    },
+    {
+      "word": "akıcı",
+      "start": 90.28,
+      "end": 90.52
+    },
+    {
+      "word": "yazması,",
+      "start": 90.56,
+      "end": 91.24
+    },
+    {
+      "word": "doğru",
+      "start": 91.32,
+      "end": 91.48
+    },
+    {
+      "word": "yazdığı",
+      "start": 91.56,
+      "end": 91.88
+    },
+    {
+      "word": "anlamına",
+      "start": 91.96,
+      "end": 92.28
+    },
+    {
+      "word": "gelmez.",
+      "start": 92.36,
+      "end": 92.84
+    },
+    {
+      "word": "Dil",
+      "start": 93.24,
+      "end": 93.32
+    },
+    {
+      "word": "bilgisi",
+      "start": 93.4,
+      "end": 93.8
+    },
+    {
+      "word": "kusursuz,",
+      "start": 93.88,
+      "end": 94.68
+    },
+    {
+      "word": "ses",
+      "start": 94.8,
+      "end": 94.92
+    },
+    {
+      "word": "tonu",
+      "start": 95.0,
+      "end": 95.16
+    },
+    {
+      "word": "güvenli,",
+      "start": 95.2,
+      "end": 95.96
+    },
+    {
+      "word": "ama",
+      "start": 96.08,
+      "end": 96.2
+    },
+    {
+      "word": "içerik",
+      "start": 96.24,
+      "end": 96.6
+    },
+    {
+      "word": "uydurma",
+      "start": 96.68,
+      "end": 97.0
+    },
+    {
+      "word": "olabilir.",
+      "start": 97.04,
+      "end": 97.68
+    },
+    {
+      "word": "İnsan",
+      "start": 97.88,
+      "end": 98.2
+    },
+    {
+      "word": "beyni",
+      "start": 98.28,
+      "end": 98.6
+    },
+    {
+      "word": "akıcı",
+      "start": 98.68,
+      "end": 99.0
+    },
+    {
+      "word": "konuşanı",
+      "start": 99.08,
+      "end": 99.48
+    },
+    {
+      "word": "bilgili",
+      "start": 99.56,
+      "end": 99.88
+    },
+    {
+      "word": "sanma",
+      "start": 100.0,
+      "end": 100.2
+    },
+    {
+      "word": "eğilimindedir",
+      "start": 100.24,
+      "end": 100.84
+    },
+    {
+      "word": "ve",
+      "start": 101.16,
+      "end": 101.24
+    },
+    {
+      "word": "işte",
+      "start": 101.32,
+      "end": 101.56
+    },
+    {
+      "word": "tuzak",
+      "start": 101.64,
+      "end": 101.96
+    },
+    {
+      "word": "da",
+      "start": 102.04,
+      "end": 102.12
+    },
+    {
+      "word": "burada!",
+      "start": 102.2,
+      "end": 102.76
+    },
+    {
+      "word": "İşte",
+      "start": 103.18,
+      "end": 103.5
+    },
+    {
+      "word": "halüsinasyon",
+      "start": 103.58,
+      "end": 104.22
+    },
+    {
+      "word": "tam",
+      "start": 104.38,
+      "end": 104.62
+    },
+    {
+      "word": "burada",
+      "start": 104.7,
+      "end": 105.02
+    },
+    {
+      "word": "doğuyor!",
+      "start": 105.1,
+      "end": 105.82
+    },
+    {
+      "word": "Model",
+      "start": 106.14,
+      "end": 106.38
+    },
+    {
+      "word": "bilmediği",
+      "start": 106.54,
+      "end": 106.94
+    },
+    {
+      "word": "bir",
+      "start": 106.98,
+      "end": 107.06
+    },
+    {
+      "word": "konuyla",
+      "start": 107.1,
+      "end": 107.42
+    },
+    {
+      "word": "karşılaşsa",
+      "start": 107.5,
+      "end": 108.06
+    },
+    {
+      "word": "bile",
+      "start": 108.14,
+      "end": 108.3
+    },
+    {
+      "word": "bir",
+      "start": 108.46,
+      "end": 108.54
+    },
+    {
+      "word": "sonraki",
+      "start": 108.62,
+      "end": 108.94
+    },
+    {
+      "word": "token'ı",
+      "start": 109.06,
+      "end": 109.26
+    },
+    {
+      "word": "seçmek",
+      "start": 109.34,
+      "end": 109.58
+    },
+    {
+      "word": "zorunda",
+      "start": 109.66,
+      "end": 110.06
+    },
+    {
+      "word": "ve",
+      "start": 110.38,
+      "end": 110.54
+    },
+    {
+      "word": "en",
+      "start": 110.62,
+      "end": 110.7
+    },
+    {
+      "word": "akla",
+      "start": 110.78,
+      "end": 111.02
+    },
+    {
+      "word": "yatkın",
+      "start": 111.1,
+      "end": 111.34
+    },
+    {
+      "word": "görünen",
+      "start": 111.38,
+      "end": 111.66
+    },
+    {
+      "word": "devamı",
+      "start": 111.74,
+      "end": 112.1
+    },
+    {
+      "word": "yazar.",
+      "start": 112.14,
+      "end": 112.94
+    },
+    {
+      "word": "İçinde,",
+      "start": 112.98,
+      "end": 113.58
+    },
+    {
+      "word": "doğru",
+      "start": 113.66,
+      "end": 113.82
+    },
+    {
+      "word": "mu",
+      "start": 113.9,
+      "end": 113.98
+    },
+    {
+      "word": "diye",
+      "start": 114.02,
+      "end": 114.14
+    },
+    {
+      "word": "kontrol",
+      "start": 114.22,
+      "end": 114.54
+    },
+    {
+      "word": "eden",
+      "start": 114.66,
+      "end": 114.78
+    },
+    {
+      "word": "bir",
+      "start": 114.86,
+      "end": 114.94
+    },
+    {
+      "word": "iç",
+      "start": 114.993,
+      "end": 115.1
+    },
+    {
+      "word": "ses",
+      "start": 115.22,
+      "end": 115.34
+    },
+    {
+      "word": "yok!",
+      "start": 115.38,
+      "end": 115.66
+    },
+    {
+      "word": "Haziran",
+      "start": 116.266,
+      "end": 116.46
+    },
+    {
+      "word": "iki",
+      "start": 116.54,
+      "end": 116.62
+    },
+    {
+      "word": "bin",
+      "start": 116.7,
+      "end": 116.78
+    },
+    {
+      "word": "yirmi",
+      "start": 116.86,
+      "end": 117.06
+    },
+    {
+      "word": "üçte",
+      "start": 117.1,
+      "end": 117.34
+    },
+    {
+      "word": "New",
+      "start": 117.5,
+      "end": 117.58
+    },
+    {
+      "word": "York'ta",
+      "start": 117.7,
+      "end": 117.98
+    },
+    {
+      "word": "iki",
+      "start": 118.06,
+      "end": 118.22
+    },
+    {
+      "word": "avukat",
+      "start": 118.3,
+      "end": 118.62
+    },
+    {
+      "word": "ve",
+      "start": 118.7,
+      "end": 118.78
+    },
+    {
+      "word": "hukuk",
+      "start": 118.78,
+      "end": 119.02
+    },
+    {
+      "word": "büroları,",
+      "start": 119.1,
+      "end": 119.74
+    },
+    {
+      "word": "ChatGPT'nin",
+      "start": 119.82,
+      "end": 120.54
+    },
+    {
+      "word": "uydurduğu",
+      "start": 120.62,
+      "end": 121.18
+    },
+    {
+      "word": "altı",
+      "start": 121.34,
+      "end": 121.5
+    },
+    {
+      "word": "sahte",
+      "start": 121.58,
+      "end": 121.9
+    },
+    {
+      "word": "dava",
+      "start": 122.007,
+      "end": 122.22
+    },
+    {
+      "word": "kararını",
+      "start": 122.3,
+      "end": 122.7
+    },
+    {
+      "word": "mahkemeye",
+      "start": 122.78,
+      "end": 123.18
+    },
+    {
+      "word": "sundu.",
+      "start": 123.22,
+      "end": 123.98
+    },
+    {
+      "word": "Hâkim",
+      "start": 124.033,
+      "end": 124.38
+    },
+    {
+      "word": "toplam",
+      "start": 124.46,
+      "end": 124.86
+    },
+    {
+      "word": "beş",
+      "start": 124.94,
+      "end": 125.06
+    },
+    {
+      "word": "bin",
+      "start": 125.1,
+      "end": 125.26
+    },
+    {
+      "word": "dolar",
+      "start": 125.3,
+      "end": 125.5
+    },
+    {
+      "word": "para",
+      "start": 125.58,
+      "end": 125.74
+    },
+    {
+      "word": "cezası",
+      "start": 125.82,
+      "end": 126.18
+    },
+    {
+      "word": "kesti!",
+      "start": 126.22,
+      "end": 126.94
+    },
+    {
+      "word": "Şubat",
+      "start": 127.02,
+      "end": 127.26
+    },
+    {
+      "word": "iki",
+      "start": 127.34,
+      "end": 127.42
+    },
+    {
+      "word": "bin",
+      "start": 127.5,
+      "end": 127.58
+    },
+    {
+      "word": "yirmi",
+      "start": 127.66,
+      "end": 127.86
+    },
+    {
+      "word": "üçte",
+      "start": 127.9,
+      "end": 128.14
+    },
+    {
+      "word": "ise",
+      "start": 128.3,
+      "end": 128.46
+    },
+    {
+      "word": "Google'ın",
+      "start": 128.62,
+      "end": 129.02
+    },
+    {
+      "word": "Bard'ı,",
+      "start": 129.06,
+      "end": 129.58
+    },
+    {
+      "word": "James",
+      "start": 129.74,
+      "end": 129.9
+    },
+    {
+      "word": "Webb",
+      "start": 129.98,
+      "end": 130.1
+    },
+    {
+      "word": "teleskobu",
+      "start": 130.14,
+      "end": 130.58
+    },
+    {
+      "word": "hakkında",
+      "start": 130.62,
+      "end": 131.02
+    },
+    {
+      "word": "yanlış",
+      "start": 131.1,
+      "end": 131.34
+    },
+    {
+      "word": "bilgi",
+      "start": 131.42,
+      "end": 131.58
+    },
+    {
+      "word": "verdi",
+      "start": 131.66,
+      "end": 131.98
+    },
+    {
+      "word": "ve",
+      "start": 132.3,
+      "end": 132.38
+    },
+    {
+      "word": "Alphabet",
+      "start": 132.46,
+      "end": 132.94
+    },
+    {
+      "word": "yaklaşık",
+      "start": 133.02,
+      "end": 133.5
+    },
+    {
+      "word": "yüz",
+      "start": 133.58,
+      "end": 133.74
+    },
+    {
+      "word": "milyar",
+      "start": 133.82,
+      "end": 134.14
+    },
+    {
+      "word": "dolar",
+      "start": 134.22,
+      "end": 134.38
+    },
+    {
+      "word": "piyasa",
+      "start": 134.46,
+      "end": 134.7
+    },
+    {
+      "word": "değeri",
+      "start": 134.78,
+      "end": 135.02
+    },
+    {
+      "word": "kaybetti.",
+      "start": 135.06,
+      "end": 135.82
+    },
+    {
+      "word": "Peki",
+      "start": 136.24,
+      "end": 136.48
+    },
+    {
+      "word": "neden",
+      "start": 136.56,
+      "end": 136.88
+    },
+    {
+      "word": "hâlâ",
+      "start": 136.92,
+      "end": 137.2
+    },
+    {
+      "word": "sürüyor?",
+      "start": 137.24,
+      "end": 137.96
+    },
+    {
+      "word": "Eylül",
+      "start": 138.24,
+      "end": 138.56
+    },
+    {
+      "word": "iki",
+      "start": 138.64,
+      "end": 138.72
+    },
+    {
+      "word": "bin",
+      "start": 138.8,
+      "end": 138.88
+    },
+    {
+      "word": "yirmi",
+      "start": 138.96,
+      "end": 139.08
+    },
+    {
+      "word": "beşte",
+      "start": 139.12,
+      "end": 139.6
+    },
+    {
+      "word": "OpenAI",
+      "start": 139.76,
+      "end": 140.16
+    },
+    {
+      "word": "araştırmacıları",
+      "start": 140.24,
+      "end": 141.04
+    },
+    {
+      "word": "bir",
+      "start": 141.12,
+      "end": 141.2
+    },
+    {
+      "word": "makale",
+      "start": 141.32,
+      "end": 141.6
+    },
+    {
+      "word": "yayımladı.",
+      "start": 141.68,
+      "end": 142.32
+    },
+    {
+      "word": "Sonuç",
+      "start": 142.56,
+      "end": 142.8
+    },
+    {
+      "word": "şaşırtıcı:",
+      "start": 142.88,
+      "end": 143.64
+    },
+    {
+      "word": "Çoğu",
+      "start": 143.84,
+      "end": 144.0
+    },
+    {
+      "word": "test",
+      "start": 144.08,
+      "end": 144.4
+    },
+    {
+      "word": "yalnızca",
+      "start": 144.48,
+      "end": 144.96
+    },
+    {
+      "word": "doğru",
+      "start": 145.04,
+      "end": 145.2
+    },
+    {
+      "word": "cevabı",
+      "start": 145.28,
+      "end": 145.68
+    },
+    {
+      "word": "puanlıyor,",
+      "start": 145.76,
+      "end": 146.56
+    },
+    {
+      "word": "bilmiyorum",
+      "start": 146.64,
+      "end": 147.12
+    },
+    {
+      "word": "demenin",
+      "start": 147.16,
+      "end": 147.52
+    },
+    {
+      "word": "ise",
+      "start": 147.68,
+      "end": 147.84
+    },
+    {
+      "word": "puanı",
+      "start": 147.92,
+      "end": 148.24
+    },
+    {
+      "word": "sıfır.",
+      "start": 148.32,
+      "end": 148.96
+    },
+    {
+      "word": "Yani",
+      "start": 149.0,
+      "end": 149.28
+    },
+    {
+      "word": "model,",
+      "start": 149.44,
+      "end": 149.76
+    },
+    {
+      "word": "sınavda",
+      "start": 149.8,
+      "end": 150.16
+    },
+    {
+      "word": "boş",
+      "start": 150.24,
+      "end": 150.4
+    },
+    {
+      "word": "bırakmaktansa",
+      "start": 150.48,
+      "end": 151.28
+    },
+    {
+      "word": "tahmin",
+      "start": 151.36,
+      "end": 151.68
+    },
+    {
+      "word": "yürüten",
+      "start": 151.76,
+      "end": 152.08
+    },
+    {
+      "word": "bir",
+      "start": 152.16,
+      "end": 152.24
+    },
+    {
+      "word": "öğrenci",
+      "start": 152.28,
+      "end": 152.64
+    },
+    {
+      "word": "gibi",
+      "start": 152.693,
+      "end": 152.8
+    },
+    {
+      "word": "eğitiliyor.",
+      "start": 152.84,
+      "end": 153.68
+    },
+    {
+      "word": "Tahmin",
+      "start": 153.747,
+      "end": 154.0
+    },
+    {
+      "word": "ederse",
+      "start": 154.08,
+      "end": 154.48
+    },
+    {
+      "word": "bazen",
+      "start": 154.6,
+      "end": 154.88
+    },
+    {
+      "word": "doğru",
+      "start": 154.96,
+      "end": 155.12
+    },
+    {
+      "word": "çıkar,",
+      "start": 155.2,
+      "end": 155.76
+    },
+    {
+      "word": "bilmiyorum",
+      "start": 155.84,
+      "end": 156.32
+    },
+    {
+      "word": "derse",
+      "start": 156.44,
+      "end": 156.8
+    },
+    {
+      "word": "kesin",
+      "start": 156.92,
+      "end": 157.2
+    },
+    {
+      "word": "sıfır",
+      "start": 157.28,
+      "end": 157.44
+    },
+    {
+      "word": "alır!",
+      "start": 157.52,
+      "end": 158.08
+    },
+    {
+      "word": "Araştırmacılara",
+      "start": 158.149,
+      "end": 158.88
+    },
+    {
+      "word": "göre",
+      "start": 158.96,
+      "end": 159.12
+    },
+    {
+      "word": "çözüm",
+      "start": 159.2,
+      "end": 159.52
+    },
+    {
+      "word": "de",
+      "start": 159.6,
+      "end": 159.68
+    },
+    {
+      "word": "burada:",
+      "start": 159.76,
+      "end": 160.4
+    },
+    {
+      "word": "Testlerin",
+      "start": 160.52,
+      "end": 160.88
+    },
+    {
+      "word": "puanlama",
+      "start": 160.96,
+      "end": 161.28
+    },
+    {
+      "word": "kuralını",
+      "start": 161.36,
+      "end": 161.76
+    },
+    {
+      "word": "değiştirip",
+      "start": 161.8,
+      "end": 162.4
+    },
+    {
+      "word": "emin",
+      "start": 162.52,
+      "end": 162.64
+    },
+    {
+      "word": "olmadan",
+      "start": 162.72,
+      "end": 163.04
+    },
+    {
+      "word": "verilen",
+      "start": 163.12,
+      "end": 163.44
+    },
+    {
+      "word": "yanlış",
+      "start": 163.52,
+      "end": 163.84
+    },
+    {
+      "word": "cevabı",
+      "start": 163.88,
+      "end": 164.16
+    },
+    {
+      "word": "cezalandırmak,",
+      "start": 164.24,
+      "end": 165.28
+    },
+    {
+      "word": "belirsizliği",
+      "start": 165.36,
+      "end": 166.0
+    },
+    {
+      "word": "dürüstçe",
+      "start": 166.053,
+      "end": 166.4
+    },
+    {
+      "word": "söylemeyi",
+      "start": 166.44,
+      "end": 166.88
+    },
+    {
+      "word": "ödüllendirmek",
+      "start": 166.92,
+      "end": 167.6
+    },
+    {
+      "word": "gerekiyor.",
+      "start": 167.72,
+      "end": 168.48
+    },
+    {
+      "word": "Yani",
+      "start": 168.547,
+      "end": 168.72
+    },
+    {
+      "word": "halüsinasyon",
+      "start": 168.8,
+      "end": 169.44
+    },
+    {
+      "word": "gizemli",
+      "start": 169.52,
+      "end": 169.84
+    },
+    {
+      "word": "bir",
+      "start": 169.92,
+      "end": 170.0
+    },
+    {
+      "word": "arıza",
+      "start": 170.12,
+      "end": 170.4
+    },
+    {
+      "word": "değil,",
+      "start": 170.44,
+      "end": 170.96
+    },
+    {
+      "word": "modelin",
+      "start": 171.12,
+      "end": 171.44
+    },
+    {
+      "word": "nasıl",
+      "start": 171.52,
+      "end": 171.68
+    },
+    {
+      "word": "öğrendiğinin",
+      "start": 171.76,
+      "end": 172.4
+    },
+    {
+      "word": "ve",
+      "start": 172.48,
+      "end": 172.56
+    },
+    {
+      "word": "nasıl",
+      "start": 172.64,
+      "end": 172.88
+    },
+    {
+      "word": "notlandırıldığının",
+      "start": 172.96,
+      "end": 173.92
+    },
+    {
+      "word": "doğal",
+      "start": 174.0,
+      "end": 174.16
+    },
+    {
+      "word": "sonucu!",
+      "start": 174.24,
+      "end": 174.88
+    },
+    {
+      "word": "Peki",
+      "start": 175.3,
+      "end": 175.54
+    },
+    {
+      "word": "ne",
+      "start": 175.58,
+      "end": 175.66
+    },
+    {
+      "word": "yapmalı?",
+      "start": 175.7,
+      "end": 176.34
+    },
+    {
+      "word": "Önemli",
+      "start": 176.58,
+      "end": 176.9
+    },
+    {
+      "word": "bir",
+      "start": 176.98,
+      "end": 177.06
+    },
+    {
+      "word": "bilgiyi",
+      "start": 177.14,
+      "end": 177.46
+    },
+    {
+      "word": "mutlaka",
+      "start": 177.54,
+      "end": 178.1
+    },
+    {
+      "word": "kaynağından",
+      "start": 178.14,
+      "end": 178.66
+    },
+    {
+      "word": "kontrol",
+      "start": 178.74,
+      "end": 179.06
+    },
+    {
+      "word": "et.",
+      "start": 179.14,
+      "end": 179.7
+    },
+    {
+      "word": "Sayılara,",
+      "start": 179.78,
+      "end": 180.34
+    },
+    {
+      "word": "tarihlere",
+      "start": 180.38,
+      "end": 180.98
+    },
+    {
+      "word": "ve",
+      "start": 181.02,
+      "end": 181.1
+    },
+    {
+      "word": "alıntılara",
+      "start": 181.14,
+      "end": 181.7
+    },
+    {
+      "word": "özellikle",
+      "start": 181.74,
+      "end": 182.34
+    },
+    {
+      "word": "şüpheyle",
+      "start": 182.38,
+      "end": 182.74
+    },
+    {
+      "word": "bak",
+      "start": 182.86,
+      "end": 182.98
+    },
+    {
+      "word": "ve",
+      "start": 183.22,
+      "end": 183.3
+    },
+    {
+      "word": "yapay",
+      "start": 183.34,
+      "end": 183.62
+    },
+    {
+      "word": "zekânın",
+      "start": 183.7,
+      "end": 184.1
+    },
+    {
+      "word": "verdiği",
+      "start": 184.18,
+      "end": 184.5
+    },
+    {
+      "word": "kaynağı",
+      "start": 184.553,
+      "end": 184.9
+    },
+    {
+      "word": "kendin",
+      "start": 184.94,
+      "end": 185.3
+    },
+    {
+      "word": "aç.",
+      "start": 185.38,
+      "end": 185.86
+    },
+    {
+      "word": "Yapay",
+      "start": 185.929,
+      "end": 186.18
+    },
+    {
+      "word": "zekâ",
+      "start": 186.26,
+      "end": 186.58
+    },
+    {
+      "word": "harika",
+      "start": 186.66,
+      "end": 187.06
+    },
+    {
+      "word": "bir",
+      "start": 187.1,
+      "end": 187.18
+    },
+    {
+      "word": "yardımcı,",
+      "start": 187.26,
+      "end": 187.94
+    },
+    {
+      "word": "ama",
+      "start": 188.02,
+      "end": 188.1
+    },
+    {
+      "word": "düşünen",
+      "start": 188.18,
+      "end": 188.58
+    },
+    {
+      "word": "bir",
+      "start": 188.62,
+      "end": 188.7
+    },
+    {
+      "word": "bilge",
+      "start": 188.74,
+      "end": 188.98
+    },
+    {
+      "word": "değil,",
+      "start": 189.06,
+      "end": 189.54
+    },
+    {
+      "word": "olasılıkla",
+      "start": 189.66,
+      "end": 190.18
+    },
+    {
+      "word": "konuşan",
+      "start": 190.26,
+      "end": 190.58
+    },
+    {
+      "word": "bir",
+      "start": 190.66,
+      "end": 190.74
+    },
+    {
+      "word": "tahmin",
+      "start": 190.793,
+      "end": 191.06
+    },
+    {
+      "word": "ustası!",
+      "start": 191.14,
+      "end": 191.86
+    },
+    {
+      "word": "Bir",
+      "start": 191.94,
+      "end": 192.02
+    },
+    {
+      "word": "sonraki",
+      "start": 192.02,
+      "end": 192.34
+    },
+    {
+      "word": "sefer",
+      "start": 192.42,
+      "end": 192.66
+    },
+    {
+      "word": "ondan",
+      "start": 192.74,
+      "end": 192.98
+    },
+    {
+      "word": "bir",
+      "start": 193.02,
+      "end": 193.1
+    },
+    {
+      "word": "cevap",
+      "start": 193.14,
+      "end": 193.38
+    },
+    {
+      "word": "aldığında",
+      "start": 193.46,
+      "end": 193.86
+    },
+    {
+      "word": "şunu",
+      "start": 193.94,
+      "end": 194.1
+    },
+    {
+      "word": "sor:",
+      "start": 194.18,
+      "end": 194.74
+    },
+    {
+      "word": "Bu",
+      "start": 194.78,
+      "end": 194.86
+    },
+    {
+      "word": "bilgi",
+      "start": 194.9,
+      "end": 195.14
+    },
+    {
+      "word": "nereden",
+      "start": 195.22,
+      "end": 195.54
+    },
+    {
+      "word": "geliyor",
+      "start": 195.58,
+      "end": 195.94
+    },
+    {
+      "word": "ve",
+      "start": 196.1,
+      "end": 196.18
+    },
+    {
+      "word": "ben",
+      "start": 196.26,
+      "end": 196.42
+    },
+    {
+      "word": "bunu",
+      "start": 196.46,
+      "end": 196.66
+    },
+    {
+      "word": "nereden",
+      "start": 196.74,
+      "end": 197.06
+    },
+    {
+      "word": "doğrulayabilirim?",
+      "start": 197.14,
+      "end": 198.1
+    },
+    {
+      "word": "Sana",
+      "start": 198.169,
+      "end": 198.34
+    },
+    {
+      "word": "en",
+      "start": 198.42,
+      "end": 198.5
+    },
+    {
+      "word": "çok",
+      "start": 198.58,
+      "end": 198.74
+    },
+    {
+      "word": "hangi",
+      "start": 198.82,
+      "end": 198.98
+    },
+    {
+      "word": "cevabı",
+      "start": 199.06,
+      "end": 199.38
+    },
+    {
+      "word": "uydurdu?",
+      "start": 199.42,
+      "end": 200.02
+    },
+    {
+      "word": "Yorumlarda",
+      "start": 200.06,
+      "end": 200.58
+    },
+    {
+      "word": "anlat!",
+      "start": 200.66,
+      "end": 201.22
+    }
+  ],
+  "chunks": [
+    {
+      "text": "Bir yapay zekâ,",
+      "start": 0.16,
+      "end": 1.52
+    },
+    {
+      "text": "hiç var olmayan altı mahkeme",
+      "start": 1.52,
+      "end": 3.28
+    },
+    {
+      "text": "kararını uydurdu ve iki avukat",
+      "start": 3.28,
+      "end": 5.36
+    },
+    {
+      "text": "bunları gerçek diye mahkemeye",
+      "start": 5.36,
+      "end": 7.0
+    },
+    {
+      "text": "sundu!",
+      "start": 7.0,
+      "end": 7.56
+    },
+    {
+      "text": "Başka bir yapay zekâ ise",
+      "start": 7.897,
+      "end": 9.28
+    },
+    {
+      "text": "tek bir yanlış cevapla Google'ın",
+      "start": 9.28,
+      "end": 11.12
+    },
+    {
+      "text": "şirket değerinden yaklaşık yüz",
+      "start": 11.12,
+      "end": 12.8
+    },
+    {
+      "text": "milyar dolar sildi.",
+      "start": 12.8,
+      "end": 13.92
+    },
+    {
+      "text": "Peki yapay zekâ gerçekte nasıl",
+      "start": 14.304,
+      "end": 16.32
+    },
+    {
+      "text": "düşünüyor ve neden bu kadar",
+      "start": 16.32,
+      "end": 17.92
+    },
+    {
+      "text": "kendinden emin yalan söylüyor?",
+      "start": 17.92,
+      "end": 19.6
+    },
+    {
+      "text": "Önce işin sırrını söyleyeyim:",
+      "start": 20.02,
+      "end": 22.14
+    },
+    {
+      "text": "ChatGPT gibi sohbet yapay zekâları",
+      "start": 22.14,
+      "end": 24.26
+    },
+    {
+      "text": "aslında bir sonraki parçayı tahmin",
+      "start": 24.58,
+      "end": 26.46
+    },
+    {
+      "text": "eden dev makinelerdir.",
+      "start": 26.46,
+      "end": 27.9
+    },
+    {
+      "text": "Bu parçalara token deniyor,",
+      "start": 28.164,
+      "end": 29.94
+    },
+    {
+      "text": "bir token kabaca bir kelimenin",
+      "start": 29.94,
+      "end": 31.54
+    },
+    {
+      "text": "bir kısmı.",
+      "start": 31.54,
+      "end": 32.58
+    },
+    {
+      "text": "Model cümleni token'lara böler ve",
+      "start": 32.58,
+      "end": 34.5
+    },
+    {
+      "text": "sadece tek bir soru sorar:",
+      "start": 34.5,
+      "end": 36.313
+    },
+    {
+      "text": "Bundan sonra hangi token gelir?",
+      "start": 36.313,
+      "end": 38.14
+    },
+    {
+      "text": "Milyarlarca sayfa metinle eğitilen",
+      "start": 38.407,
+      "end": 40.34
+    },
+    {
+      "text": "model, her adımda binlerce",
+      "start": 40.34,
+      "end": 42.06
+    },
+    {
+      "text": "olasılığı puanlar ve içlerinden",
+      "start": 42.06,
+      "end": 43.86
+    },
+    {
+      "text": "birini seçer.",
+      "start": 43.86,
+      "end": 44.86
+    },
+    {
+      "text": "Cümle böyle token token kurulur!",
+      "start": 44.86,
+      "end": 47.06
+    },
+    {
+      "text": "Yani sen bir soru sorduğunda",
+      "start": 47.06,
+      "end": 48.66
+    },
+    {
+      "text": "aslında bir sayı oyunu başlıyor:",
+      "start": 48.66,
+      "end": 50.5
+    },
+    {
+      "text": "Türkçe gibi eklemeli dillerde",
+      "start": 50.5,
+      "end": 52.1
+    },
+    {
+      "text": "kelimeler daha çok parçaya",
+      "start": 52.1,
+      "end": 53.38
+    },
+    {
+      "text": "bölünür, ama mantık değişmez.",
+      "start": 53.38,
+      "end": 55.54
+    },
+    {
+      "text": "Model, cevabın ilk token'ını",
+      "start": 55.54,
+      "end": 57.06
+    },
+    {
+      "text": "seçer, onu cümleye ekler ve",
+      "start": 57.06,
+      "end": 59.06
+    },
+    {
+      "text": "aynı soruyu yeniden sorar.",
+      "start": 59.06,
+      "end": 60.78
+    },
+    {
+      "text": "Bu döngü cevap bitene kadar",
+      "start": 60.78,
+      "end": 62.34
+    },
+    {
+      "text": "saniyede onlarca kez tekrarlanır.",
+      "start": 62.34,
+      "end": 64.58
+    },
+    {
+      "text": "Bu sistemin mimarisinin adı",
+      "start": 65.0,
+      "end": 66.6
+    },
+    {
+      "text": "Transformer ve iki bin on",
+      "start": 67.0,
+      "end": 68.36
+    },
+    {
+      "text": "yedide yayımlanan Attention Is All",
+      "start": 68.36,
+      "end": 70.36
+    },
+    {
+      "text": "You Need makalesiyle doğdu.",
+      "start": 70.36,
+      "end": 71.88
+    },
+    {
+      "text": "Model, cümledeki hangi kelimenin",
+      "start": 72.52,
+      "end": 74.28
+    },
+    {
+      "text": "hangisine dikkat etmesi",
+      "start": 74.28,
+      "end": 75.4
+    },
+    {
+      "text": "gerektiğini öğrenir.",
+      "start": 75.4,
+      "end": 76.36
+    },
+    {
+      "text": "Örneğin banka kelimesinde para mı",
+      "start": 76.76,
+      "end": 79.16
+    },
+    {
+      "text": "yoksa nehir kıyısı mı",
+      "start": 79.16,
+      "end": 80.32
+    },
+    {
+      "text": "kastedildiğini çevresindeki",
+      "start": 80.32,
+      "end": 81.88
+    },
+    {
+      "text": "kelimelerden anlar.",
+      "start": 81.88,
+      "end": 83.0
+    },
+    {
+      "text": "Ama tek başına bir model,",
+      "start": 83.227,
+      "end": 84.72
+    },
+    {
+      "text": "bir veri tabanına bakıp doğrulama",
+      "start": 84.72,
+      "end": 86.333
+    },
+    {
+      "text": "yapmaz.",
+      "start": 86.333,
+      "end": 86.96
+    },
+    {
+      "text": "Öğrendiği örüntülerden tahmin",
+      "start": 87.16,
+      "end": 88.88
+    },
+    {
+      "text": "üretir!",
+      "start": 88.88,
+      "end": 89.32
+    },
+    {
+      "text": "Bu yüzden akıcı yazması,",
+      "start": 89.72,
+      "end": 91.32
+    },
+    {
+      "text": "doğru yazdığı anlamına gelmez.",
+      "start": 91.32,
+      "end": 92.84
+    },
+    {
+      "text": "Dil bilgisi kusursuz,",
+      "start": 93.24,
+      "end": 94.8
+    },
+    {
+      "text": "ses tonu güvenli,",
+      "start": 94.8,
+      "end": 96.08
+    },
+    {
+      "text": "ama içerik uydurma olabilir.",
+      "start": 96.08,
+      "end": 97.68
+    },
+    {
+      "text": "İnsan beyni akıcı konuşanı bilgili",
+      "start": 97.88,
+      "end": 100.0
+    },
+    {
+      "text": "sanma eğilimindedir ve işte tuzak",
+      "start": 100.0,
+      "end": 102.04
+    },
+    {
+      "text": "da burada!",
+      "start": 102.04,
+      "end": 102.76
+    },
+    {
+      "text": "İşte halüsinasyon tam burada",
+      "start": 103.18,
+      "end": 105.1
+    },
+    {
+      "text": "doğuyor!",
+      "start": 105.1,
+      "end": 105.82
+    },
+    {
+      "text": "Model bilmediği bir konuyla",
+      "start": 106.14,
+      "end": 107.5
+    },
+    {
+      "text": "karşılaşsa bile bir sonraki",
+      "start": 107.5,
+      "end": 109.06
+    },
+    {
+      "text": "token'ı seçmek zorunda ve en",
+      "start": 109.06,
+      "end": 110.78
+    },
+    {
+      "text": "akla yatkın görünen devamı yazar.",
+      "start": 110.78,
+      "end": 112.98
+    },
+    {
+      "text": "İçinde, doğru mu diye kontrol",
+      "start": 112.98,
+      "end": 114.66
+    },
+    {
+      "text": "eden bir iç ses yok!",
+      "start": 114.66,
+      "end": 115.66
+    },
+    {
+      "text": "Haziran iki bin yirmi üçte",
+      "start": 116.266,
+      "end": 117.5
+    },
+    {
+      "text": "New York'ta iki avukat ve",
+      "start": 117.5,
+      "end": 118.78
+    },
+    {
+      "text": "hukuk büroları, ChatGPT'nin",
+      "start": 118.78,
+      "end": 120.62
+    },
+    {
+      "text": "uydurduğu altı sahte dava kararını",
+      "start": 120.62,
+      "end": 122.78
+    },
+    {
+      "text": "mahkemeye sundu.",
+      "start": 122.78,
+      "end": 124.033
+    },
+    {
+      "text": "Hâkim toplam beş bin dolar",
+      "start": 124.033,
+      "end": 125.58
+    },
+    {
+      "text": "para cezası kesti!",
+      "start": 125.58,
+      "end": 127.02
+    },
+    {
+      "text": "Şubat iki bin yirmi üçte",
+      "start": 127.02,
+      "end": 128.3
+    },
+    {
+      "text": "ise Google'ın Bard'ı,",
+      "start": 128.3,
+      "end": 129.74
+    },
+    {
+      "text": "James Webb teleskobu hakkında",
+      "start": 129.74,
+      "end": 131.1
+    },
+    {
+      "text": "yanlış bilgi verdi ve Alphabet",
+      "start": 131.1,
+      "end": 133.02
+    },
+    {
+      "text": "yaklaşık yüz milyar dolar piyasa",
+      "start": 133.02,
+      "end": 134.78
+    },
+    {
+      "text": "değeri kaybetti.",
+      "start": 134.78,
+      "end": 135.82
+    },
+    {
+      "text": "Peki neden hâlâ sürüyor?",
+      "start": 136.24,
+      "end": 137.96
+    },
+    {
+      "text": "Eylül iki bin yirmi beşte",
+      "start": 138.24,
+      "end": 139.76
+    },
+    {
+      "text": "OpenAI araştırmacıları bir makale",
+      "start": 139.76,
+      "end": 141.68
+    },
+    {
+      "text": "yayımladı.",
+      "start": 141.68,
+      "end": 142.32
+    },
+    {
+      "text": "Sonuç şaşırtıcı:",
+      "start": 142.56,
+      "end": 143.64
+    },
+    {
+      "text": "Çoğu test yalnızca doğru cevabı",
+      "start": 143.84,
+      "end": 145.76
+    },
+    {
+      "text": "puanlıyor, bilmiyorum demenin ise",
+      "start": 145.76,
+      "end": 147.92
+    },
+    {
+      "text": "puanı sıfır.",
+      "start": 147.92,
+      "end": 149.0
+    },
+    {
+      "text": "Yani model, sınavda boş",
+      "start": 149.0,
+      "end": 150.48
+    },
+    {
+      "text": "bırakmaktansa tahmin yürüten bir",
+      "start": 150.48,
+      "end": 152.28
+    },
+    {
+      "text": "öğrenci gibi eğitiliyor.",
+      "start": 152.28,
+      "end": 153.747
+    },
+    {
+      "text": "Tahmin ederse bazen doğru çıkar,",
+      "start": 153.747,
+      "end": 155.84
+    },
+    {
+      "text": "bilmiyorum derse kesin sıfır alır!",
+      "start": 155.84,
+      "end": 158.149
+    },
+    {
+      "text": "Araştırmacılara göre çözüm de",
+      "start": 158.149,
+      "end": 159.76
+    },
+    {
+      "text": "burada:",
+      "start": 159.76,
+      "end": 160.52
+    },
+    {
+      "text": "Testlerin puanlama kuralını",
+      "start": 160.52,
+      "end": 161.8
+    },
+    {
+      "text": "değiştirip emin olmadan verilen",
+      "start": 161.8,
+      "end": 163.52
+    },
+    {
+      "text": "yanlış cevabı cezalandırmak,",
+      "start": 163.52,
+      "end": 165.36
+    },
+    {
+      "text": "belirsizliği dürüstçe söylemeyi",
+      "start": 165.36,
+      "end": 166.92
+    },
+    {
+      "text": "ödüllendirmek gerekiyor.",
+      "start": 166.92,
+      "end": 168.547
+    },
+    {
+      "text": "Yani halüsinasyon gizemli bir",
+      "start": 168.547,
+      "end": 170.12
+    },
+    {
+      "text": "arıza değil, modelin nasıl",
+      "start": 170.12,
+      "end": 171.76
+    },
+    {
+      "text": "öğrendiğinin ve nasıl",
+      "start": 171.76,
+      "end": 172.96
+    },
+    {
+      "text": "notlandırıldığının doğal sonucu!",
+      "start": 172.96,
+      "end": 174.88
+    },
+    {
+      "text": "Peki ne yapmalı?",
+      "start": 175.3,
+      "end": 176.34
+    },
+    {
+      "text": "Önemli bir bilgiyi mutlaka",
+      "start": 176.58,
+      "end": 178.14
+    },
+    {
+      "text": "kaynağından kontrol et.",
+      "start": 178.14,
+      "end": 179.78
+    },
+    {
+      "text": "Sayılara, tarihlere ve alıntılara",
+      "start": 179.78,
+      "end": 181.74
+    },
+    {
+      "text": "özellikle şüpheyle bak ve yapay",
+      "start": 181.74,
+      "end": 183.7
+    },
+    {
+      "text": "zekânın verdiği kaynağı kendin aç.",
+      "start": 183.7,
+      "end": 185.929
+    },
+    {
+      "text": "Yapay zekâ harika bir yardımcı,",
+      "start": 185.929,
+      "end": 188.02
+    },
+    {
+      "text": "ama düşünen bir bilge değil,",
+      "start": 188.02,
+      "end": 189.66
+    },
+    {
+      "text": "olasılıkla konuşan bir tahmin",
+      "start": 189.66,
+      "end": 191.14
+    },
+    {
+      "text": "ustası!",
+      "start": 191.14,
+      "end": 191.94
+    },
+    {
+      "text": "Bir sonraki sefer ondan bir",
+      "start": 191.94,
+      "end": 193.14
+    },
+    {
+      "text": "cevap aldığında şunu sor:",
+      "start": 193.14,
+      "end": 194.78
+    },
+    {
+      "text": "Bu bilgi nereden geliyor ve",
+      "start": 194.78,
+      "end": 196.26
+    },
+    {
+      "text": "ben bunu nereden doğrulayabilirim?",
+      "start": 196.26,
+      "end": 198.169
+    },
+    {
+      "text": "Sana en çok hangi cevabı",
+      "start": 198.169,
+      "end": 199.42
+    },
+    {
+      "text": "uydurdu?",
+      "start": 199.42,
+      "end": 200.06
+    },
+    {
+      "text": "Yorumlarda anlat!",
+      "start": 200.06,
+      "end": 201.22
+    }
+  ],
+  "chapters": 6
+}

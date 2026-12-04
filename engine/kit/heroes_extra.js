@@ -839,7 +839,133 @@ function volvoHarbor(ctx) {
   };
 }
 
+// ── AI dioramas (long04) ─────────────────────────────────────────────
+function aiBrain(ctx) {
+  const { THREE, heroGroup, tbox, tcyl, toonMat } = ctx;
+  // Dark tech floor + glowing back wall
+  heroGroup.add(tbox(18, 0.3, 9, '#1b2340', 0, 0.12, -1.5));
+  heroGroup.add(tbox(18, 5.6, 0.3, '#121a33', 0, 3.0, -4.6));
+  for (let i = 0; i < 9; i++) heroGroup.add(tbox(0.06, 5.2, 0.06, '#1f6feb', -7.2 + i * 1.8, 3.0, -4.42));
+  // Neural network: 4 layers of glowing nodes + links
+  const layers = [3, 4, 4, 3], nodes = [];
+  layers.forEach((n, li) => {
+    for (let j = 0; j < n; j++) {
+      const x = -3.6 + li * 2.4, y = 2.0 + (j - (n - 1) / 2) * 1.0;
+      const m = new THREE.Mesh(new THREE.SphereGeometry(0.26, 16, 12), toonMat(li % 2 ? '#ffd23f' : '#4dabf7'));
+      m.position.set(x, y + 0.9, -2.6);
+      heroGroup.add(m);
+      nodes.push({ m, li, j });
+    }
+  });
+  for (let li = 0; li < 3; li++) {
+    for (let a = 0; a < layers[li]; a++) for (let b = 0; b < layers[li + 1]; b++) {
+      const x1 = -3.6 + li * 2.4, y1 = 2.9 + (a - (layers[li] - 1) / 2) * 1.0;
+      const x2 = x1 + 2.4, y2 = 2.9 + (b - (layers[li + 1] - 1) / 2) * 1.0;
+      const len = Math.hypot(x2 - x1, y2 - y1);
+      const l = tbox(len, 0.03, 0.03, '#5c7cfa', (x1 + x2) / 2, (y1 + y2) / 2, -2.65);
+      l.rotation.z = Math.atan2(y2 - y1, x2 - x1);
+      heroGroup.add(l);
+    }
+  }
+  // Server racks on sides
+  for (const sx of [-6.4, 6.4]) {
+    heroGroup.add(tbox(1.5, 3.6, 1.2, '#343a40', sx, 2.0, -2.2));
+    for (let k = 0; k < 5; k++) heroGroup.add(tbox(1.2, 0.12, 0.1, k % 2 ? '#51cf66' : '#ff6b6b', sx, 0.9 + k * 0.6, -1.55));
+  }
+  return (t) => {
+    for (const n of nodes) {
+      const k = 1 + 0.25 * Math.sin(t * 4 - n.li * 1.3 + n.j);
+      n.m.scale.setScalar(k);
+    }
+  };
+}
+
+function aiTokens(ctx) {
+  const { THREE, heroGroup, tbox, tcyl, toonMat } = ctx;
+  heroGroup.add(tbox(18, 0.3, 9, '#233252', 0, 0.12, -1.5));
+  heroGroup.add(tbox(18, 5.6, 0.3, '#16213e', 0, 3.0, -4.6));
+  // Conveyor belt of word-token blocks
+  heroGroup.add(tbox(11, 0.3, 1.3, '#495057', -1.2, 0.5, -2.2));
+  const cols = ['#ff6b6b', '#ffd23f', '#51cf66', '#4dabf7', '#c77dff', '#ff922b'];
+  const blocks = [];
+  for (let i = 0; i < 7; i++) {
+    const b = tbox(1.0 + (i % 3) * 0.25, 0.7, 0.9, cols[i % 6], 0, 1.1, -2.2);
+    heroGroup.add(b);
+    blocks.push({ b, i });
+  }
+  // Probability bar chart on the right: which token next?
+  const bars = [];
+  const hs = [2.8, 1.5, 0.8, 0.4];
+  hs.forEach((h, i) => {
+    const bar = tbox(0.7, 1, 0.7, i === 0 ? '#ffd23f' : '#74c0fc', 4.6 + i * 1.0, 0.6, -2.0);
+    heroGroup.add(bar);
+    bars.push({ bar, h, i });
+  });
+  // Magnifier ring
+  const ring = tcyl(0.9, 0.9, 0.12, 24, '#ffd23f', -4.6, 3.3, -2.4);
+  ring.rotation.x = Math.PI / 2;
+  heroGroup.add(ring);
+  return (t) => {
+    for (const B of blocks) {
+      const x = (((t * 1.2 + B.i * 1.7) % 12) - 7.2);
+      B.b.position.x = x;
+      B.b.position.y = 1.1 + Math.abs(Math.sin(t * 3 + B.i)) * 0.05;
+    }
+    for (const R of bars) {
+      const k = R.h * (0.85 + 0.15 * Math.sin(t * 3 + R.i * 1.7));
+      R.bar.scale.y = k;
+      R.bar.position.y = 0.35 + k / 2;
+    }
+    ring.position.x = -4.6 + Math.sin(t * 1.2) * 0.5;
+  };
+}
+
+function aiHallu(ctx) {
+  const { THREE, heroGroup, tbox, tcyl, toonMat } = ctx;
+  heroGroup.add(tbox(18, 0.3, 9, '#2b2540', 0, 0.12, -1.5));
+  heroGroup.add(tbox(18, 5.6, 0.3, '#1d1830', 0, 3.0, -4.6));
+  // Courthouse: steps, columns, pediment
+  heroGroup.add(tbox(6.6, 0.4, 2.6, '#ced4da', -3.2, 0.45, -2.6));
+  for (let i = 0; i < 5; i++) heroGroup.add(tcyl(0.22, 0.24, 2.6, 12, '#f1f3f5', -5.6 + i * 1.2, 1.95, -2.6));
+  heroGroup.add(tbox(6.2, 0.35, 2.2, '#dee2e6', -3.2, 3.4, -2.6));
+  const ped = tbox(3.4, 0.8, 1.8, '#e9ecef', -3.2, 3.95, -2.6);
+  heroGroup.add(ped);
+  // Floating fake case papers with red ? stamps
+  const papers = [];
+  for (let i = 0; i < 6; i++) {
+    const g = new THREE.Group();
+    g.add(tbox(0.7, 0.92, 0.04, '#fff9db', 0, 0, 0));
+    g.add(tbox(0.42, 0.1, 0.06, '#868e96', 0, 0.2, 0.02));
+    g.add(tbox(0.42, 0.1, 0.06, '#868e96', 0, 0.02, 0.02));
+    g.add(tbox(0.24, 0.24, 0.07, '#e63946', 0.0, -0.26, 0.03));
+    heroGroup.add(g);
+    papers.push({ g, i });
+  }
+  // Red falling stock arrow (Bard / -100 milyar $)
+  heroGroup.add(tbox(0.14, 3.6, 0.14, '#adb5bd', 3.2, 2.3, -2.6));
+  heroGroup.add(tbox(4.0, 0.14, 0.14, '#adb5bd', 5.1, 0.55, -2.6));
+  const seg = [];
+  [[3.8, 3.5], [4.6, 3.0], [5.2, 3.2], [5.9, 1.9], [6.6, 1.3]].forEach((p, i, a) => {
+    if (i === 0) return;
+    const q = a[i - 1], len = Math.hypot(p[0] - q[0], p[1] - q[1]);
+    const l = tbox(len, 0.16, 0.16, '#e63946', (p[0] + q[0]) / 2, (p[1] + q[1]) / 2 - 0.2, -2.55);
+    l.rotation.z = Math.atan2(p[1] - q[1], p[0] - q[0]);
+    heroGroup.add(l); seg.push(l);
+  });
+  return (t) => {
+    for (const P of papers) {
+      const c = (t * 0.25 + P.i / 6) % 1;
+      P.g.position.set(-5.2 + P.i * 0.95 + Math.sin(t * 2 + P.i) * 0.2, 1.4 + c * 3.4, -0.6);
+      P.g.rotation.z = Math.sin(t * 3 + P.i) * 0.3;
+    }
+    seg.forEach((l, i) => { l.scale.y = 1 + 0.2 * Math.sin(t * 5 + i); });
+  };
+}
+
 export const EXTRA_HEROES = {
+  ai_brain: aiBrain,
+  ai_tokens: aiTokens,
+  ai_hallu: aiHallu,
   halic_chain: halicChain,
   ships_hill: shipsHill,
   city_walls: cityWalls,

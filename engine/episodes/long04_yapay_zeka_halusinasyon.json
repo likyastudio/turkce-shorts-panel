@@ -1,0 +1,1235 @@
+{
+  "slug": "long04_yapay_zeka_halusinasyon",
+  "title": "Yapay Zekâ Gerçekte Nasıl Düşünüyor? Neden Kendinden Emin Yalan Söylüyor?",
+  "mp4_name": "AKILALMAZ_Yapay_Zeka_Neden_Yalan_Soyluyor_16x9.mp4",
+  "width": 960,
+  "height": 540,
+  "defaultFov": 42,
+  "stability": 0.5,
+  "chapter_gap": 0.42,
+  "bpm": 118,
+  "music_seed": 2026,
+  "youtube_title": "Yapay Zekâ Neden Kendinden Emin Yalan Söylüyor? Token, Halüsinasyon ve 100 Milyar Dolarlık Hata",
+  "youtube_desc": "Bir yapay zekâ hiç var olmayan 6 mahkeme kararı uydurdu, bir başkası ise tek bir yanlış cevapla Google'ın değerinden yaklaşık 100 milyar dolar sildi. Peki yapay zekâ gerçekte nasıl çalışıyor ve neden bu kadar kendinden emin yalan söylüyor?\n\nBu videoda token mantığını, Transformer mimarisini, 2023'teki sahte dava kararları olayını, Google Bard hatasını ve OpenAI'nin Eylül 2025 tarihli \"Why Language Models Hallucinate\" makalesinin bulgularını sade bir dille anlatıyoruz.\n\n00:00 Mahkemeye Giden Sahte Kararlar ve 100 Milyar Dolarlık Hata\n00:20 Token Nedir? Yapay Zekâ Sıradaki Parçayı Tahmin Eder\n01:05 Transformer ve \"Attention Is All You Need\"\n01:43 Halüsinasyon Nasıl Doğar? Avukat ve Bard Vakaları\n02:16 Neden Hâlâ Yalan Söylüyor? OpenAI Araştırması\n02:55 Yapay Zekâya Nasıl Güvenmeli?\n\nKaynaklar: Mata v. Avianca (S.D.N.Y., 22 Haziran 2023), Reuters/CNN Bard haberleri (Şubat 2023), Kalai ve diğerleri, \"Why Language Models Hallucinate\" (arXiv:2509.04664).\n\n#yapayzeka #chatgpt #halüsinasyon #teknoloji #bilim",
+  "cover_title": "YAPAY ZEKÂ NEDEN YALAN SÖYLÜYOR?",
+  "flow_prompt": "Vibrant 3D Pixar-style stylized tech cartoon YouTube thumbnail in 16:9 widescreen, a friendly glowing robot head with a neural network of golden and blue nodes confidently pointing at a floating fake legal document stamped with a red question mark, a small shocked cartoon lawyer beside it, dark navy futuristic server room background, clear empty dark upper area, zero text.",
+  "script_v4": "[dramatic] Bir yapay zekâ, hiç var olmayan altı mahkeme kararını uydurdu ve iki avukat bunları gerçek diye mahkemeye sundu! [surprised] Başka bir yapay zekâ ise tek bir yanlış cevapla Google'ın şirket değerinden yaklaşık yüz milyar dolar sildi. [curious] Peki yapay zekâ gerçekte nasıl düşünüyor ve neden bu kadar kendinden emin yalan söylüyor?\n\n[dramatic] Önce işin sırrını söyleyeyim: ChatGPT gibi sohbet yapay zekâları aslında bir sonraki parçayı tahmin eden dev makinelerdir. [curious] Bu parçalara token deniyor, bir token kabaca bir kelimenin bir kısmı. Model cümleni token'lara böler ve sadece tek bir soru sorar: Bundan sonra hangi token gelir? [excited] Milyarlarca sayfa metinle eğitilen model, her adımda binlerce olasılığı puanlar ve içlerinden birini seçer. Cümle böyle token token kurulur! [amused] Yani sen bir soru sorduğunda aslında bir sayı oyunu başlıyor: Türkçe gibi eklemeli dillerde kelimeler daha çok parçaya bölünür, ama mantık değişmez. Model, cevabın ilk token'ını seçer, onu cümleye ekler ve aynı soruyu yeniden sorar. Bu döngü cevap bitene kadar saniyede onlarca kez tekrarlanır.\n\n[serious] Bu sistemin mimarisinin adı Transformer ve iki bin on yedide yayımlanan Attention Is All You Need makalesiyle doğdu. [curious] Model, cümledeki hangi kelimenin hangisine dikkat etmesi gerektiğini öğrenir. Örneğin banka kelimesinde para mı yoksa nehir kıyısı mı kastedildiğini çevresindeki kelimelerden anlar. [dramatic] Ama tek başına bir model, bir veri tabanına bakıp doğrulama yapmaz. Öğrendiği örüntülerden tahmin üretir! [curious] Bu yüzden akıcı yazması, doğru yazdığı anlamına gelmez. Dil bilgisi kusursuz, ses tonu güvenli, ama içerik uydurma olabilir. İnsan beyni akıcı konuşanı bilgili sanma eğilimindedir ve işte tuzak da burada!\n\n[dramatic] İşte halüsinasyon tam burada doğuyor! [curious] Model bilmediği bir konuyla karşılaşsa bile bir sonraki token'ı seçmek zorunda ve en akla yatkın görünen devamı yazar. İçinde, doğru mu diye kontrol eden bir iç ses yok! [surprised] Haziran iki bin yirmi üçte New York'ta iki avukat ve hukuk büroları, ChatGPT'nin uydurduğu altı sahte dava kararını mahkemeye sundu. Hâkim toplam beş bin dolar para cezası kesti! [amused] Şubat iki bin yirmi üçte ise Google'ın Bard'ı, James Webb teleskobu hakkında yanlış bilgi verdi ve Alphabet yaklaşık yüz milyar dolar piyasa değeri kaybetti.\n\n[serious] Peki neden hâlâ sürüyor? Eylül iki bin yirmi beşte OpenAI araştırmacıları bir makale yayımladı. [confident] Sonuç şaşırtıcı: Çoğu test yalnızca doğru cevabı puanlıyor, bilmiyorum demenin ise puanı sıfır. Yani model, sınavda boş bırakmaktansa tahmin yürüten bir öğrenci gibi eğitiliyor. [curious] Tahmin ederse bazen doğru çıkar, bilmiyorum derse kesin sıfır alır! [dramatic] Araştırmacılara göre çözüm de burada: Testlerin puanlama kuralını değiştirip emin olmadan verilen yanlış cevabı cezalandırmak, belirsizliği dürüstçe söylemeyi ödüllendirmek gerekiyor. [serious] Yani halüsinasyon gizemli bir arıza değil, modelin nasıl öğrendiğinin ve nasıl notlandırıldığının doğal sonucu!\n\n[confident] Peki ne yapmalı? Önemli bir bilgiyi mutlaka kaynağından kontrol et. Sayılara, tarihlere ve alıntılara özellikle şüpheyle bak ve yapay zekânın verdiği kaynağı kendin aç. [excited] Yapay zekâ harika bir yardımcı, ama düşünen bir bilge değil, olasılıkla konuşan bir tahmin ustası! [curious] Bir sonraki sefer ondan bir cevap aldığında şunu sor: Bu bilgi nereden geliyor ve ben bunu nereden doğrulayabilirim? [excited] Sana en çok hangi cevabı uydurdu? Yorumlarda anlat!",
+  "stage": {
+    "fogColor": "#1b2a52",
+    "skyTop": "#0d1b3e",
+    "skyMid": "#243b6b",
+    "skyBot": "#4b3f7a",
+    "groundA": "#5b9445",
+    "groundB": "#4a7d37",
+    "stoneA": "#857a66",
+    "stoneB": "#6b6251",
+    "stoneGrout": "#343028",
+    "curbColor": "#7f735d",
+    "plasterA": "#c9ad70",
+    "plasterB": "#b89b5d",
+    "plasterSpot": "#9e8145",
+    "horizonWall": false,
+    "sign": {
+      "title": "YAPAY ZEKÂ • 2026",
+      "subtitle": "TOKEN & HALÜSİNASYON",
+      "bg": "#0c1a3c",
+      "border": "#4dabf7",
+      "titleColor": "#ffd60a",
+      "subColor": "#ffffff"
+    },
+    "boards": [
+      {
+        "header": "BÖLÜM 1 • TOKEN NEDİR?",
+        "line1": "CÜMLE → KÜÇÜK PARÇALAR (TOKEN)",
+        "line2": "1 TOKEN ≈ BİR KELİMENİN KISMI",
+        "line3": "SORU: SIRADAKİ TOKEN NE?",
+        "bg": "#1d2d44",
+        "accent": "#4dabf7",
+        "headerColor": "#ffd60a",
+        "desk": true
+      },
+      {
+        "header": "BÖLÜM 1 • TAHMİN MAKİNESİ",
+        "line1": "MİLYARLARCA SAYFA METİNLE EĞİTİM",
+        "line2": "HER ADIMDA BİNLERCE OLASILIK PUANI",
+        "line3": "EN UYGUN TOKEN SEÇİLİR",
+        "bg": "#5a189a",
+        "accent": "#c77dff",
+        "headerColor": "#ffd60a",
+        "desk": true
+      },
+      {
+        "header": "BÖLÜM 2 • TRANSFORMER",
+        "line1": "2017: ATTENTION IS ALL YOU NEED",
+        "line2": "DİKKAT: HANGİ KELİME KİMİNLE İLİŞKİLİ?",
+        "line3": "TEK BAŞINA DOĞRULAMA YAPMAZ",
+        "bg": "#0c3c78",
+        "accent": "#22b8cf",
+        "headerColor": "#ffd60a",
+        "desk": true
+      },
+      {
+        "header": "BÖLÜM 3 • 6 SAHTE DAVA",
+        "line1": "HAZİRAN 2023 · NEW YORK",
+        "line2": "CHATGPT'NİN UYDURDUĞU 6 KARAR",
+        "line3": "TOPLAM 5.000 $ CEZA",
+        "bg": "#9b111e",
+        "accent": "#ff6b6b",
+        "headerColor": "#ffd60a",
+        "desk": true
+      },
+      {
+        "header": "BÖLÜM 3 • 100 MİLYAR $",
+        "line1": "ŞUBAT 2023 · GOOGLE BARD",
+        "line2": "JAMES WEBB HAKKINDA YANLIŞ BİLGİ",
+        "line3": "ALPHABET ~100 MİLYAR $ DEĞER KAYBI",
+        "bg": "#7a1f1f",
+        "accent": "#ffa94d",
+        "headerColor": "#ffd60a",
+        "desk": true
+      },
+      {
+        "header": "BÖLÜM 4 • NEDEN HÂLÂ VAR?",
+        "line1": "EYLÜL 2025 · OPENAI MAKALESİ",
+        "line2": "TESTLER TAHMİNİ ÖDÜLLENDİRİYOR",
+        "line3": "\"BİLMİYORUM\" = 0 PUAN",
+        "bg": "#114b34",
+        "accent": "#51cf66",
+        "headerColor": "#ffd60a",
+        "desk": true
+      }
+    ],
+    "outdoor": [
+      {
+        "x": 420,
+        "groundA": "#233252",
+        "groundB": "#1b2742",
+        "path": false,
+        "hero": {
+          "kind": "ai_tokens"
+        }
+      },
+      {
+        "x": 480,
+        "groundA": "#2b2540",
+        "groundB": "#221d33",
+        "path": false,
+        "hero": {
+          "kind": "ai_hallu"
+        }
+      }
+    ]
+  },
+  "heroProp": {
+    "kind": "ai_brain"
+  },
+  "characters": [
+    {
+      "id": "mina",
+      "coat": "#e8590c",
+      "pants": "#1d3557",
+      "skin": "#f4be91",
+      "hat": "beanie",
+      "hatColor": "#ffd23f",
+      "glasses": "round",
+      "collar": true,
+      "collarColor": "#ffffff",
+      "seed": 3
+    },
+    {
+      "id": "robo",
+      "coat": "#4dabf7",
+      "pants": "#364fc7",
+      "skin": "#ced4da",
+      "collar": true,
+      "collarColor": "#ffd23f",
+      "sash": "#ffd23f",
+      "seed": 21
+    },
+    {
+      "id": "avukat",
+      "coat": "#343a40",
+      "pants": "#212529",
+      "skin": "#f0b68a",
+      "glasses": "round",
+      "collar": true,
+      "collarColor": "#ffffff",
+      "sash": "#c92a2a",
+      "seed": 9
+    },
+    {
+      "id": "prof",
+      "coat": "#2f9e44",
+      "pants": "#1b4332",
+      "skin": "#f4c298",
+      "glasses": "round",
+      "beard": "#868e96",
+      "collar": true,
+      "collarColor": "#fff3bf",
+      "seed": 14
+    }
+  ],
+  "fx": {
+    "year": {
+      "year": "2026",
+      "place": "YAPAY ZEKÂ"
+    },
+    "mark": {
+      "symbol": "?",
+      "bg": "#ffd60a"
+    },
+    "badges": {
+      "fake6": {
+        "top": "6 SAHTE DAVA!",
+        "bottom": "HEPSİ UYDURMA!",
+        "bg": "#e63946",
+        "fg": "#ffffff"
+      },
+      "loss100": {
+        "top": "100 MİLYAR $",
+        "bottom": "TEK HATAYLA SİLİNDİ!",
+        "bg": "#d9480f",
+        "fg": "#ffffff"
+      },
+      "next": {
+        "top": "SIRADAKİ TOKEN?",
+        "bottom": "TAHMİN MAKİNESİ!",
+        "bg": "#ffd60a",
+        "fg": "#1b141c"
+      },
+      "fine5k": {
+        "top": "5.000 $ CEZA!",
+        "bottom": "SAHTE KARARLAR!",
+        "bg": "#7b2cbf",
+        "fg": "#ffffff"
+      },
+      "zero": {
+        "top": "\"BİLMİYORUM\"",
+        "bottom": "= 0 PUAN!",
+        "bg": "#22b8cf",
+        "fg": "#1b141c"
+      },
+      "check": {
+        "top": "KAYNAĞI AÇ!",
+        "bottom": "KENDİN KONTROL ET!",
+        "bg": "#40c057",
+        "fg": "#1b141c"
+      }
+    }
+  },
+  "scenes": [
+    {
+      "id": "s00",
+      "note": "Hook: sahte dava kararları",
+      "fallback_frac": 0.0,
+      "flash": false,
+      "camA": [
+        0,
+        2.15,
+        6.6
+      ],
+      "camB": [
+        0,
+        2.25,
+        5.8
+      ],
+      "lookA": [
+        0,
+        2.1,
+        -2.5
+      ],
+      "lookB": [
+        0,
+        2.2,
+        -2.5
+      ],
+      "focusDist": 6.2,
+      "focusRange": 4.6,
+      "maxBlur": 1.6,
+      "actors": {
+        "mina": {
+          "x": -1.35,
+          "z": 0.25,
+          "face": "shock",
+          "talk": true,
+          "armL": "up",
+          "armR": "up",
+          "hop": 8
+        },
+        "avukat": {
+          "x": 1.35,
+          "z": 0.25,
+          "face": "shock",
+          "talk": false,
+          "armL": "up",
+          "armR": "hip",
+          "sweat": true
+        }
+      },
+      "fx": [
+        {
+          "id": "fake6",
+          "pos": [
+            2.3,
+            2.95,
+            -1.2
+          ],
+          "scale": 0.85,
+          "delay": 0.3,
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "s01",
+      "note": "Hook: Bard 100 milyar",
+      "fallback_frac": 0.2,
+      "flash": true,
+      "anchor": "Başka bir yapay zekâ",
+      "cutSfx": "whoosh",
+      "camA": [
+        480,
+        2.15,
+        6.6
+      ],
+      "camB": [
+        480,
+        2.25,
+        5.8
+      ],
+      "lookA": [
+        480,
+        2.1,
+        -2.5
+      ],
+      "lookB": [
+        480,
+        2.2,
+        -2.5
+      ],
+      "focusDist": 6.2,
+      "focusRange": 4.6,
+      "maxBlur": 1.6,
+      "actors": {
+        "robo": {
+          "x": 478.65,
+          "z": 0.25,
+          "face": "grin",
+          "talk": true,
+          "armL": "up",
+          "armR": "point",
+          "hop": 8
+        },
+        "prof": {
+          "x": 481.35,
+          "z": 0.25,
+          "face": "shock",
+          "talk": false,
+          "armL": "up",
+          "armR": "hip",
+          "sweat": true
+        }
+      },
+      "fx": [
+        {
+          "id": "loss100",
+          "pos": [
+            482.3,
+            2.95,
+            -1.2
+          ],
+          "scale": 0.85,
+          "delay": 0.3,
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "note": "Hook soru",
+      "fallback_frac": 0.3,
+      "flash": true,
+      "anchor": "Peki yapay zekâ gerçekte",
+      "cutSfx": "whoosh",
+      "camA": [
+        0,
+        2.15,
+        6.6
+      ],
+      "camB": [
+        0,
+        2.25,
+        5.8
+      ],
+      "lookA": [
+        0,
+        2.1,
+        -2.5
+      ],
+      "lookB": [
+        0,
+        2.2,
+        -2.5
+      ],
+      "focusDist": 6.2,
+      "focusRange": 4.6,
+      "maxBlur": 1.6,
+      "actors": {
+        "mina": {
+          "x": -1.35,
+          "z": 0.25,
+          "face": "curious",
+          "talk": true,
+          "armL": "point",
+          "armR": "hip"
+        },
+        "robo": {
+          "x": 1.35,
+          "z": 0.25,
+          "face": "smile",
+          "talk": false,
+          "armL": "wave",
+          "armR": "hip"
+        }
+      }
+    },
+    {
+      "id": "s03",
+      "note": "B1 token",
+      "anchor": "Önce işin sırrını",
+      "fallback_frac": 0.2,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [
+        60,
+        2.02,
+        5.25
+      ],
+      "camB": [
+        60,
+        2.1,
+        4.75
+      ],
+      "lookA": [
+        60,
+        2.08,
+        -4.5
+      ],
+      "lookB": [
+        60,
+        2.15,
+        -4.5
+      ],
+      "focusDist": 6.2,
+      "focusRange": 5.5,
+      "maxBlur": 1.0,
+      "actors": {
+        "prof": {
+          "x": 57.95,
+          "z": -0.95,
+          "s": 0.94,
+          "face": "smile",
+          "talk": true,
+          "armL": "point",
+          "armR": "hip"
+        },
+        "mina": {
+          "x": 62.05,
+          "z": -0.95,
+          "s": 0.94,
+          "face": "curious",
+          "talk": false,
+          "armL": "hip",
+          "armR": "hip"
+        }
+      }
+    },
+    {
+      "id": "s04",
+      "note": "Token bandı",
+      "fallback_frac": 0.3,
+      "flash": true,
+      "anchor": "Bu parçalara token",
+      "cutSfx": "whoosh",
+      "camA": [
+        420,
+        2.15,
+        6.6
+      ],
+      "camB": [
+        420,
+        2.25,
+        5.8
+      ],
+      "lookA": [
+        420,
+        2.1,
+        -2.5
+      ],
+      "lookB": [
+        420,
+        2.2,
+        -2.5
+      ],
+      "focusDist": 6.2,
+      "focusRange": 4.6,
+      "maxBlur": 1.6,
+      "actors": {
+        "robo": {
+          "x": 418.65,
+          "z": 0.25,
+          "face": "excited",
+          "talk": true,
+          "armL": "up",
+          "armR": "up",
+          "hop": 10
+        },
+        "mina": {
+          "x": 421.35,
+          "z": 0.25,
+          "face": "smile",
+          "talk": false,
+          "armL": "point",
+          "armR": "hip"
+        }
+      },
+      "fx": [
+        {
+          "id": "next",
+          "pos": [
+            422.3,
+            2.95,
+            -1.2
+          ],
+          "scale": 0.85,
+          "delay": 0.3,
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "note": "B2 tahmin",
+      "anchor": "Milyarlarca sayfa",
+      "fallback_frac": 0.4,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [
+        120,
+        2.02,
+        5.25
+      ],
+      "camB": [
+        120,
+        2.1,
+        4.75
+      ],
+      "lookA": [
+        120,
+        2.08,
+        -4.5
+      ],
+      "lookB": [
+        120,
+        2.15,
+        -4.5
+      ],
+      "focusDist": 6.2,
+      "focusRange": 5.5,
+      "maxBlur": 1.0,
+      "actors": {
+        "mina": {
+          "x": 117.95,
+          "z": -0.95,
+          "s": 0.94,
+          "face": "excited",
+          "talk": true,
+          "armL": "up",
+          "armR": "hip"
+        },
+        "robo": {
+          "x": 122.05,
+          "z": -0.95,
+          "s": 0.94,
+          "face": "grin",
+          "talk": false,
+          "armL": "wave",
+          "armR": "hip"
+        }
+      }
+    },
+    {
+      "id": "s06",
+      "note": "Döngü",
+      "fallback_frac": 0.3,
+      "flash": true,
+      "anchor": "Model, cevabın ilk",
+      "cutSfx": "whoosh",
+      "camA": [
+        420,
+        2.15,
+        6.6
+      ],
+      "camB": [
+        420,
+        2.25,
+        5.8
+      ],
+      "lookA": [
+        420,
+        2.1,
+        -2.5
+      ],
+      "lookB": [
+        420,
+        2.2,
+        -2.5
+      ],
+      "focusDist": 6.2,
+      "focusRange": 4.6,
+      "maxBlur": 1.6,
+      "actors": {
+        "mina": {
+          "x": 418.65,
+          "z": 0.25,
+          "face": "curious",
+          "talk": true,
+          "armL": "point",
+          "armR": "hip"
+        },
+        "robo": {
+          "x": 421.35,
+          "z": 0.25,
+          "face": "excited",
+          "talk": false,
+          "armL": "up",
+          "armR": "up",
+          "hop": 8
+        }
+      }
+    },
+    {
+      "id": "s07",
+      "note": "B3 transformer",
+      "anchor": "Bu sistemin mimarisinin",
+      "fallback_frac": 0.5,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [
+        180,
+        2.02,
+        5.25
+      ],
+      "camB": [
+        180,
+        2.1,
+        4.75
+      ],
+      "lookA": [
+        180,
+        2.08,
+        -4.5
+      ],
+      "lookB": [
+        180,
+        2.15,
+        -4.5
+      ],
+      "focusDist": 6.2,
+      "focusRange": 5.5,
+      "maxBlur": 1.0,
+      "actors": {
+        "prof": {
+          "x": 177.95,
+          "z": -0.95,
+          "s": 0.94,
+          "face": "smile",
+          "talk": true,
+          "armL": "point",
+          "armR": "hip"
+        },
+        "robo": {
+          "x": 182.05,
+          "z": -0.95,
+          "s": 0.94,
+          "face": "smile",
+          "talk": false,
+          "armL": "hip",
+          "armR": "hip"
+        }
+      }
+    },
+    {
+      "id": "s08",
+      "note": "Veri tabanı yok",
+      "fallback_frac": 0.6,
+      "flash": true,
+      "anchor": "Ama tek başına",
+      "cutSfx": "whoosh",
+      "camA": [
+        0,
+        2.15,
+        6.6
+      ],
+      "camB": [
+        0,
+        2.25,
+        5.8
+      ],
+      "lookA": [
+        0,
+        2.1,
+        -2.5
+      ],
+      "lookB": [
+        0,
+        2.2,
+        -2.5
+      ],
+      "focusDist": 6.2,
+      "focusRange": 4.6,
+      "maxBlur": 1.6,
+      "actors": {
+        "mina": {
+          "x": -1.35,
+          "z": 0.25,
+          "face": "serious",
+          "talk": true,
+          "armL": "shrug",
+          "armR": "shrug"
+        },
+        "robo": {
+          "x": 1.35,
+          "z": 0.25,
+          "face": "dazed",
+          "talk": false,
+          "armL": "hip",
+          "armR": "hip"
+        }
+      }
+    },
+    {
+      "id": "s09",
+      "note": "Akıcı ama yanlış",
+      "fallback_frac": 0.3,
+      "flash": true,
+      "anchor": "Bu yüzden akıcı",
+      "cutSfx": "whoosh",
+      "sky": [
+        "#0d162b",
+        "#1b2c4f",
+        "#45335c",
+        "#182442",
+        0.75
+      ],
+      "camA": [
+        0,
+        2.15,
+        6.6
+      ],
+      "camB": [
+        0,
+        2.25,
+        5.8
+      ],
+      "lookA": [
+        0,
+        2.1,
+        -2.5
+      ],
+      "lookB": [
+        0,
+        2.2,
+        -2.5
+      ],
+      "focusDist": 6.2,
+      "focusRange": 4.6,
+      "maxBlur": 1.6,
+      "actors": {
+        "prof": {
+          "x": -1.35,
+          "z": 0.25,
+          "face": "serious",
+          "talk": true,
+          "armL": "point",
+          "armR": "hip"
+        },
+        "mina": {
+          "x": 1.35,
+          "z": 0.25,
+          "face": "shock",
+          "talk": false,
+          "armL": "up",
+          "armR": "hip"
+        }
+      }
+    },
+    {
+      "id": "s10",
+      "note": "Halüsinasyon",
+      "fallback_frac": 0.66,
+      "flash": true,
+      "anchor": "İşte halüsinasyon",
+      "cutSfx": "whoosh",
+      "sky": [
+        "#0d162b",
+        "#1b2c4f",
+        "#45335c",
+        "#182442",
+        0.75
+      ],
+      "camA": [
+        480,
+        2.15,
+        6.6
+      ],
+      "camB": [
+        480,
+        2.25,
+        5.8
+      ],
+      "lookA": [
+        480,
+        2.1,
+        -2.5
+      ],
+      "lookB": [
+        480,
+        2.2,
+        -2.5
+      ],
+      "focusDist": 6.2,
+      "focusRange": 4.6,
+      "maxBlur": 1.6,
+      "actors": {
+        "robo": {
+          "x": 478.65,
+          "z": 0.25,
+          "face": "grin",
+          "talk": true,
+          "armL": "up",
+          "armR": "up",
+          "hop": 10
+        },
+        "avukat": {
+          "x": 481.35,
+          "z": 0.25,
+          "face": "shock",
+          "talk": false,
+          "armL": "facepalm",
+          "armR": "hip",
+          "sweat": true
+        }
+      }
+    },
+    {
+      "id": "s11",
+      "note": "B4 sahte dava",
+      "anchor": "Haziran iki bin yirmi",
+      "fallback_frac": 0.72,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [
+        240,
+        2.02,
+        5.25
+      ],
+      "camB": [
+        240,
+        2.1,
+        4.75
+      ],
+      "lookA": [
+        240,
+        2.08,
+        -4.5
+      ],
+      "lookB": [
+        240,
+        2.15,
+        -4.5
+      ],
+      "focusDist": 6.2,
+      "focusRange": 5.5,
+      "maxBlur": 1.0,
+      "actors": {
+        "avukat": {
+          "x": 237.95,
+          "z": -0.95,
+          "s": 0.94,
+          "face": "shock",
+          "talk": true,
+          "armL": "facepalm",
+          "armR": "hip",
+          "sweat": true
+        },
+        "prof": {
+          "x": 242.05,
+          "z": -0.95,
+          "s": 0.94,
+          "face": "serious",
+          "talk": false,
+          "armL": "point",
+          "armR": "hip"
+        }
+      },
+      "fx": [
+        {
+          "id": "fine5k",
+          "pos": [
+            240,
+            1.55,
+            -2.1
+          ],
+          "scale": 0.82,
+          "delay": 0.25,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "note": "B5 Bard",
+      "anchor": "Şubat iki bin yirmi üçte",
+      "fallback_frac": 0.78,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [
+        300,
+        2.02,
+        5.25
+      ],
+      "camB": [
+        300,
+        2.1,
+        4.75
+      ],
+      "lookA": [
+        300,
+        2.08,
+        -4.5
+      ],
+      "lookB": [
+        300,
+        2.15,
+        -4.5
+      ],
+      "focusDist": 6.2,
+      "focusRange": 5.5,
+      "maxBlur": 1.0,
+      "actors": {
+        "prof": {
+          "x": 297.95,
+          "z": -0.95,
+          "s": 0.94,
+          "face": "shock",
+          "talk": true,
+          "armL": "up",
+          "armR": "up"
+        },
+        "robo": {
+          "x": 302.05,
+          "z": -0.95,
+          "s": 0.94,
+          "face": "dazed",
+          "talk": false,
+          "armL": "shrug",
+          "armR": "hip"
+        }
+      },
+      "fx": [
+        {
+          "id": "loss100",
+          "pos": [
+            300,
+            1.55,
+            -2.1
+          ],
+          "scale": 0.82,
+          "delay": 0.25,
+          "sfx": "ding"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "note": "B6 OpenAI",
+      "anchor": "Peki neden hâlâ",
+      "fallback_frac": 0.84,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [
+        360,
+        2.02,
+        5.25
+      ],
+      "camB": [
+        360,
+        2.1,
+        4.75
+      ],
+      "lookA": [
+        360,
+        2.08,
+        -4.5
+      ],
+      "lookB": [
+        360,
+        2.15,
+        -4.5
+      ],
+      "focusDist": 6.2,
+      "focusRange": 5.5,
+      "maxBlur": 1.0,
+      "actors": {
+        "mina": {
+          "x": 357.95,
+          "z": -0.95,
+          "s": 0.94,
+          "face": "curious",
+          "talk": true,
+          "armL": "point",
+          "armR": "hip"
+        },
+        "prof": {
+          "x": 362.05,
+          "z": -0.95,
+          "s": 0.94,
+          "face": "smile",
+          "talk": false,
+          "armL": "hip",
+          "armR": "hip"
+        }
+      }
+    },
+    {
+      "id": "s14",
+      "note": "Test puanı",
+      "fallback_frac": 0.88,
+      "flash": true,
+      "anchor": "Çoğu test yalnızca",
+      "cutSfx": "whoosh",
+      "camA": [
+        420,
+        2.15,
+        6.6
+      ],
+      "camB": [
+        420,
+        2.25,
+        5.8
+      ],
+      "lookA": [
+        420,
+        2.1,
+        -2.5
+      ],
+      "lookB": [
+        420,
+        2.2,
+        -2.5
+      ],
+      "focusDist": 6.2,
+      "focusRange": 4.6,
+      "maxBlur": 1.6,
+      "actors": {
+        "prof": {
+          "x": 418.65,
+          "z": 0.25,
+          "face": "serious",
+          "talk": true,
+          "armL": "point",
+          "armR": "hip"
+        },
+        "mina": {
+          "x": 421.35,
+          "z": 0.25,
+          "face": "shock",
+          "talk": false,
+          "armL": "up",
+          "armR": "hip"
+        }
+      },
+      "fx": [
+        {
+          "id": "zero",
+          "pos": [
+            422.3,
+            2.95,
+            -1.2
+          ],
+          "scale": 0.85,
+          "delay": 0.3,
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "note": "Çözüm",
+      "fallback_frac": 0.3,
+      "flash": true,
+      "anchor": "Araştırmacılara göre çözüm",
+      "cutSfx": "whoosh",
+      "camA": [
+        480,
+        2.15,
+        6.6
+      ],
+      "camB": [
+        480,
+        2.25,
+        5.8
+      ],
+      "lookA": [
+        480,
+        2.1,
+        -2.5
+      ],
+      "lookB": [
+        480,
+        2.2,
+        -2.5
+      ],
+      "focusDist": 6.2,
+      "focusRange": 4.6,
+      "maxBlur": 1.6,
+      "actors": {
+        "prof": {
+          "x": 478.65,
+          "z": 0.25,
+          "face": "confident",
+          "talk": true,
+          "armL": "up",
+          "armR": "point"
+        },
+        "mina": {
+          "x": 481.35,
+          "z": 0.25,
+          "face": "smile",
+          "talk": false,
+          "armL": "hip",
+          "armR": "hip"
+        }
+      }
+    },
+    {
+      "id": "s16",
+      "note": "Ne yapmalı",
+      "fallback_frac": 0.93,
+      "flash": true,
+      "anchor": "Peki ne yapmalı",
+      "cutSfx": "whoosh",
+      "camA": [
+        480,
+        2.15,
+        6.6
+      ],
+      "camB": [
+        480,
+        2.25,
+        5.8
+      ],
+      "lookA": [
+        480,
+        2.1,
+        -2.5
+      ],
+      "lookB": [
+        480,
+        2.2,
+        -2.5
+      ],
+      "focusDist": 6.2,
+      "focusRange": 4.6,
+      "maxBlur": 1.6,
+      "actors": {
+        "mina": {
+          "x": 478.65,
+          "z": 0.25,
+          "face": "confident",
+          "talk": true,
+          "armL": "up",
+          "armR": "point"
+        },
+        "robo": {
+          "x": 481.35,
+          "z": 0.25,
+          "face": "smile",
+          "talk": false,
+          "armL": "wave",
+          "armR": "hip"
+        }
+      },
+      "fx": [
+        {
+          "id": "check",
+          "pos": [
+            482.3,
+            2.95,
+            -1.2
+          ],
+          "scale": 0.85,
+          "delay": 0.3,
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "note": "Final",
+      "fallback_frac": 0.97,
+      "flash": true,
+      "anchor": "Yapay zekâ harika",
+      "cutSfx": "whoosh",
+      "camA": [
+        0,
+        2.15,
+        6.6
+      ],
+      "camB": [
+        0,
+        2.25,
+        5.8
+      ],
+      "lookA": [
+        0,
+        2.1,
+        -2.5
+      ],
+      "lookB": [
+        0,
+        2.2,
+        -2.5
+      ],
+      "focusDist": 6.2,
+      "focusRange": 4.6,
+      "maxBlur": 1.6,
+      "actors": {
+        "mina": {
+          "x": -1.35,
+          "z": 0.25,
+          "face": "excited",
+          "talk": true,
+          "armL": "up",
+          "armR": "up",
+          "hop": 10
+        },
+        "robo": {
+          "x": 1.35,
+          "z": 0.25,
+          "face": "grin",
+          "talk": false,
+          "armL": "wave",
+          "armR": "hip"
+        }
+      },
+      "fx": [],
+      "sparkles": [
+        2.25,
+        2.95,
+        -1.1
+      ]
+    }
+  ]
+}

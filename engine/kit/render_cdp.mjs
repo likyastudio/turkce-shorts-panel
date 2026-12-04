@@ -157,7 +157,7 @@ async function runWorker(workerIdx, frames, url) {
 
   let cdp = null;
   try {
-    const wsUrl = await waitForDevTools(debugPort);
+    let wsUrl; try { wsUrl = await waitForDevTools(debugPort, 45000); } catch (e) { console.error('[CHROME STDERR]', stderrBuf, 'exit=', proc.exitCode, 'killed=', proc.killed); throw e; }
     cdp = new CDPClient(wsUrl);
     await cdp.connect();
     await cdp.send('Page.enable');

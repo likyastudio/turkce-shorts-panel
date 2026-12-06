@@ -825,6 +825,34 @@
     "duration": 53.554
   },
   {
+    "slug": "v31_havalimaninda_18_yil",
+    "title": "Pasaportunu Kaybedip 18 Yıl Boyunca Paris Havalimanında Yaşayan Adam: Gerçek Terminal Hikâyesi!",
+    "status": "Hazır",
+    "script": "Bir adam pasaportunu kaybetti ve tam on sekiz yıl boyunca bir havalimanının içinde yaşadı! Üstelik özgürlüğü verilince bile dışarı çıkmayı reddetti! Bu akılalmaz mahsur kalış nasıl yaşandı? Ağustos bin dokuz yüz seksen sekizde İranlı Mehran Karimi Nasseri, mülteci belgelerini kaybedince İngiltere'den geri çevrildi ve Paris Charles de Gaulle Havalimanı'nda kaldı! Fransız mahkemesi onu sınır dışı edemeyince, birinci terminaldeki kırmızı plastik bank artık onun evi oldu! Tam on sekiz yıl boyunca bavullarının yanında uyudu, günlük yazdı, çalışanların ikram ettiği yemeklerle yaşadı ve dünyaca ünlü oldu! Asıl tuhaf dönemeç: Bin dokuz yüz doksan dokuzda Fransa ona oturma izni verdi ama Mehran dışarı çıkmaktan korkup belgeleri imzalamadı! Hikâyesi Steven Spielberg'in Tom Hanks'li Terminal filmine ilham verdi, o ise iki bin altıda hastaneye kaldırılana kadar bankından ayrılmadı! İşte bu yüzden, bir adam tam on sekiz yıl boyunca havalimanında yaşadı!",
+    "meta": {
+      "youtube": {
+        "title": "Pasaportunu Kaybedip 18 Yıl Havalimanında Yaşayan Adam! ✈️🛂 #shorts",
+        "description": "İranlı Mehran Karimi Nasseri, 1988'de belgelerini kaybedince Paris Charles de Gaulle Havalimanı'nın 1. terminalindeki kırmızı bankta tam 18 yıl yaşadı! 1999'da oturma izni çıkınca bile çıkmayı reddetti ve Spielberg'in The Terminal filmine ilham oldu.\n\n#Shorts #tarih #havalimanı #gerçekhikaye #akılalmaz"
+      },
+      "instagram": {
+        "caption": "Havalimanında 2 saat rötar yiyince bunalan o arkadaşına gönder 👇\n\nMehran Karimi Nasseri, 1988'de seyahat belgelerini kaybedince Paris Charles de Gaulle Havalimanı'nda mahsur kaldı. Tam 18 yıl boyunca 1. terminaldeki kırmızı bankta uyudu, günlük tuttu ve 1999'da oturma izni çıktığında bile dışarı çıkmayı reddetti. Hikâyesi Steven Spielberg'in The Terminal filmine ilham verdi.\n\n#gerçekhikaye #tarih #sinema #akılalmaz"
+      },
+      "cover_title": "18 YIL HAVALİMANINDA YAŞADI!",
+      "flow_prompt": "Vibrant 3D Pixar-style stylized cartoon illustration in 9:16 vertical, inside Paris airport departure terminal with big glass windows and an airplane outside, a quirky bearded cartoon man with round glasses sitting comfortably on a bright red plastic airport bench surrounded by vintage suitcases and notebooks while a sweating confused French customs officer in navy uniform holds a blank clipboard, clear dark-navy upper 35% safe zone for typography, zero text."
+    },
+    "words": 135,
+    "frames": 1740,
+    "voice": "files/v31_havalimaninda_18_yil/work/voice.mp3",
+    "qa": "files/v31_havalimaninda_18_yil/out/qa_sheet.jpg",
+    "video": "files/v31_havalimaninda_18_yil/out/AKILALMAZ_v31_Havalimaninda_18_Yil_Yasayan_Adam.mp4",
+    "fileName": "AKILALMAZ_v31_Havalimaninda_18_Yil_Yasayan_Adam.mp4",
+    "sizeMB": 14.9,
+    "updated": "2026-12-06T16:19:48.544454+00:00",
+    "width": 1080,
+    "height": 1920,
+    "duration": 57.97
+  },
+  {
     "slug": "long01_1453_karadan_gemiler",
     "title": "1453: Fatih 70 Gemiyi Bir Gecede Karadan Nasıl Yürüttü?",
     "status": "Hazır",

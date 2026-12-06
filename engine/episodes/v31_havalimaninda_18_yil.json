@@ -1,0 +1,323 @@
+{
+  "slug": "v31_havalimaninda_18_yil",
+  "title": "Pasaportunu Kaybedip 18 Yıl Boyunca Paris Havalimanında Yaşayan Adam: Gerçek Terminal Hikâyesi!",
+  "mp4_name": "AKILALMAZ_v31_Havalimaninda_18_Yil_Yasayan_Adam.mp4",
+  "stability": 0.5,
+  "bpm": 122,
+  "music_seed": 31,
+  "youtube_title": "Pasaportunu Kaybedip 18 Yıl Havalimanında Yaşayan Adam! ✈️🛂 #shorts",
+  "youtube_desc": "İranlı Mehran Karimi Nasseri, 1988'de belgelerini kaybedince Paris Charles de Gaulle Havalimanı'nın 1. terminalindeki kırmızı bankta tam 18 yıl yaşadı! 1999'da oturma izni çıkınca bile çıkmayı reddetti ve Spielberg'in The Terminal filmine ilham oldu.\n\n#Shorts #tarih #havalimanı #gerçekhikaye #akılalmaz",
+  "ig_caption": "Havalimanında 2 saat rötar yiyince bunalan o arkadaşına gönder 👇\n\nMehran Karimi Nasseri, 1988'de seyahat belgelerini kaybedince Paris Charles de Gaulle Havalimanı'nda mahsur kaldı. Tam 18 yıl boyunca 1. terminaldeki kırmızı bankta uyudu, günlük tuttu ve 1999'da oturma izni çıktığında bile dışarı çıkmayı reddetti. Hikâyesi Steven Spielberg'in The Terminal filmine ilham verdi.\n\n#gerçekhikaye #tarih #sinema #akılalmaz",
+  "cover_title": "18 YIL HAVALİMANINDA YAŞADI!",
+  "flow_prompt": "Vibrant 3D Pixar-style stylized cartoon illustration in 9:16 vertical, inside Paris airport departure terminal with big glass windows and an airplane outside, a quirky bearded cartoon man with round glasses sitting comfortably on a bright red plastic airport bench surrounded by vintage suitcases and notebooks while a sweating confused French customs officer in navy uniform holds a blank clipboard, clear dark-navy upper 35% safe zone for typography, zero text.",
+  "script_v4": "[excited] Bir adam pasaportunu kaybetti ve tam on sekiz yıl boyunca bir havalimanının içinde yaşadı! [surprised] Üstelik özgürlüğü verilince bile dışarı çıkmayı reddetti! [curious] Bu akılalmaz mahsur kalış nasıl yaşandı? [dramatic] Ağustos bin dokuz yüz seksen sekizde İranlı Mehran Karimi Nasseri, mülteci belgelerini kaybedince İngiltere'den geri çevrildi ve Paris Charles de Gaulle Havalimanı'nda kaldı! [amused] Fransız mahkemesi onu sınır dışı edemeyince, birinci terminaldeki kırmızı plastik bank artık onun evi oldu! [excited] Tam on sekiz yıl boyunca bavullarının yanında uyudu, günlük yazdı, çalışanların ikram ettiği yemeklerle yaşadı ve dünyaca ünlü oldu! [surprised] Asıl tuhaf dönemeç: Bin dokuz yüz doksan dokuzda Fransa ona oturma izni verdi ama Mehran dışarı çıkmaktan korkup belgeleri imzalamadı! [dramatic] Hikâyesi Steven Spielberg'in Tom Hanks'li Terminal filmine ilham verdi, o ise iki bin altıda hastaneye kaldırılana kadar bankından ayrılmadı! [confident] İşte bu yüzden, bir adam tam on sekiz yıl boyunca havalimanında yaşadı!",
+  "stage": {
+    "fogColor": "#98c8e2",
+    "skyTop": "#1c4e8a",
+    "skyMid": "#6faad6",
+    "skyBot": "#f2d8a7",
+    "groundA": "#cfd8dc",
+    "groundB": "#b0bec5",
+    "stoneA": "#78909c",
+    "stoneB": "#607d8b",
+    "stoneGrout": "#263238",
+    "curbColor": "#90a4ae",
+    "plasterA": "#c9ad70",
+    "plasterB": "#b89b5d",
+    "plasterSpot": "#9e8145",
+    "horizonWall": false,
+    "sign": {
+      "title": "PARİS • TERMINAL 1",
+      "subtitle": "1988–2006 • 18 YIL BANKTA!",
+      "bg": "#0c3c78",
+      "border": "#ffd60a",
+      "titleColor": "#ffd60a",
+      "subColor": "#ffffff"
+    },
+    "boards": [
+      {
+        "header": "1988: PASAPORTSUZ KALDI!",
+        "line1": "BELGELERİ KAYBOLDU · LONDRA'DAN DÖNDÜ!",
+        "line2": "SINIR DIŞI EDİLEMEDİ · GİRİŞ DE YOK!",
+        "line3": "KIRMIZI BANK ARTIK ONUN EVİ OLDU!",
+        "bg": "#0c3c78",
+        "accent": "#4dabf7",
+        "headerColor": "#ffd60a",
+        "desk": true
+      },
+      {
+        "header": "1999: ÖZGÜRLÜĞÜ REDDETTİ!",
+        "line1": "FRANSA OTURMA İZNİ VERDİ!",
+        "line2": "MEHRAN BELGELERİ İMZALAMADI!",
+        "line3": "TERMİNAL DIŞINDAKİ HAYATTAN KORKTU!",
+        "bg": "#9b111e",
+        "accent": "#ff6b6b",
+        "headerColor": "#ffd60a",
+        "desk": false
+      },
+      {
+        "header": "HOLLYWOOD FİLMİNE İLHAM OLDU!",
+        "line1": "STEVEN SPIELBERG: \"THE TERMINAL\" (2004)",
+        "line2": "1988 → 2006: TAM 18 YIL TERMINAL 1!",
+        "line3": "TARİHİN EN UZUN RÖTARI!",
+        "bg": "#114b34",
+        "accent": "#51cf66",
+        "headerColor": "#ffd60a",
+        "desk": true
+      }
+    ]
+  },
+  "heroProp": {
+    "kind": "paris_terminal"
+  },
+  "characters": [
+    {
+      "id": "mehran",
+      "coat": "#a67c52",
+      "pants": "#4a3b2c",
+      "skin": "#f0bc94",
+      "hat": "hair",
+      "hatColor": "#2b2b2b",
+      "glasses": "round",
+      "beard": "#3d3d3d",
+      "collar": true,
+      "collarColor": "#fff3bf",
+      "seed": 7
+    },
+    {
+      "id": "memur",
+      "coat": "#1d3557",
+      "pants": "#122138",
+      "skin": "#f5cbb0",
+      "hat": "beanie",
+      "hatColor": "#1d3557",
+      "collar": true,
+      "collarColor": "#ffffff",
+      "tie": "#e63946",
+      "seed": 19
+    }
+  ],
+  "fx": {
+    "year": { "year": "1988", "place": "PARİS CDG" },
+    "mark": { "symbol": "?", "bg": "#ffd60a" },
+    "badges": {
+      "hookBadge": { "top": "18 YIL BANKTA!", "bottom": "HAVALİMANI EVİ!", "bg": "#e63946", "fg": "#ffffff" },
+      "board1Badge": { "top": "BELGE YOK!", "bottom": "TERMINAL 1 MAHSUR!", "bg": "#ffd60a", "fg": "#1b141c" },
+      "board2Badge": { "top": "İZİN ÇIKTI!", "bottom": "ÇIKMAYI REDDETTİ!", "bg": "#22b8cf", "fg": "#1b141c" },
+      "recordBadge": { "top": "THE TERMINAL!", "bottom": "1988 → 2006 (18 YIL)", "bg": "#40c057", "fg": "#1b141c" }
+    }
+  },
+  "scenes": [
+    {
+      "id": "s0",
+      "note": "Three-Layer Hook Outdoor (x=0 — 18 Yıl Bankta badge at 0.05s)",
+      "fallback_frac": 0.0,
+      "flash": false,
+      "camA": [0.0, 2.02, 6.15],
+      "camB": [0.0, 2.10, 5.65],
+      "lookA": [0.0, 1.98, -2.2],
+      "lookB": [0.0, 2.06, -2.2],
+      "focusDist": 5.8,
+      "focusRange": 3.0,
+      "maxBlur": 2.2,
+      "actors": {
+        "mehran": { "x": -0.62, "z": 0.2, "face": "smile", "armL": "wave", "armR": "hip", "propL": "scroll", "talk": true },
+        "memur": { "x": 0.62, "z": 0.2, "face": "shock", "armL": "up", "armR": "point", "propR": "clipboard", "sweat": true, "talk": false }
+      },
+      "fx": [
+        { "id": "hookBadge", "pos": [0.68, 3.68, -1.6], "scale": 0.85, "delay": 0.05, "sfx": "pop" }
+      ]
+    },
+    {
+      "id": "s1",
+      "note": "Quick Flash (x=180 — Özgürlüğü verilince bile çıkmadı!)",
+      "anchor": "Üstelik özgürlüğü",
+      "fallback_frac": 0.12,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [180.0, 2.15, 4.95],
+      "camB": [180.0, 2.22, 4.5],
+      "lookA": [180.0, 2.12, -4.4],
+      "lookB": [180.0, 2.20, -4.4],
+      "focusDist": 6.5,
+      "focusRange": 5.0,
+      "maxBlur": 1.3,
+      "actors": {
+        "mehran": { "x": 179.42, "z": -0.65, "face": "smug", "armL": "hip", "armR": "wave", "talk": false },
+        "memur": { "x": 180.58, "z": -0.65, "face": "pained", "armL": "facepalm", "armR": "up", "propR": "clipboard", "sweat": true, "talk": true }
+      },
+      "fx": [
+        { "id": "board2Badge", "pos": [180.0, 1.72, -2.6], "scale": 0.74, "delay": 0.12, "sfx": "pop" }
+      ]
+    },
+    {
+      "id": "s2",
+      "note": "Curiosity Gap Close-Up (x=0 — ? Mark)",
+      "anchor": "Bu akılalmaz",
+      "fallback_frac": 0.20,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [0.1, 1.92, 4.75],
+      "camB": [0.1, 1.98, 4.25],
+      "lookA": [0.1, 1.88, -2.0],
+      "lookB": [0.1, 1.94, -2.0],
+      "focusDist": 4.5,
+      "focusRange": 2.4,
+      "maxBlur": 2.6,
+      "actors": {
+        "memur": { "x": 0.1, "z": 0.2, "face": "nervous", "armL": "shrug", "armR": "shrug", "propR": "clipboard", "sweat": true, "talk": true },
+        "mehran": { "hidden": true }
+      },
+      "fx": [
+        { "id": "mark", "pos": [0.15, 2.92, -0.25], "scale": 0.80, "delay": 0.10, "sfx": "pop" }
+      ]
+    },
+    {
+      "id": "s3",
+      "note": "Year Card 1988 Paris CDG (x=0)",
+      "anchor": "Ağustos bin dokuz",
+      "fallback_frac": 0.28,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [0.0, 2.05, 5.95],
+      "camB": [0.0, 2.0, 5.45],
+      "lookA": [0.0, 2.02, -2.2],
+      "lookB": [0.0, 1.98, -2.2],
+      "focusDist": 6.0,
+      "focusRange": 5.5,
+      "maxBlur": 1.2,
+      "actors": {
+        "mehran": { "x": -0.60, "z": 0.2, "face": "nervous", "armL": "shrug", "armR": "shrug", "sweat": true, "talk": true },
+        "memur": { "x": 0.60, "z": 0.2, "face": "stern", "armL": "hip", "armR": "point", "propR": "clipboard", "talk": false }
+      },
+      "fx": [
+        { "id": "year", "pos": [0.55, 3.05, -1.6], "scale": 0.88, "delay": 0.14, "sfx": "pop" }
+      ]
+    },
+    {
+      "id": "s4",
+      "note": "Board 1 — Red bench becomes his home (x=60)",
+      "anchor": "Fransız mahkemesi",
+      "fallback_frac": 0.41,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [60.0, 2.15, 4.95],
+      "camB": [60.0, 2.22, 4.45],
+      "lookA": [60.0, 2.12, -4.4],
+      "lookB": [60.0, 2.20, -4.4],
+      "focusDist": 6.5,
+      "focusRange": 5.5,
+      "maxBlur": 1.1,
+      "actors": {
+        "mehran": { "x": 59.42, "z": -0.65, "face": "smile", "armL": "wave", "armR": "hip", "propL": "scroll", "talk": true },
+        "memur": { "x": 60.58, "z": -0.65, "face": "shock", "armL": "up", "armR": "point", "propR": "clipboard", "sweat": true, "talk": false }
+      },
+      "fx": [
+        { "id": "board1Badge", "pos": [60.0, 1.72, -2.6], "scale": 0.74, "delay": 0.18, "sfx": "pop" }
+      ]
+    },
+    {
+      "id": "s5",
+      "note": "Board 2a — 18 Years Daily Routine & Global Fame (x=120)",
+      "anchor": "Tam on sekiz yıl",
+      "fallback_frac": 0.54,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [120.0, 2.12, 4.85],
+      "camB": [120.0, 2.18, 4.35],
+      "lookA": [120.0, 2.14, -4.4],
+      "lookB": [120.0, 2.22, -4.4],
+      "focusDist": 6.2,
+      "focusRange": 5.5,
+      "maxBlur": 1.1,
+      "actors": {
+        "mehran": { "x": 119.42, "z": -0.65, "face": "grin", "armL": "up", "armR": "wave", "propL": "scroll", "hop": 8, "talk": true },
+        "memur": { "x": 120.58, "z": -0.65, "face": "smile", "armL": "hip", "armR": "wave", "talk": false }
+      }
+    },
+    {
+      "id": "s6",
+      "note": "Board 2b — 1999 Residency Granted, Refused to Sign! (x=120)",
+      "anchor": "Asıl tuhaf dönemeç",
+      "fallback_frac": 0.67,
+      "flash": false,
+      "camA": [120.0, 2.18, 4.45],
+      "camB": [120.0, 2.12, 4.85],
+      "lookA": [120.0, 2.18, -4.4],
+      "lookB": [120.0, 2.12, -4.4],
+      "focusDist": 6.2,
+      "focusRange": 5.5,
+      "maxBlur": 1.1,
+      "actors": {
+        "mehran": { "x": 119.42, "z": -0.65, "face": "nervous", "armL": "shrug", "armR": "shrug", "sweat": true, "talk": false },
+        "memur": { "x": 120.58, "z": -0.65, "face": "pained", "armL": "facepalm", "armR": "up", "propR": "clipboard", "sweat": true, "hop": 10, "talk": true }
+      },
+      "fx": [
+        { "id": "board2Badge", "pos": [120.0, 1.72, -2.6], "scale": 0.76, "delay": 0.14, "sfx": "boing" }
+      ]
+    },
+    {
+      "id": "s7",
+      "note": "Final Board 3a — Inspired Spielberg's The Terminal! (x=180)",
+      "anchor": "Hikâyesi Steven",
+      "fallback_frac": 0.78,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [180.0, 2.12, 5.05],
+      "camB": [180.0, 2.20, 4.55],
+      "lookA": [180.0, 2.14, -4.4],
+      "lookB": [180.0, 2.22, -4.4],
+      "focusDist": 6.4,
+      "focusRange": 5.5,
+      "maxBlur": 1.0,
+      "actors": {
+        "mehran": { "x": 179.42, "z": -0.65, "face": "grin", "armL": "up", "armR": "wave", "talk": true },
+        "memur": { "x": 180.58, "z": -0.65, "face": "smile", "armL": "wave", "armR": "up", "talk": false }
+      }
+    },
+    {
+      "id": "s8",
+      "note": "Final Board 3b — Record Badge + Golden Sparkles (x=180)",
+      "anchor": "iki bin altıda",
+      "fallback_frac": 0.86,
+      "flash": false,
+      "camA": [180.0, 2.20, 4.55],
+      "camB": [180.0, 2.16, 4.75],
+      "lookA": [180.0, 2.22, -4.4],
+      "lookB": [180.0, 2.18, -4.4],
+      "focusDist": 6.4,
+      "focusRange": 5.5,
+      "maxBlur": 1.0,
+      "actors": {
+        "mehran": { "x": 179.42, "z": -0.65, "face": "grin", "armL": "up", "armR": "up", "hop": 10, "talk": true },
+        "memur": { "x": 180.58, "z": -0.65, "face": "grin", "armL": "wave", "armR": "up", "hop": 10, "talk": false }
+      },
+      "fx": [
+        { "id": "recordBadge", "pos": [180.0, 1.72, -2.6], "scale": 0.78, "delay": 0.12, "sfx": "ding" }
+      ],
+      "sparkles": [180.0, 1.72, -2.5]
+    },
+    {
+      "id": "s9",
+      "note": "Seamless Loop Return to exact s0 Outdoor Framing (x=0)",
+      "anchor": "İşte bu yüzden",
+      "fallback_frac": 0.93,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [0.0, 2.10, 5.75],
+      "camB": [0.0, 2.02, 6.15],
+      "lookA": [0.0, 2.06, -2.2],
+      "lookB": [0.0, 1.98, -2.2],
+      "focusDist": 5.8,
+      "focusRange": 3.0,
+      "maxBlur": 2.2,
+      "actors": {
+        "mehran": { "x": -0.62, "z": 0.2, "face": "smile", "armL": "wave", "armR": "hip", "propL": "scroll", "talk": true },
+        "memur": { "x": 0.62, "z": 0.2, "face": "shock", "armL": "up", "armR": "point", "propR": "clipboard", "sweat": true, "talk": false }
+      },
+      "fx": [
+        { "id": "hookBadge", "pos": [0.68, 3.68, -1.6], "scale": 0.85, "delay": 0.05, "sfx": "pop" }
+      ]
+    }
+  ]
+}

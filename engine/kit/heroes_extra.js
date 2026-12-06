@@ -962,10 +962,189 @@ function aiHallu(ctx) {
   };
 }
 
+// ── Hans Island Whisky War diorama (v30) ─────────────────────────────
+function hansIsland(ctx) {
+  const { THREE, heroGroup, tbox, tcyl, toonMat } = ctx;
+  // Arctic ocean + floating ice floes
+  const water = makeWater(THREE, toonMat, 28, 14, '#1b6ca8');
+  water.position.set(0, 0.04, -1.2);
+  heroGroup.add(water);
+
+  const floes = [];
+  const floeSpecs = [
+    [-4.6, -1.8, 2.4, 0.35, 1.8],
+    [4.5, -2.0, 2.6, 0.40, 1.9],
+    [-3.4, 1.4, 1.9, 0.28, 1.3],
+    [3.5, 1.3, 2.0, 0.28, 1.4],
+  ];
+  for (let i = 0; i < floeSpecs.length; i++) {
+    const [fx, fz, w, h, d] = floeSpecs[i];
+    const m = tbox(w, h, d, '#e6f4fb', fx, h / 2 + 0.04, fz);
+    heroGroup.add(m);
+    floes.push({ m, fx, fz, i });
+  }
+
+  // Central rocky Hans Island with snow cap
+  heroGroup.add(tcyl(2.9, 3.6, 1.3, 10, '#5c677d', 0, 0.65, -0.8));
+  heroGroup.add(tcyl(2.2, 2.8, 0.9, 10, '#6c757d', 0, 1.65, -0.8));
+  heroGroup.add(tcyl(2.25, 2.35, 0.32, 10, '#f8fafc', 0, 2.15, -0.8));
+
+  // Tall flagpole on island summit
+  heroGroup.add(tcyl(0.08, 0.1, 3.6, 10, '#dee2e6', 0, 3.9, -0.8));
+  heroGroup.add(tcyl(0.18, 0.18, 0.22, 12, '#ffd60a', 0, 5.72, -0.8));
+
+  // Flag 1: Canadian red-white-red flag
+  const caFlag = new THREE.Group();
+  caFlag.add(tbox(0.55, 1.05, 0.06, '#d90429', 0.32, 0, 0));
+  caFlag.add(tbox(0.85, 1.05, 0.06, '#ffffff', 1.02, 0, 0));
+  caFlag.add(tbox(0.32, 0.42, 0.08, '#d90429', 1.02, 0, 0.01)); // maple leaf emblem
+  caFlag.add(tbox(0.55, 1.05, 0.06, '#d90429', 1.72, 0, 0));
+  caFlag.position.set(0.05, 4.95, -0.8);
+  heroGroup.add(caFlag);
+
+  // Flag 2: Danish red flag with white Nordic cross
+  const dkFlag = new THREE.Group();
+  dkFlag.add(tbox(1.95, 1.05, 0.06, '#c8102e', 1.02, 0, 0));
+  dkFlag.add(tbox(1.98, 0.22, 0.08, '#ffffff', 1.02, 0, 0.01));
+  dkFlag.add(tbox(0.22, 1.08, 0.08, '#ffffff', 0.68, 0, 0.01));
+  dkFlag.position.set(0.05, 3.1, -0.8);
+  heroGroup.add(dkFlag);
+
+  // Giant cartoon bottles at the base of the flagpole (amber Whisky + green Schnapps)
+  const makeBottle = (bodyC, labelC, capC) => {
+    const g = new THREE.Group();
+    g.add(tcyl(0.36, 0.38, 1.05, 12, bodyC, 0, 0.52, 0));
+    g.add(tcyl(0.14, 0.34, 0.32, 12, bodyC, 0, 1.18, 0));
+    g.add(tcyl(0.14, 0.14, 0.36, 10, bodyC, 0, 1.50, 0));
+    g.add(tcyl(0.16, 0.16, 0.14, 10, capC, 0, 1.72, 0));
+    g.add(tbox(0.54, 0.44, 0.42, labelC, 0, 0.54, 0.14));
+    return g;
+  };
+  const whisky = makeBottle('#b5651d', '#fff3bf', '#ffd60a');
+  whisky.position.set(-1.35, 2.25, -0.2);
+  heroGroup.add(whisky);
+
+  const schnapps = makeBottle('#2b9348', '#f8f9fa', '#e63946');
+  schnapps.position.set(1.35, 2.25, -0.2);
+  heroGroup.add(schnapps);
+
+  // Cute Arctic patrol boat sailing behind the island
+  const boat = new THREE.Group();
+  boat.add(tbox(2.5, 0.55, 0.9, '#2b2d42', 0, 0.3, 0));
+  boat.add(tbox(1.1, 0.65, 0.72, '#edf2f4', -0.2, 0.85, 0));
+  boat.add(tcyl(0.14, 0.16, 0.55, 10, '#e63946', -0.2, 1.38, 0));
+  boat.position.set(-3.2, 0.12, -3.5);
+  heroGroup.add(boat);
+
+  return (t) => {
+    // Smoothly swap Canadian and Danish flags up/down the pole!
+    const s = Math.sin(t * 1.1);
+    const caUp = s >= 0 ? 1 : 0;
+    const blend = 0.5 + 0.5 * Math.tanh(s * 3.5);
+    caFlag.position.y = 2.75 + blend * 2.25;
+    caFlag.scale.setScalar(0.35 + blend * 0.65);
+    caFlag.rotation.y = Math.sin(t * 4.5) * 0.14;
+
+    const dkBlend = 1 - blend;
+    dkFlag.position.y = 2.75 + dkBlend * 2.25;
+    dkFlag.scale.setScalar(0.35 + dkBlend * 0.65);
+    dkFlag.rotation.y = Math.sin(t * 4.5 + 1.2) * 0.14;
+
+    whisky.position.y = 2.28 + Math.abs(Math.sin(t * 2.6)) * 0.18 * (caUp ? 1.2 : 0.4);
+    whisky.rotation.z = Math.sin(t * 2.2) * 0.08;
+    schnapps.position.y = 2.28 + Math.abs(Math.sin(t * 2.6 + 1.5)) * 0.18 * (caUp ? 0.4 : 1.2);
+    schnapps.rotation.z = -Math.sin(t * 2.2) * 0.08;
+
+    boat.position.x = Math.sin(t * 0.45) * 4.0;
+    boat.rotation.y = Math.cos(t * 0.45) >= 0 ? 0 : Math.PI;
+    boat.position.y = 0.12 + Math.sin(t * 3.0) * 0.06;
+
+    for (const f of floes) {
+      f.m.position.y = 0.22 + Math.sin(t * 1.8 + f.i * 1.4) * 0.05;
+    }
+  };
+}
+
+// ── Paris Charles de Gaulle Terminal 1 diorama (v31) ─────────────────
+function parisTerminal(ctx) {
+  const { THREE, heroGroup, tbox, tcyl, toonMat } = ctx;
+  // Terminal polished floor + tall back glass facade
+  heroGroup.add(tbox(18, 0.25, 10, '#cfd8dc', 0, 0.12, -1.2));
+  heroGroup.add(tbox(18, 5.8, 0.28, '#2b4c7e', 0, 3.0, -4.6));
+  // Glass mullions (vertical architectural steel beams)
+  for (let i = -3; i <= 3; i++) {
+    heroGroup.add(tbox(0.18, 5.6, 0.34, '#37474f', i * 2.2, 3.0, -4.45));
+  }
+  heroGroup.add(tbox(18, 0.28, 0.38, '#37474f', 0, 5.6, -4.4));
+
+  // Big split-flap DEPARTURES board high on the back wall
+  heroGroup.add(tbox(5.4, 1.85, 0.25, '#1b263b', 0, 4.35, -3.9));
+  heroGroup.add(tbox(5.1, 0.28, 0.28, '#ffd60a', 0, 5.0, -3.85));
+  const rows = [];
+  for (let r = 0; r < 4; r++) {
+    const bar = tbox(4.4, 0.18, 0.28, r % 2 === 0 ? '#ffd60a' : '#51cf66', 0, 4.55 - r * 0.32, -3.85);
+    heroGroup.add(bar);
+    rows.push({ bar, r });
+  }
+
+  // Iconic red plastic airport bench (Terminal 1!)
+  heroGroup.add(tbox(4.2, 0.22, 1.05, '#e63946', 0, 0.95, -1.6));
+  heroGroup.add(tbox(4.2, 0.85, 0.18, '#e63946', 0, 1.48, -2.05));
+  for (const lx of [-1.75, 0, 1.75]) {
+    heroGroup.add(tbox(0.16, 0.85, 0.85, '#343a40', lx, 0.52, -1.6));
+  }
+
+  // Stacked vintage suitcases & diary beside the red bench
+  heroGroup.add(tbox(1.15, 0.82, 0.55, '#8d5524', -2.85, 0.65, -1.35));
+  heroGroup.add(tbox(1.20, 0.12, 0.58, '#ffd60a', -2.85, 0.65, -1.35));
+  heroGroup.add(tbox(0.95, 0.65, 0.48, '#1d3557', -2.80, 1.38, -1.35));
+  heroGroup.add(tbox(1.05, 0.72, 0.52, '#6c757d', 2.85, 0.60, -1.35));
+  heroGroup.add(tbox(0.75, 0.16, 0.55, '#fff9db', 2.85, 1.05, -1.35)); // diary stack
+
+  // Animated cartoon passenger jet gliding across the window outside!
+  const plane = new THREE.Group();
+  const fuse = tcyl(0.28, 0.24, 2.6, 12, '#f8f9fa', 0, 0, 0);
+  fuse.rotation.z = Math.PI / 2;
+  plane.add(fuse);
+  plane.add(tbox(0.65, 0.08, 2.4, '#adb5bd', 0.1, -0.05, 0));
+  plane.add(tbox(0.55, 0.75, 0.1, '#e63946', -1.1, 0.42, 0));
+  plane.add(tbox(0.45, 0.18, 0.32, '#4dabf7', 0.95, 0.14, 0));
+  plane.position.set(-4.5, 2.75, -3.5);
+  heroGroup.add(plane);
+
+  // Floating missing passport icon with red X stamp
+  const pass = new THREE.Group();
+  pass.add(tbox(0.72, 0.96, 0.08, '#9b111e', 0, 0, 0));
+  pass.add(tbox(0.44, 0.12, 0.1, '#ffd60a', 0, 0.22, 0.02));
+  const x1 = tbox(0.55, 0.11, 0.12, '#ff6b6b', 0, -0.14, 0.04);
+  x1.rotation.z = 0.78;
+  const x2 = tbox(0.55, 0.11, 0.12, '#ff6b6b', 0, -0.14, 0.04);
+  x2.rotation.z = -0.78;
+  pass.add(x1, x2);
+  pass.position.set(2.35, 2.75, -1.2);
+  heroGroup.add(pass);
+
+  return (t) => {
+    const px = (((t * 1.45) % 12.0) - 6.0);
+    plane.position.x = px;
+    plane.position.y = 2.65 + Math.sin(t * 1.8) * 0.22;
+    plane.rotation.z = Math.cos(t * 1.8) * 0.05;
+
+    pass.position.y = 2.55 + Math.sin(t * 2.4) * 0.25;
+    pass.rotation.y = Math.sin(t * 1.6) * 0.35;
+
+    for (const R of rows) {
+      R.bar.scale.x = 0.72 + 0.28 * Math.abs(Math.sin(t * 2.2 + R.r * 1.3));
+    }
+  };
+}
+
 export const EXTRA_HEROES = {
   ai_brain: aiBrain,
   ai_tokens: aiTokens,
   ai_hallu: aiHallu,
+  hans_island: hansIsland,
+  paris_terminal: parisTerminal,
   halic_chain: halicChain,
   ships_hill: shipsHill,
   city_walls: cityWalls,

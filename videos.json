@@ -797,6 +797,34 @@
     "duration": 54.33
   },
   {
+    "slug": "v30_viski_savasi",
+    "title": "49 Yıl Boyunca Birbirine Viski Bırakıp Bayrak Değiştiren İki Ülke: Kanada ve Danimarka!",
+    "status": "Hazır",
+    "script": "İki ülke, kırk dokuz yıl boyunca savaşmak için birbirine tek kurşun yerine sadece şişe bıraktı! Üstelik bu tarihin en kibar sınır kavgasıydı! Kuzey Kutbu'nda nasıl bir savaş yaşandı? Bin dokuz yüz yetmiş üçte Kanada ve Danimarka deniz sınırını çizerken, tam ortada kalan bir virgül üç kilometrekarelik buzlu Hans Adası'nı paylaşamadı! Bin dokuz yüz seksen dörtte Kanadalı askerler adaya çıkıp bayrak dikti ve altına bir şişe Kanada viskisi bıraktı! Haftalar sonra Danimarka bakanı geldi; Kanada bayrağını indirip kendi bayrağını dikti, bir şişe schnapps ve Danimarka'ya hoş geldiniz notu bıraktı! Kırk dokuz yıl boyunca iki NATO müttefiki sırayla adaya gidip bayrak değiştirdi ve şişe hediye etti! İki bin yirmi ikide adayı tam ortadan ikiye bölüp son kez şişe takas ettiler; böylece Kanada Avrupa ile ilk kara sınırına kavuştu! İşte bu yüzden, iki ülke kırk dokuz yıl boyunca sadece şişe bırakarak savaştı!",
+    "meta": {
+      "youtube": {
+        "title": "49 Yıl Boyunca Birbirine Viski Bırakarak Savaşan İki Ülke! 🥃🚩 #shorts",
+        "description": "Kanada ve Danimarka, Kuzey Kutbu'ndaki 1,3 kilometrekarelik Hans Adası için 49 yıl boyunca tek kurşun sıkmadan savaştı: Her gelen rakibin bayrağını indirip kendi bayrağını dikti ve altına bir şişe viski ya da schnapps bıraktı!\n\n#Shorts #tarih #kanada #danimarka #ilginçbilgiler"
+      },
+      "instagram": {
+        "caption": "Kavga etsen bile sonunda hediyeleşip barışacağın o arkadaşına gönder 👇\n\n1973'ten 2022'ye kadar Kanada ve Danimarka, Kuzey Kutbu'ndaki küçücük Hans Adası için tek kurşun sıkmadan savaştı. Her seferinde rakibin bayrağını indirip kendi bayrağını diktiler, dibine de bir şişe viski veya schnapps bıraktılar. 2022'de adayı tam ortadan ikiye bölüp barıştılar.\n\n#tarih #ilginçbilgiler #coğrafya #akılalmaz"
+      },
+      "cover_title": "49 YIL VİSKİYLE SAVAŞTILAR!",
+      "flow_prompt": "Vibrant 3D Pixar-style stylized historical cartoon illustration in 9:16 vertical, icy Arctic rock island Hans Island surrounded by blue ocean and ice floes, a cheerful cartoon Canadian officer in red winter coat planting a maple-leaf flag with an amber bottle while a grinning Danish sailor in navy coat swaps in a white-cross flag with a green bottle, clear dark-blue Arctic sky in upper 35% safe zone, zero text."
+    },
+    "words": 139,
+    "frames": 1607,
+    "voice": "files/v30_viski_savasi/work/voice.mp3",
+    "qa": "files/v30_viski_savasi/out/qa_sheet.jpg",
+    "video": "files/v30_viski_savasi/out/AKILALMAZ_v30_Viski_Savasi_Kanada_Danimarka.mp4",
+    "fileName": "AKILALMAZ_v30_Viski_Savasi_Kanada_Danimarka.mp4",
+    "sizeMB": 13.7,
+    "updated": "2026-12-06T11:36:34.804447+00:00",
+    "width": 1080,
+    "height": 1920,
+    "duration": 53.554
+  },
+  {
     "slug": "long01_1453_karadan_gemiler",
     "title": "1453: Fatih 70 Gemiyi Bir Gecede Karadan Nasıl Yürüttü?",
     "status": "Hazır",

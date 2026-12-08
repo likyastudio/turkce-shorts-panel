@@ -3572,11 +3572,36 @@ function renderScheduleCard(p, platformScope, apiUrl) {
     </article>`;
 }
 
+// Eski gönderileri yayın planından gizle: 3 günden eski "Yayında" kayıtlar ve
+// aynı video için yerine yenisi açılmış (ya da 3 günü geçmiş) "Hata" kayıtları.
+// Kayıtlar silinmez; "Eskileri göster" ile tekrar görünür.
+const ARCHIVE_DAYS = 3;
+let showArchived = false;
+try { showArchived = localStorage.getItem('showArchivedPosts') === '1'; } catch (e) {}
+function toggleArchived() {
+  showArchived = !showArchived;
+  try { localStorage.setItem('showArchivedPosts', showArchived ? '1' : '0'); } catch (e) {}
+  setView('schedule');
+}
+function isArchivedPost(p, all) {
+  const t = Date.parse(p.scheduled_at || '');
+  const old = Number.isFinite(t) && (Date.now() - t) > ARCHIVE_DAYS * 86400000;
+  if (p.status === 'Yayında') return old;
+  if (p.status === 'Hata') {
+    if (old) return true;
+    return all.some(q => q.id !== p.id && q.brand === p.brand && q.video_id === p.video_id
+      && ['Yayında', 'Planlandı', 'Yayınlanıyor'].includes(q.status));
+  }
+  return false;
+}
+
 function renderSchedule(el) {
   const { apiUrl } = getCfg();
-  const visible = activeBrandFilter === 'all'
+  const brandPosts = activeBrandFilter === 'all'
     ? scheduledPosts
     : scheduledPosts.filter(p => postMatchesBrand(p, activeBrandFilter));
+  const archivedCount = brandPosts.filter(p => isArchivedPost(p, scheduledPosts)).length;
+  const visible = showArchived ? brandPosts : brandPosts.filter(p => !isArchivedPost(p, scheduledPosts));
   const planned = visible.filter(p => p.status === 'Planlandı').length;
   const ytSynced = visible.filter(p => p.yt_uploaded).length;
   const activeBrand = activeBrandFilter === 'all' ? 'likyastudios' : activeBrandFilter;
@@ -3617,6 +3642,7 @@ function renderSchedule(el) {
             ? `<button class="btn" ${!apiUrl?'disabled':''} onclick="clearScheduleErrors('${activeBrandFilter}')">🧹 Hataları Temizle</button>`
             : ''}
           <button class="btn" ${!apiUrl?'disabled':''} onclick="runSchedulerTick()">▶ Senkronize Et</button>
+          ${archivedCount ? `<button class="btn" onclick="toggleArchived()">${showArchived ? '🙈 Eskileri Gizle' : `🗂️ Eskileri Göster (${archivedCount})`}</button>` : ''}
         </div>
       </div>
 

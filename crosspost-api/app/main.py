@@ -485,9 +485,8 @@ async def _sync_scheduled_post_to_youtube(post: dict, ignore_quota: bool = False
     if post.get("yt_uploaded"):
         return {"ok": True, "uploaded": False, "already_uploaded": True, "reason": "already_uploaded", "yt_video_url": post.get("yt_video_url")}
 
-    acc_ids = post.get("account_ids") or []
     post_brand = post.get("brand") or "akilalmaz"
-    all_accs = db.get_accounts_by_ids(acc_ids) if acc_ids else db.list_accounts(include_tokens=True, brand=post_brand)
+    all_accs = _resolve_post_accounts(post)
     yt_accs = [a for a in all_accs if a.get("platform") == "YT"]
     if not yt_accs:
         return {
@@ -584,6 +583,29 @@ async def _sync_scheduled_post_to_youtube(post: dict, ignore_quota: bool = False
                 pass
 
 
+
+def _resolve_post_accounts(post: dict) -> list[dict]:
+    """Planlı gönderinin yayınlanacağı hesapları döndürür.
+    Kayıtta seçili hesap(lar) silinmiş/yeniden bağlanmışsa (yeni id almışsa), eksik kalan
+    platformlar için markanın güncel hesaplarına düşer; böylece Instagram/YouTube yeniden
+    bağlandığında eski planlı gönderiler "kanal bulunamadı" hatası almaz."""
+    acc_ids = post.get("account_ids") or []
+    post_brand = post.get("brand") or "akilalmaz"
+    if not acc_ids:
+        return db.list_accounts(include_tokens=True, brand=post_brand)
+    found = db.get_accounts_by_ids(acc_ids)
+    if len(found) >= len(set(acc_ids)):
+        return found
+    have = {a.get("platform") for a in found}
+    wanted = None
+    if found:
+        # Eksik id'lerin platformu bilinmiyor: bulunanların dışında kalan platformları markadan tamamla
+        wanted = {"YT", "IG"} - have
+    brand_accs = db.list_accounts(include_tokens=True, brand=post_brand)
+    extra = [a for a in brand_accs if (wanted is None or a.get("platform") in wanted) and a.get("id") not in {f.get("id") for f in found}]
+    return found + extra
+
+
 async def _execute_scheduled_post(post: dict, manual: bool = False) -> bool:
     """Runs a due scheduled post through the cross-post pipeline.
     If already natively scheduled on YouTube (yt_uploaded=True), skips YT to avoid duplicates
@@ -593,9 +615,7 @@ async def _execute_scheduled_post(post: dict, manual: bool = False) -> bool:
         return False  # Başka bir istek bu gönderiyi zaten yayınlıyor
     try:
         post = db.get_scheduled_post(post_id) or post  # bekleme sırasında değişmiş olabilir
-        acc_ids = post.get("account_ids") or []
-        post_brand = post.get("brand") or "akilalmaz"
-        accounts = db.get_accounts_by_ids(acc_ids) if acc_ids else db.list_accounts(include_tokens=True, brand=post_brand)
+        accounts = _resolve_post_accounts(post)
 
         if post.get("yt_uploaded"):
             # YouTube already handles exact publishAt natively; only run IG targets if any

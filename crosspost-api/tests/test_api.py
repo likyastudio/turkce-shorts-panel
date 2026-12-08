@@ -376,3 +376,16 @@ def test_google_login():
         assert client.get("/api/accounts", headers=HDR).status_code == 200  # otomasyon anahtarı çalışır
     with patch.dict(os.environ, {"ALLOWED_LOGIN_EMAILS": "iki@example.com"}):
         assert get(tok) == 401  # listeden çıkan hesap hemen kapanır
+
+
+def test_stale_account_ids_fall_back_to_brand_accounts():
+    """Instagram yeniden bağlanınca hesap yeni id alır; eski id'yi taşıyan planlı gönderi
+    markanın güncel hesabına düşmeli, 'kanal bulunamadı' hatası vermemeli."""
+    from app.main import _resolve_post_accounts
+    ig = db.upsert_account("IG", "@stalebrand", "ig-stale-1", "tok", None, None, brand="stalebrand")
+    ig_id = ig["id"] if isinstance(ig, dict) else ig
+    post = {"brand": "stalebrand", "account_ids": [999999]}
+    accs = _resolve_post_accounts(post)
+    assert [a["id"] for a in accs] == [ig_id]
+    # Geçerli id'ler olduğu gibi kullanılır
+    assert [a["id"] for a in _resolve_post_accounts({"brand": "stalebrand", "account_ids": [ig_id]})] == [ig_id]

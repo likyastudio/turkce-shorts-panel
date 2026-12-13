@@ -1,0 +1,994 @@
+{
+  "voice_id": "jdpQqF5lMnLWcXlPOnAU",
+  "model": "eleven_v4",
+  "duration": 54.192,
+  "words": [
+    {
+      "word": "Parmağın",
+      "start": 0.08,
+      "end": 0.56
+    },
+    {
+      "word": "tetikte:",
+      "start": 0.64,
+      "end": 1.52
+    },
+    {
+      "word": "Bir",
+      "start": 1.573,
+      "end": 1.68
+    },
+    {
+      "word": "atışla",
+      "start": 1.76,
+      "end": 2.08
+    },
+    {
+      "word": "ülkenin",
+      "start": 2.16,
+      "end": 2.64
+    },
+    {
+      "word": "en",
+      "start": 2.72,
+      "end": 2.8000000000000003
+    },
+    {
+      "word": "büyük",
+      "start": 2.88,
+      "end": 3.04
+    },
+    {
+      "word": "madalyasını",
+      "start": 3.12,
+      "end": 3.6
+    },
+    {
+      "word": "alacaksın,",
+      "start": 3.64,
+      "end": 4.4
+    },
+    {
+      "word": "ama",
+      "start": 4.52,
+      "end": 4.64
+    },
+    {
+      "word": "karşındaki",
+      "start": 4.72,
+      "end": 5.12
+    },
+    {
+      "word": "uçak",
+      "start": 5.2,
+      "end": 5.36
+    },
+    {
+      "word": "savunmasız",
+      "start": 5.44,
+      "end": 6.08
+    },
+    {
+      "word": "ve",
+      "start": 6.12,
+      "end": 6.2
+    },
+    {
+      "word": "yaralılarla",
+      "start": 6.24,
+      "end": 6.8
+    },
+    {
+      "word": "dolu!",
+      "start": 6.84,
+      "end": 7.28
+    },
+    {
+      "word": "İkinci",
+      "start": 7.577,
+      "end": 7.76
+    },
+    {
+      "word": "Dünya",
+      "start": 7.84,
+      "end": 8.08
+    },
+    {
+      "word": "Savaşı'nda",
+      "start": 8.16,
+      "end": 8.56
+    },
+    {
+      "word": "bir",
+      "start": 8.6,
+      "end": 8.68
+    },
+    {
+      "word": "pilot",
+      "start": 8.72,
+      "end": 8.96
+    },
+    {
+      "word": "tetiğe",
+      "start": 9.0,
+      "end": 9.28
+    },
+    {
+      "word": "basmadı,",
+      "start": 9.36,
+      "end": 10.08
+    },
+    {
+      "word": "düşmanına",
+      "start": 10.12,
+      "end": 10.56
+    },
+    {
+      "word": "eve",
+      "start": 10.64,
+      "end": 10.8
+    },
+    {
+      "word": "kadar",
+      "start": 10.84,
+      "end": 11.04
+    },
+    {
+      "word": "eşlik",
+      "start": 11.08,
+      "end": 11.36
+    },
+    {
+      "word": "etti!",
+      "start": 11.52,
+      "end": 11.84
+    },
+    {
+      "word": "Kırk",
+      "start": 12.08,
+      "end": 12.24
+    },
+    {
+      "word": "yedi",
+      "start": 12.32,
+      "end": 12.4
+    },
+    {
+      "word": "yıl",
+      "start": 12.48,
+      "end": 12.56
+    },
+    {
+      "word": "sonra",
+      "start": 12.64,
+      "end": 12.88
+    },
+    {
+      "word": "ne",
+      "start": 12.96,
+      "end": 13.040000000000001
+    },
+    {
+      "word": "yaşandı?",
+      "start": 13.12,
+      "end": 13.6
+    },
+    {
+      "word": "Yirmi",
+      "start": 14.0,
+      "end": 14.2
+    },
+    {
+      "word": "Aralık",
+      "start": 14.24,
+      "end": 14.48
+    },
+    {
+      "word": "bin",
+      "start": 14.56,
+      "end": 14.64
+    },
+    {
+      "word": "dokuz",
+      "start": 14.72,
+      "end": 14.88
+    },
+    {
+      "word": "yüz",
+      "start": 14.96,
+      "end": 15.040000000000001
+    },
+    {
+      "word": "kırk",
+      "start": 15.12,
+      "end": 15.28
+    },
+    {
+      "word": "üçte",
+      "start": 15.32,
+      "end": 15.6
+    },
+    {
+      "word": "Amerikan",
+      "start": 15.76,
+      "end": 16.16
+    },
+    {
+      "word": "B-on",
+      "start": 16.24,
+      "end": 16.56
+    },
+    {
+      "word": "yedi",
+      "start": 16.64,
+      "end": 16.72
+    },
+    {
+      "word": "uçağı",
+      "start": 16.8,
+      "end": 17.12
+    },
+    {
+      "word": "paramparça",
+      "start": 17.2,
+      "end": 17.76
+    },
+    {
+      "word": "olmuş,",
+      "start": 17.84,
+      "end": 18.4
+    },
+    {
+      "word": "yaralı",
+      "start": 18.48,
+      "end": 18.68
+    },
+    {
+      "word": "mürettebatıyla",
+      "start": 18.72,
+      "end": 19.52
+    },
+    {
+      "word": "zar",
+      "start": 19.64,
+      "end": 19.76
+    },
+    {
+      "word": "zor",
+      "start": 19.8,
+      "end": 19.92
+    },
+    {
+      "word": "uçuyordu!",
+      "start": 20.0,
+      "end": 20.48
+    },
+    {
+      "word": "Alman",
+      "start": 20.928,
+      "end": 21.12
+    },
+    {
+      "word": "as",
+      "start": 21.2,
+      "end": 21.28
+    },
+    {
+      "word": "pilotu",
+      "start": 21.32,
+      "end": 21.6
+    },
+    {
+      "word": "Franz",
+      "start": 21.72,
+      "end": 21.92
+    },
+    {
+      "word": "Stigler",
+      "start": 21.96,
+      "end": 22.32
+    },
+    {
+      "word": "uçağın",
+      "start": 22.4,
+      "end": 22.72
+    },
+    {
+      "word": "yanına",
+      "start": 22.8,
+      "end": 22.96
+    },
+    {
+      "word": "yaklaştı",
+      "start": 23.04,
+      "end": 23.52
+    },
+    {
+      "word": "ve",
+      "start": 23.68,
+      "end": 23.76
+    },
+    {
+      "word": "dev",
+      "start": 23.92,
+      "end": 24.08
+    },
+    {
+      "word": "bir",
+      "start": 24.16,
+      "end": 24.24
+    },
+    {
+      "word": "ikilemde",
+      "start": 24.28,
+      "end": 24.64
+    },
+    {
+      "word": "kaldı:",
+      "start": 24.72,
+      "end": 25.44
+    },
+    {
+      "word": "Ateş",
+      "start": 25.48,
+      "end": 25.72
+    },
+    {
+      "word": "etse",
+      "start": 25.76,
+      "end": 26.08
+    },
+    {
+      "word": "Şövalye",
+      "start": 26.16,
+      "end": 26.56
+    },
+    {
+      "word": "Haçı",
+      "start": 26.6,
+      "end": 26.72
+    },
+    {
+      "word": "madalyası",
+      "start": 26.8,
+      "end": 27.2
+    },
+    {
+      "word": "alacak,",
+      "start": 27.28,
+      "end": 27.92
+    },
+    {
+      "word": "etmezse",
+      "start": 28.0,
+      "end": 28.56
+    },
+    {
+      "word": "vatan",
+      "start": 28.64,
+      "end": 28.88
+    },
+    {
+      "word": "hainliğinden",
+      "start": 28.92,
+      "end": 29.52
+    },
+    {
+      "word": "kurşuna",
+      "start": 29.6,
+      "end": 29.92
+    },
+    {
+      "word": "dizilecekti!",
+      "start": 29.96,
+      "end": 30.72
+    },
+    {
+      "word": "Pencereden",
+      "start": 30.947,
+      "end": 31.44
+    },
+    {
+      "word": "yaralı",
+      "start": 31.52,
+      "end": 31.76
+    },
+    {
+      "word": "genç",
+      "start": 31.84,
+      "end": 32.04
+    },
+    {
+      "word": "askerleri",
+      "start": 32.08,
+      "end": 32.56
+    },
+    {
+      "word": "görünce",
+      "start": 32.6,
+      "end": 32.88
+    },
+    {
+      "word": "kendi",
+      "start": 32.96,
+      "end": 33.2
+    },
+    {
+      "word": "kendine,",
+      "start": 33.28,
+      "end": 33.68
+    },
+    {
+      "word": "paraşütle",
+      "start": 34.0,
+      "end": 34.48
+    },
+    {
+      "word": "inene",
+      "start": 34.56,
+      "end": 34.72
+    },
+    {
+      "word": "ateş",
+      "start": 34.8,
+      "end": 35.0
+    },
+    {
+      "word": "etmek",
+      "start": 35.04,
+      "end": 35.28
+    },
+    {
+      "word": "gibi",
+      "start": 35.36,
+      "end": 35.52
+    },
+    {
+      "word": "olur",
+      "start": 35.6,
+      "end": 35.76
+    },
+    {
+      "word": "dedi!",
+      "start": 35.88,
+      "end": 36.24
+    },
+    {
+      "word": "Stigler",
+      "start": 36.533,
+      "end": 36.8
+    },
+    {
+      "word": "ateş",
+      "start": 36.88,
+      "end": 37.08
+    },
+    {
+      "word": "etmedi,",
+      "start": 37.12,
+      "end": 37.76
+    },
+    {
+      "word": "düşman",
+      "start": 37.8,
+      "end": 38.08
+    },
+    {
+      "word": "uçağının",
+      "start": 38.16,
+      "end": 38.48
+    },
+    {
+      "word": "kanadına",
+      "start": 38.56,
+      "end": 38.88
+    },
+    {
+      "word": "yanaşarak",
+      "start": 38.92,
+      "end": 39.44
+    },
+    {
+      "word": "kendi",
+      "start": 39.52,
+      "end": 39.76
+    },
+    {
+      "word": "hava",
+      "start": 39.8,
+      "end": 39.92
+    },
+    {
+      "word": "savunmasından",
+      "start": 40.0,
+      "end": 40.64
+    },
+    {
+      "word": "korudu",
+      "start": 40.72,
+      "end": 41.04
+    },
+    {
+      "word": "ve",
+      "start": 41.28,
+      "end": 41.44
+    },
+    {
+      "word": "açık",
+      "start": 41.48,
+      "end": 41.68
+    },
+    {
+      "word": "denize",
+      "start": 41.76,
+      "end": 42.0
+    },
+    {
+      "word": "çıkınca",
+      "start": 42.04,
+      "end": 42.48
+    },
+    {
+      "word": "asker",
+      "start": 42.56,
+      "end": 42.88
+    },
+    {
+      "word": "selamı",
+      "start": 42.96,
+      "end": 43.32
+    },
+    {
+      "word": "verip",
+      "start": 43.36,
+      "end": 43.6
+    },
+    {
+      "word": "geri",
+      "start": 43.68,
+      "end": 43.8
+    },
+    {
+      "word": "döndü!",
+      "start": 43.84,
+      "end": 44.24
+    },
+    {
+      "word": "Kırk",
+      "start": 44.547,
+      "end": 44.68
+    },
+    {
+      "word": "yedi",
+      "start": 44.72,
+      "end": 44.88
+    },
+    {
+      "word": "yıl",
+      "start": 44.96,
+      "end": 45.04
+    },
+    {
+      "word": "sonra",
+      "start": 45.12,
+      "end": 45.44
+    },
+    {
+      "word": "iki",
+      "start": 45.52,
+      "end": 45.68
+    },
+    {
+      "word": "pilot",
+      "start": 45.72,
+      "end": 46.0
+    },
+    {
+      "word": "birbirini",
+      "start": 46.08,
+      "end": 46.4
+    },
+    {
+      "word": "buldu",
+      "start": 46.48,
+      "end": 46.8
+    },
+    {
+      "word": "ve",
+      "start": 47.04,
+      "end": 47.12
+    },
+    {
+      "word": "ikisi",
+      "start": 47.2,
+      "end": 47.52
+    },
+    {
+      "word": "de",
+      "start": 47.6,
+      "end": 47.68
+    },
+    {
+      "word": "iki",
+      "start": 47.76,
+      "end": 47.92
+    },
+    {
+      "word": "bin",
+      "start": 48.0,
+      "end": 48.08
+    },
+    {
+      "word": "sekizde",
+      "start": 48.16,
+      "end": 48.56
+    },
+    {
+      "word": "ölene",
+      "start": 48.6,
+      "end": 48.88
+    },
+    {
+      "word": "kadar",
+      "start": 48.96,
+      "end": 49.2
+    },
+    {
+      "word": "kardeş",
+      "start": 49.28,
+      "end": 49.68
+    },
+    {
+      "word": "gibi",
+      "start": 49.72,
+      "end": 49.92
+    },
+    {
+      "word": "dost",
+      "start": 49.96,
+      "end": 50.16
+    },
+    {
+      "word": "kaldı!",
+      "start": 50.24,
+      "end": 50.88
+    },
+    {
+      "word": "İşte",
+      "start": 50.92,
+      "end": 51.2
+    },
+    {
+      "word": "bu",
+      "start": 51.24,
+      "end": 51.32
+    },
+    {
+      "word": "yüzden",
+      "start": 51.32,
+      "end": 51.68
+    },
+    {
+      "word": "sen",
+      "start": 52.0,
+      "end": 52.16
+    },
+    {
+      "word": "olsan",
+      "start": 52.28,
+      "end": 52.56
+    },
+    {
+      "word": "o",
+      "start": 52.72,
+      "end": 52.8
+    },
+    {
+      "word": "gün",
+      "start": 52.8,
+      "end": 52.96
+    },
+    {
+      "word": "tetiğe",
+      "start": 53.0,
+      "end": 53.28
+    },
+    {
+      "word": "basar",
+      "start": 53.4,
+      "end": 53.6
+    },
+    {
+      "word": "mıydın?",
+      "start": 53.68,
+      "end": 54.24
+    }
+  ],
+  "chunks": [
+    {
+      "text": "Parmağın tetikte:",
+      "start": 0.08,
+      "end": 1.573
+    },
+    {
+      "text": "Bir atışla ülkenin",
+      "start": 1.573,
+      "end": 2.72
+    },
+    {
+      "text": "en büyük madalyasını",
+      "start": 2.72,
+      "end": 3.64
+    },
+    {
+      "text": "alacaksın, ama",
+      "start": 3.64,
+      "end": 4.72
+    },
+    {
+      "text": "karşındaki uçak",
+      "start": 4.72,
+      "end": 5.44
+    },
+    {
+      "text": "savunmasız ve",
+      "start": 5.44,
+      "end": 6.24
+    },
+    {
+      "text": "yaralılarla dolu!",
+      "start": 6.24,
+      "end": 7.28
+    },
+    {
+      "text": "İkinci Dünya",
+      "start": 7.577,
+      "end": 8.16
+    },
+    {
+      "text": "Savaşı'nda bir pilot",
+      "start": 8.16,
+      "end": 9.0
+    },
+    {
+      "text": "tetiğe basmadı,",
+      "start": 9.0,
+      "end": 10.12
+    },
+    {
+      "text": "düşmanına eve kadar",
+      "start": 10.12,
+      "end": 11.08
+    },
+    {
+      "text": "eşlik etti!",
+      "start": 11.08,
+      "end": 11.84
+    },
+    {
+      "text": "Kırk yedi yıl",
+      "start": 12.08,
+      "end": 12.64
+    },
+    {
+      "text": "sonra ne yaşandı?",
+      "start": 12.64,
+      "end": 13.6
+    },
+    {
+      "text": "Yirmi Aralık bin",
+      "start": 14.0,
+      "end": 14.72
+    },
+    {
+      "text": "dokuz yüz kırk",
+      "start": 14.72,
+      "end": 15.32
+    },
+    {
+      "text": "üçte Amerikan B-on",
+      "start": 15.32,
+      "end": 16.64
+    },
+    {
+      "text": "yedi uçağı",
+      "start": 16.64,
+      "end": 17.2
+    },
+    {
+      "text": "paramparça olmuş,",
+      "start": 17.2,
+      "end": 18.48
+    },
+    {
+      "text": "yaralı mürettebatıyla",
+      "start": 18.48,
+      "end": 19.64
+    },
+    {
+      "text": "zar zor uçuyordu!",
+      "start": 19.64,
+      "end": 20.48
+    },
+    {
+      "text": "Alman as pilotu",
+      "start": 20.928,
+      "end": 21.72
+    },
+    {
+      "text": "Franz Stigler uçağın",
+      "start": 21.72,
+      "end": 22.8
+    },
+    {
+      "text": "yanına yaklaştı ve",
+      "start": 22.8,
+      "end": 23.76
+    },
+    {
+      "text": "dev bir ikilemde",
+      "start": 23.92,
+      "end": 24.72
+    },
+    {
+      "text": "kaldı:",
+      "start": 24.72,
+      "end": 25.48
+    },
+    {
+      "text": "Ateş etse Şövalye",
+      "start": 25.48,
+      "end": 26.6
+    },
+    {
+      "text": "Haçı madalyası",
+      "start": 26.6,
+      "end": 27.28
+    },
+    {
+      "text": "alacak, etmezse",
+      "start": 27.28,
+      "end": 28.64
+    },
+    {
+      "text": "vatan hainliğinden",
+      "start": 28.64,
+      "end": 29.6
+    },
+    {
+      "text": "kurşuna dizilecekti!",
+      "start": 29.6,
+      "end": 30.72
+    },
+    {
+      "text": "Pencereden yaralı",
+      "start": 30.947,
+      "end": 31.84
+    },
+    {
+      "text": "genç askerleri",
+      "start": 31.84,
+      "end": 32.6
+    },
+    {
+      "text": "görünce kendi",
+      "start": 32.6,
+      "end": 33.28
+    },
+    {
+      "text": "kendine,",
+      "start": 33.28,
+      "end": 33.68
+    },
+    {
+      "text": "paraşütle inene ateş",
+      "start": 34.0,
+      "end": 35.04
+    },
+    {
+      "text": "etmek gibi olur",
+      "start": 35.04,
+      "end": 35.88
+    },
+    {
+      "text": "dedi!",
+      "start": 35.88,
+      "end": 36.24
+    },
+    {
+      "text": "Stigler ateş etmedi,",
+      "start": 36.533,
+      "end": 37.8
+    },
+    {
+      "text": "düşman uçağının",
+      "start": 37.8,
+      "end": 38.56
+    },
+    {
+      "text": "kanadına yanaşarak",
+      "start": 38.56,
+      "end": 39.52
+    },
+    {
+      "text": "kendi hava",
+      "start": 39.52,
+      "end": 40.0
+    },
+    {
+      "text": "savunmasından korudu",
+      "start": 40.0,
+      "end": 41.04
+    },
+    {
+      "text": "ve açık denize",
+      "start": 41.28,
+      "end": 42.04
+    },
+    {
+      "text": "çıkınca asker selamı",
+      "start": 42.04,
+      "end": 43.36
+    },
+    {
+      "text": "verip geri döndü!",
+      "start": 43.36,
+      "end": 44.24
+    },
+    {
+      "text": "Kırk yedi yıl",
+      "start": 44.547,
+      "end": 45.12
+    },
+    {
+      "text": "sonra iki pilot",
+      "start": 45.12,
+      "end": 46.08
+    },
+    {
+      "text": "birbirini buldu ve",
+      "start": 46.08,
+      "end": 47.2
+    },
+    {
+      "text": "ikisi de iki",
+      "start": 47.2,
+      "end": 48.0
+    },
+    {
+      "text": "bin sekizde ölene",
+      "start": 48.0,
+      "end": 48.96
+    },
+    {
+      "text": "kadar kardeş gibi",
+      "start": 48.96,
+      "end": 49.96
+    },
+    {
+      "text": "dost kaldı!",
+      "start": 49.96,
+      "end": 50.92
+    },
+    {
+      "text": "İşte bu yüzden",
+      "start": 50.92,
+      "end": 51.68
+    },
+    {
+      "text": "sen olsan o",
+      "start": 52.0,
+      "end": 52.8
+    },
+    {
+      "text": "gün tetiğe basar",
+      "start": 52.8,
+      "end": 53.68
+    },
+    {
+      "text": "mıydın?",
+      "start": 53.68,
+      "end": 54.24
+    }
+  ]
+}

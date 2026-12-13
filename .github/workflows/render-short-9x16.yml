@@ -1,0 +1,82 @@
+name: AKILALMAZ 9:16 Kısa Video Bulut Render
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: 'Episode JSON yolu (örn: engine/episodes/v32_erzincan_1939_mahkumlar.json)'
+        required: true
+      music_db:
+        description: 'Arka plan müzik seviyesi (dB)'
+        required: false
+        default: '-12.0'
+      sfx_db:
+        description: 'SFX seviyesi (dB)'
+        required: false
+        default: '-6.4'
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Node 22 & Python 3.12
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install FFmpeg, DejaVu fonts & Python deps
+        run: |
+          set -euxo pipefail
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install --no-cache-dir requests pillow numpy
+
+      - name: Render 9:16 3D-Toon Short (WORKERS=4, 540x960 -> 1080x1920 + QA)
+        id: build
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: 'jdpQqF5lMnLWcXlPOnAU'
+          ELEVENLABS_MODEL: 'eleven_v4'
+        run: |
+          set -euxo pipefail
+          SLUG=$(python3 -c "import json; print(json.load(open('${{ inputs.episode }}'))['slug'])")
+          echo "slug=${SLUG}" >> "$GITHUB_OUTPUT"
+
+          CHROME_BIN=$(which google-chrome || which chromium-browser || which chromium)
+          export CHROME_BIN
+
+          BUILD_DIR="/tmp/akil_build/${SLUG}"
+          mkdir -p "${BUILD_DIR}/work"
+          REUSE_FLAG=""
+          if [ -f "files/${SLUG}/work/voice.mp3" ] && [ -f "files/${SLUG}/work/timestamps.json" ]; then
+            cp "files/${SLUG}/work/voice.mp3" "${BUILD_DIR}/work/voice.mp3"
+            cp "files/${SLUG}/work/timestamps.json" "${BUILD_DIR}/work/timestamps.json"
+            REUSE_FLAG="--reuse-voice"
+          fi
+
+          python3 engine/build_short.py \
+            --episode "${{ inputs.episode }}" \
+            --build-dir "${BUILD_DIR}" \
+            --music-db "${{ inputs.music_db }}" \
+            --sfx-db "${{ inputs.sfx_db }}" \
+            --workers 4 \
+            ${REUSE_FLAG}
+
+      - name: Upload 9:16 Output Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: short-output-${{ steps.build.outputs.slug }}
+          path: |
+            /tmp/akil_build/${{ steps.build.outputs.slug }}/out/*.mp4
+            /tmp/akil_build/${{ steps.build.outputs.slug }}/out/qa_sheet.jpg
+            /tmp/akil_build/${{ steps.build.outputs.slug }}/work/voice.mp3
+            /tmp/akil_build/${{ steps.build.outputs.slug }}/work/timestamps.json
+          retention-days: 7

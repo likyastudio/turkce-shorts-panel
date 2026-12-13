@@ -1,0 +1,904 @@
+{
+  "voice_id": "jdpQqF5lMnLWcXlPOnAU",
+  "model": "eleven_v4",
+  "duration": 51.48,
+  "words": [
+    {
+      "word": "Sen",
+      "start": 0.16,
+      "end": 0.32
+    },
+    {
+      "word": "olsan",
+      "start": 0.4,
+      "end": 0.64
+    },
+    {
+      "word": "ne",
+      "start": 0.72,
+      "end": 0.8
+    },
+    {
+      "word": "yapardın?",
+      "start": 0.88,
+      "end": 1.44
+    },
+    {
+      "word": "Depremde",
+      "start": 1.84,
+      "end": 2.32
+    },
+    {
+      "word": "şehir",
+      "start": 2.48,
+      "end": 2.64
+    },
+    {
+      "word": "yıkılmış,",
+      "start": 2.693,
+      "end": 3.44
+    },
+    {
+      "word": "enkazın",
+      "start": 3.56,
+      "end": 3.92
+    },
+    {
+      "word": "altında",
+      "start": 4.0,
+      "end": 4.32
+    },
+    {
+      "word": "binlerce",
+      "start": 4.4,
+      "end": 4.88
+    },
+    {
+      "word": "insan",
+      "start": 5.0,
+      "end": 5.2
+    },
+    {
+      "word": "var",
+      "start": 5.28,
+      "end": 5.44
+    },
+    {
+      "word": "ve",
+      "start": 5.68,
+      "end": 5.76
+    },
+    {
+      "word": "elinde",
+      "start": 5.84,
+      "end": 6.16
+    },
+    {
+      "word": "cezaevinin",
+      "start": 6.24,
+      "end": 6.8
+    },
+    {
+      "word": "anahtarı",
+      "start": 6.88,
+      "end": 7.28
+    },
+    {
+      "word": "duruyor!",
+      "start": 7.36,
+      "end": 7.76
+    },
+    {
+      "word": "Türkiye'de",
+      "start": 8.16,
+      "end": 8.64
+    },
+    {
+      "word": "bir",
+      "start": 8.68,
+      "end": 8.76
+    },
+    {
+      "word": "savcı",
+      "start": 8.8,
+      "end": 9.04
+    },
+    {
+      "word": "kanunu",
+      "start": 9.12,
+      "end": 9.44
+    },
+    {
+      "word": "çiğneyip",
+      "start": 9.52,
+      "end": 9.92
+    },
+    {
+      "word": "yüzlerce",
+      "start": 9.96,
+      "end": 10.4
+    },
+    {
+      "word": "mahkûmu",
+      "start": 10.48,
+      "end": 10.8
+    },
+    {
+      "word": "dışarı",
+      "start": 10.84,
+      "end": 11.12
+    },
+    {
+      "word": "saldı!",
+      "start": 11.2,
+      "end": 11.6
+    },
+    {
+      "word": "Peki",
+      "start": 11.904,
+      "end": 12.16
+    },
+    {
+      "word": "tek",
+      "start": 12.4,
+      "end": 12.56
+    },
+    {
+      "word": "bir",
+      "start": 12.6,
+      "end": 12.68
+    },
+    {
+      "word": "mahkûm",
+      "start": 12.72,
+      "end": 12.987
+    },
+    {
+      "word": "bile",
+      "start": 13.013,
+      "end": 13.2
+    },
+    {
+      "word": "kaçtı",
+      "start": 13.28,
+      "end": 13.52
+    },
+    {
+      "word": "mı?",
+      "start": 13.6,
+      "end": 13.76
+    },
+    {
+      "word": "Yirmi",
+      "start": 14.16,
+      "end": 14.36
+    },
+    {
+      "word": "yedi",
+      "start": 14.4,
+      "end": 14.56
+    },
+    {
+      "word": "Aralık",
+      "start": 14.6,
+      "end": 14.88
+    },
+    {
+      "word": "bin",
+      "start": 14.96,
+      "end": 15.040000000000001
+    },
+    {
+      "word": "dokuz",
+      "start": 15.12,
+      "end": 15.28
+    },
+    {
+      "word": "yüz",
+      "start": 15.36,
+      "end": 15.467
+    },
+    {
+      "word": "otuz",
+      "start": 15.52,
+      "end": 15.64
+    },
+    {
+      "word": "dokuz",
+      "start": 15.68,
+      "end": 15.92
+    },
+    {
+      "word": "gecesi",
+      "start": 16.0,
+      "end": 16.4
+    },
+    {
+      "word": "Erzincan,",
+      "start": 16.72,
+      "end": 17.36
+    },
+    {
+      "word": "tarihin",
+      "start": 17.4,
+      "end": 17.92
+    },
+    {
+      "word": "en",
+      "start": 18.0,
+      "end": 18.08
+    },
+    {
+      "word": "büyük",
+      "start": 18.16,
+      "end": 18.32
+    },
+    {
+      "word": "depremlerinden",
+      "start": 18.4,
+      "end": 19.12
+    },
+    {
+      "word": "biriyle",
+      "start": 19.2,
+      "end": 19.52
+    },
+    {
+      "word": "yerle",
+      "start": 19.6,
+      "end": 19.92
+    },
+    {
+      "word": "bir",
+      "start": 20.0,
+      "end": 20.08
+    },
+    {
+      "word": "oldu!",
+      "start": 20.16,
+      "end": 20.48
+    },
+    {
+      "word": "Cumhuriyet",
+      "start": 20.8,
+      "end": 21.2
+    },
+    {
+      "word": "Savcısı",
+      "start": 21.28,
+      "end": 21.68
+    },
+    {
+      "word": "Yusuf",
+      "start": 21.72,
+      "end": 22.0
+    },
+    {
+      "word": "İzzet",
+      "start": 22.04,
+      "end": 22.24
+    },
+    {
+      "word": "Akçal",
+      "start": 22.32,
+      "end": 22.72
+    },
+    {
+      "word": "akılalmaz",
+      "start": 22.8,
+      "end": 23.28
+    },
+    {
+      "word": "bir",
+      "start": 23.36,
+      "end": 23.44
+    },
+    {
+      "word": "ikilemdeydi:",
+      "start": 23.52,
+      "end": 24.48
+    },
+    {
+      "word": "Kapıları",
+      "start": 24.52,
+      "end": 24.88
+    },
+    {
+      "word": "kilitli",
+      "start": 24.92,
+      "end": 25.2
+    },
+    {
+      "word": "tutarsa",
+      "start": 25.28,
+      "end": 25.68
+    },
+    {
+      "word": "enkazdakiler",
+      "start": 25.76,
+      "end": 26.4
+    },
+    {
+      "word": "ölecek,",
+      "start": 26.44,
+      "end": 27.12
+    },
+    {
+      "word": "açarsa",
+      "start": 27.16,
+      "end": 27.68
+    },
+    {
+      "word": "ağır",
+      "start": 27.76,
+      "end": 27.92
+    },
+    {
+      "word": "suçlular",
+      "start": 28.0,
+      "end": 28.4
+    },
+    {
+      "word": "kaçabilir",
+      "start": 28.48,
+      "end": 28.96
+    },
+    {
+      "word": "ve",
+      "start": 29.12,
+      "end": 29.2
+    },
+    {
+      "word": "kendisi",
+      "start": 29.28,
+      "end": 29.68
+    },
+    {
+      "word": "hapse",
+      "start": 29.76,
+      "end": 29.92
+    },
+    {
+      "word": "girecekti!",
+      "start": 30.0,
+      "end": 30.56
+    },
+    {
+      "word": "Savcı",
+      "start": 30.88,
+      "end": 31.2
+    },
+    {
+      "word": "mesleğini",
+      "start": 31.28,
+      "end": 31.6
+    },
+    {
+      "word": "hiçe",
+      "start": 31.68,
+      "end": 31.84
+    },
+    {
+      "word": "sayıp",
+      "start": 31.92,
+      "end": 32.16
+    },
+    {
+      "word": "kapıları",
+      "start": 32.24,
+      "end": 32.56
+    },
+    {
+      "word": "açtı",
+      "start": 32.6,
+      "end": 32.96
+    },
+    {
+      "word": "ve",
+      "start": 33.12,
+      "end": 33.2
+    },
+    {
+      "word": "mahkûmlara",
+      "start": 33.28,
+      "end": 33.84
+    },
+    {
+      "word": "tek",
+      "start": 33.92,
+      "end": 34.08
+    },
+    {
+      "word": "cümle",
+      "start": 34.12,
+      "end": 34.4
+    },
+    {
+      "word": "söyledi:",
+      "start": 34.44,
+      "end": 35.2
+    },
+    {
+      "word": "Gidin",
+      "start": 35.253,
+      "end": 35.44
+    },
+    {
+      "word": "insanları",
+      "start": 35.56,
+      "end": 35.92
+    },
+    {
+      "word": "kurtarın,",
+      "start": 36.0,
+      "end": 36.56
+    },
+    {
+      "word": "işiniz",
+      "start": 36.64,
+      "end": 36.96
+    },
+    {
+      "word": "bitince",
+      "start": 37.04,
+      "end": 37.36
+    },
+    {
+      "word": "geri",
+      "start": 37.44,
+      "end": 37.56
+    },
+    {
+      "word": "dönün!",
+      "start": 37.6,
+      "end": 38.08
+    },
+    {
+      "word": "Mahkûmlar",
+      "start": 38.286,
+      "end": 38.64
+    },
+    {
+      "word": "dondurucu",
+      "start": 38.72,
+      "end": 39.2
+    },
+    {
+      "word": "soğukta",
+      "start": 39.28,
+      "end": 39.68
+    },
+    {
+      "word": "günlerce",
+      "start": 39.8,
+      "end": 40.24
+    },
+    {
+      "word": "enkazdan",
+      "start": 40.36,
+      "end": 40.8
+    },
+    {
+      "word": "yüzlerce",
+      "start": 40.88,
+      "end": 41.36
+    },
+    {
+      "word": "can",
+      "start": 41.48,
+      "end": 41.6
+    },
+    {
+      "word": "çıkardı",
+      "start": 41.64,
+      "end": 42.08
+    },
+    {
+      "word": "ve",
+      "start": 42.32,
+      "end": 42.4
+    },
+    {
+      "word": "sonunda",
+      "start": 42.48,
+      "end": 42.88
+    },
+    {
+      "word": "tek",
+      "start": 42.96,
+      "end": 43.12
+    },
+    {
+      "word": "bir",
+      "start": 43.2,
+      "end": 43.28
+    },
+    {
+      "word": "kişi",
+      "start": 43.32,
+      "end": 43.44
+    },
+    {
+      "word": "bile",
+      "start": 43.52,
+      "end": 43.68
+    },
+    {
+      "word": "kaçmadan",
+      "start": 43.76,
+      "end": 44.24
+    },
+    {
+      "word": "hepsi",
+      "start": 44.32,
+      "end": 44.64
+    },
+    {
+      "word": "geri",
+      "start": 44.72,
+      "end": 44.84
+    },
+    {
+      "word": "dönüp",
+      "start": 44.88,
+      "end": 45.12
+    },
+    {
+      "word": "teslim",
+      "start": 45.2,
+      "end": 45.44
+    },
+    {
+      "word": "oldu!",
+      "start": 45.52,
+      "end": 46.0
+    },
+    {
+      "word": "Meclis",
+      "start": 46.08,
+      "end": 46.48
+    },
+    {
+      "word": "onlar",
+      "start": 46.56,
+      "end": 46.8
+    },
+    {
+      "word": "için",
+      "start": 46.84,
+      "end": 47.04
+    },
+    {
+      "word": "özel",
+      "start": 47.12,
+      "end": 47.36
+    },
+    {
+      "word": "af",
+      "start": 47.44,
+      "end": 47.52
+    },
+    {
+      "word": "çıkardı!",
+      "start": 47.56,
+      "end": 48.32
+    },
+    {
+      "word": "İşte",
+      "start": 48.36,
+      "end": 48.56
+    },
+    {
+      "word": "bu",
+      "start": 48.64,
+      "end": 48.72
+    },
+    {
+      "word": "yüzden",
+      "start": 48.76,
+      "end": 49.12
+    },
+    {
+      "word": "sen",
+      "start": 49.36,
+      "end": 49.52
+    },
+    {
+      "word": "olsan",
+      "start": 49.6,
+      "end": 49.92
+    },
+    {
+      "word": "o",
+      "start": 50.0,
+      "end": 50.08
+    },
+    {
+      "word": "gece",
+      "start": 50.16,
+      "end": 50.32
+    },
+    {
+      "word": "kapıyı",
+      "start": 50.4,
+      "end": 50.693
+    },
+    {
+      "word": "açar",
+      "start": 50.747,
+      "end": 50.96
+    },
+    {
+      "word": "mıydın?",
+      "start": 51.0,
+      "end": 51.52
+    }
+  ],
+  "chunks": [
+    {
+      "text": "Sen olsan ne",
+      "start": 0.16,
+      "end": 0.88
+    },
+    {
+      "text": "yapardın?",
+      "start": 0.88,
+      "end": 1.44
+    },
+    {
+      "text": "Depremde şehir",
+      "start": 1.84,
+      "end": 2.693
+    },
+    {
+      "text": "yıkılmış, enkazın",
+      "start": 2.693,
+      "end": 4.0
+    },
+    {
+      "text": "altında binlerce",
+      "start": 4.0,
+      "end": 5.0
+    },
+    {
+      "text": "insan var ve",
+      "start": 5.0,
+      "end": 5.84
+    },
+    {
+      "text": "elinde cezaevinin",
+      "start": 5.84,
+      "end": 6.88
+    },
+    {
+      "text": "anahtarı duruyor!",
+      "start": 6.88,
+      "end": 7.76
+    },
+    {
+      "text": "Türkiye'de bir savcı",
+      "start": 8.16,
+      "end": 9.12
+    },
+    {
+      "text": "kanunu çiğneyip",
+      "start": 9.12,
+      "end": 9.96
+    },
+    {
+      "text": "yüzlerce mahkûmu",
+      "start": 9.96,
+      "end": 10.84
+    },
+    {
+      "text": "dışarı saldı!",
+      "start": 10.84,
+      "end": 11.6
+    },
+    {
+      "text": "Peki tek bir",
+      "start": 11.904,
+      "end": 12.72
+    },
+    {
+      "text": "mahkûm bile kaçtı",
+      "start": 12.72,
+      "end": 13.6
+    },
+    {
+      "text": "mı?",
+      "start": 13.6,
+      "end": 13.76
+    },
+    {
+      "text": "Yirmi yedi Aralık",
+      "start": 14.16,
+      "end": 14.96
+    },
+    {
+      "text": "bin dokuz yüz",
+      "start": 14.96,
+      "end": 15.52
+    },
+    {
+      "text": "otuz dokuz gecesi",
+      "start": 15.52,
+      "end": 16.4
+    },
+    {
+      "text": "Erzincan, tarihin en",
+      "start": 16.72,
+      "end": 18.16
+    },
+    {
+      "text": "büyük depremlerinden",
+      "start": 18.16,
+      "end": 19.2
+    },
+    {
+      "text": "biriyle yerle bir",
+      "start": 19.2,
+      "end": 20.16
+    },
+    {
+      "text": "oldu!",
+      "start": 20.16,
+      "end": 20.48
+    },
+    {
+      "text": "Cumhuriyet Savcısı",
+      "start": 20.8,
+      "end": 21.72
+    },
+    {
+      "text": "Yusuf İzzet Akçal",
+      "start": 21.72,
+      "end": 22.8
+    },
+    {
+      "text": "akılalmaz bir",
+      "start": 22.8,
+      "end": 23.52
+    },
+    {
+      "text": "ikilemdeydi:",
+      "start": 23.52,
+      "end": 24.52
+    },
+    {
+      "text": "Kapıları kilitli",
+      "start": 24.52,
+      "end": 25.28
+    },
+    {
+      "text": "tutarsa enkazdakiler",
+      "start": 25.28,
+      "end": 26.44
+    },
+    {
+      "text": "ölecek, açarsa ağır",
+      "start": 26.44,
+      "end": 28.0
+    },
+    {
+      "text": "suçlular kaçabilir",
+      "start": 28.0,
+      "end": 28.96
+    },
+    {
+      "text": "ve kendisi hapse",
+      "start": 29.12,
+      "end": 30.0
+    },
+    {
+      "text": "girecekti!",
+      "start": 30.0,
+      "end": 30.56
+    },
+    {
+      "text": "Savcı mesleğini hiçe",
+      "start": 30.88,
+      "end": 31.92
+    },
+    {
+      "text": "sayıp kapıları açtı",
+      "start": 31.92,
+      "end": 32.96
+    },
+    {
+      "text": "ve mahkûmlara tek",
+      "start": 33.12,
+      "end": 34.12
+    },
+    {
+      "text": "cümle söyledi:",
+      "start": 34.12,
+      "end": 35.253
+    },
+    {
+      "text": "Gidin insanları",
+      "start": 35.253,
+      "end": 36.0
+    },
+    {
+      "text": "kurtarın, işiniz",
+      "start": 36.0,
+      "end": 37.04
+    },
+    {
+      "text": "bitince geri dönün!",
+      "start": 37.04,
+      "end": 38.08
+    },
+    {
+      "text": "Mahkûmlar dondurucu",
+      "start": 38.286,
+      "end": 39.28
+    },
+    {
+      "text": "soğukta günlerce",
+      "start": 39.28,
+      "end": 40.36
+    },
+    {
+      "text": "enkazdan yüzlerce",
+      "start": 40.36,
+      "end": 41.48
+    },
+    {
+      "text": "can çıkardı ve",
+      "start": 41.48,
+      "end": 42.48
+    },
+    {
+      "text": "sonunda tek bir",
+      "start": 42.48,
+      "end": 43.32
+    },
+    {
+      "text": "kişi bile kaçmadan",
+      "start": 43.32,
+      "end": 44.32
+    },
+    {
+      "text": "hepsi geri dönüp",
+      "start": 44.32,
+      "end": 45.2
+    },
+    {
+      "text": "teslim oldu!",
+      "start": 45.2,
+      "end": 46.08
+    },
+    {
+      "text": "Meclis onlar için",
+      "start": 46.08,
+      "end": 47.12
+    },
+    {
+      "text": "özel af çıkardı!",
+      "start": 47.12,
+      "end": 48.36
+    },
+    {
+      "text": "İşte bu yüzden",
+      "start": 48.36,
+      "end": 49.12
+    },
+    {
+      "text": "sen olsan o",
+      "start": 49.36,
+      "end": 50.16
+    },
+    {
+      "text": "gece kapıyı açar",
+      "start": 50.16,
+      "end": 51.0
+    },
+    {
+      "text": "mıydın?",
+      "start": 51.0,
+      "end": 51.52
+    }
+  ]
+}

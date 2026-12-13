@@ -1139,12 +1139,291 @@ function parisTerminal(ctx) {
   };
 }
 
+// ── 1939 Erzincan Earthquake Prison Gate diorama (v32) ───────────────
+function erzincanPrison(ctx) {
+  const { THREE, heroGroup, tbox, tcyl } = ctx;
+  // Snowy ground + stone prison walls with dramatic crack
+  heroGroup.add(tbox(18, 0.28, 12, '#dde7f0', 0, 0.12, -1.5));
+  // Left & right prison stone towers
+  heroGroup.add(tbox(3.2, 4.4, 2.2, '#6c757d', -3.6, 2.2, -3.2));
+  heroGroup.add(tbox(3.2, 4.4, 2.2, '#6c757d', 3.6, 2.2, -3.2));
+  heroGroup.add(tbox(3.5, 0.35, 2.4, '#f8fafc', -3.6, 4.55, -3.2)); // snow cap
+  heroGroup.add(tbox(3.5, 0.35, 2.4, '#f8fafc', 3.6, 4.55, -3.2));
+  // Top stone arch beam
+  heroGroup.add(tbox(4.6, 0.9, 1.8, '#5c677d', 0, 4.0, -3.2));
+  heroGroup.add(tbox(4.8, 0.28, 1.9, '#f8fafc', 0, 4.58, -3.2));
+
+  // Two swinging iron-bar prison gates opening wide!
+  const makeGate = (side) => {
+    const pivot = new THREE.Group();
+    pivot.position.set(side * 1.95, 0.2, -3.0);
+    const dir = -side;
+    pivot.add(tbox(1.85, 0.14, 0.12, '#212529', dir * 0.92, 3.25, 0));
+    pivot.add(tbox(1.85, 0.14, 0.12, '#212529', dir * 0.92, 0.35, 0));
+    for (let i = 0; i < 5; i++) {
+      pivot.add(tcyl(0.055, 0.055, 3.0, 8, '#343a40', dir * (0.2 + i * 0.36), 1.8, 0));
+    }
+    heroGroup.add(pivot);
+    return pivot;
+  };
+  const gateL = makeGate(-1);
+  const gateR = makeGate(1);
+
+  // Rubble blocks on sides + glowing warm rescue lanterns
+  heroGroup.add(tbox(1.1, 0.65, 0.85, '#868e96', -4.2, 0.5, -1.2));
+  heroGroup.add(tbox(0.85, 0.5, 0.75, '#adb5bd', 4.1, 0.42, -1.0));
+  const lanterns = [];
+  for (let i = 0; i < 3; i++) {
+    const g = new THREE.Group();
+    g.add(tcyl(0.22, 0.22, 0.48, 10, '#ffd60a', 0, 0, 0));
+    g.add(tcyl(0.28, 0.12, 0.18, 10, '#212529', 0, 0.32, 0));
+    g.position.set(-2.2 + i * 2.2, 1.8, -1.6);
+    heroGroup.add(g);
+    lanterns.push({ g, i });
+  }
+
+  return (t) => {
+    // Gates swing open warmly
+    const open = 0.65 + 0.35 * Math.sin(t * 0.9);
+    gateL.rotation.y = -open * 1.15;
+    gateR.rotation.y = open * 1.15;
+    for (const L of lanterns) {
+      L.g.position.y = 1.85 + Math.sin(t * 2.4 + L.i * 1.7) * 0.18;
+      L.g.rotation.z = Math.sin(t * 2.0 + L.i) * 0.12;
+    }
+  };
+}
+
+// ── 1944 Rhodes Turkish Consulate diorama (v33) ──────────────────────
+function rhodesConsulate(ctx) {
+  const { THREE, heroGroup, tbox, tcyl, toonMat } = ctx;
+  // Aegean sea + Mediterranean stone quay
+  const water = makeWater(THREE, toonMat, 28, 12, '#1c7ed6');
+  water.position.set(0, 0.04, -3.5);
+  heroGroup.add(water);
+  heroGroup.add(tbox(18, 0.45, 5.5, '#e9d8a6', 0, 0.22, -0.4));
+
+  // Classic warm limestone Turkish Consulate building
+  heroGroup.add(tbox(6.8, 3.6, 2.6, '#f4e3c1', 0, 2.2, -3.4));
+  heroGroup.add(tbox(7.2, 0.35, 2.9, '#c85a32', 0, 4.15, -3.4)); // terracotta roof trim
+  // Arched dark doorway & windows
+  heroGroup.add(tbox(1.2, 2.0, 0.18, '#5c3a21', 0, 1.4, -2.06));
+  for (const wx of [-2.2, 2.2]) {
+    heroGroup.add(tbox(1.1, 1.1, 0.16, '#1d3557', wx, 2.55, -2.06));
+    heroGroup.add(tbox(1.22, 0.14, 0.22, '#dee2e6', wx, 1.98, -2.04));
+  }
+
+  // Tall flagpole with waving Turkish red flag + white crescent
+  heroGroup.add(tcyl(0.07, 0.09, 2.8, 10, '#dee2e6', 0, 5.5, -2.4));
+  const flag = new THREE.Group();
+  flag.add(tbox(2.0, 1.15, 0.06, '#e30a17', 1.0, 0, 0));
+  const c1 = tcyl(0.32, 0.32, 0.08, 18, '#ffffff', 0.72, 0, 0.02);
+  c1.rotation.x = Math.PI / 2;
+  const c2 = tcyl(0.25, 0.25, 0.09, 18, '#e30a17', 0.82, 0, 0.03);
+  c2.rotation.x = Math.PI / 2;
+  flag.add(c1, c2, tbox(0.18, 0.18, 0.08, '#ffffff', 1.18, 0, 0.02));
+  flag.position.set(0.04, 6.2, -2.4);
+  heroGroup.add(flag);
+
+  // Floating Turkish passport documents saving 42 people
+  const docs = [];
+  for (let i = 0; i < 4; i++) {
+    const d = new THREE.Group();
+    d.add(tbox(0.62, 0.82, 0.06, '#c92a2a', 0, 0, 0));
+    d.add(tbox(0.36, 0.1, 0.08, '#ffd60a', 0, 0.18, 0.02));
+    d.add(tbox(0.26, 0.26, 0.08, '#ffd60a', 0, -0.1, 0.02));
+    heroGroup.add(d);
+    docs.push({ d, i });
+  }
+
+  return (t) => {
+    flag.rotation.y = Math.sin(t * 4.2) * 0.18;
+    for (const D of docs) {
+      const cyc = (t * 0.32 + D.i * 0.25) % 1;
+      D.d.position.set(-2.4 + D.i * 1.6, 1.8 + cyc * 2.8, -1.2);
+      D.d.rotation.z = Math.sin(t * 2.6 + D.i) * 0.22;
+    }
+  };
+}
+
+// ── 1983 Stanislav Petrov Nuclear Bunker diorama (v34) ───────────────
+function petrovBunker(ctx) {
+  const { THREE, heroGroup, tbox, tcyl, toonMat } = ctx;
+  // Dark Cold War command room
+  heroGroup.add(tbox(18, 0.25, 10, '#1f2937', 0, 0.12, -1.5));
+  heroGroup.add(tbox(18, 5.8, 0.3, '#111827', 0, 3.0, -4.6));
+
+  // Giant glowing Soviet early-warning radar screen
+  heroGroup.add(tbox(6.8, 3.2, 0.28, '#0b132b', 0, 3.4, -4.1));
+  heroGroup.add(tbox(6.4, 2.8, 0.3, '#1b4332', 0, 3.4, -4.02));
+  // Grid lines on radar
+  for (let i = -2; i <= 2; i++) heroGroup.add(tbox(0.05, 2.7, 0.32, '#40916c', i * 1.2, 3.4, -3.98));
+  for (let j = -1; j <= 1; j++) heroGroup.add(tbox(6.3, 0.05, 0.32, '#40916c', 0, 3.4 + j * 0.8, -3.98));
+
+  // 5 blinking red missile blips on radar
+  const blips = [];
+  for (let i = 0; i < 5; i++) {
+    const b = new THREE.Mesh(new THREE.SphereGeometry(0.18, 12, 10), toonMat('#ff2a2a'));
+    b.position.set(-2.1 + i * 1.05, 2.7 + (i % 2) * 0.6, -3.82);
+    heroGroup.add(b);
+    blips.push({ b, i });
+  }
+
+  // Dramatic red launch button console in center foreground
+  heroGroup.add(tbox(2.2, 1.35, 1.2, '#374151', 0, 0.72, -2.2));
+  const btn = tcyl(0.45, 0.48, 0.28, 16, '#e63946', 0, 1.52, -2.2);
+  heroGroup.add(btn);
+
+  // Two flashing red warning siren beacons on top corners
+  const sirens = [];
+  for (const sx of [-3.9, 3.9]) {
+    heroGroup.add(tcyl(0.28, 0.32, 0.22, 12, '#495057', sx, 4.95, -3.8));
+    const s = tcyl(0.22, 0.25, 0.42, 12, '#ff2a2a', sx, 5.25, -3.8);
+    heroGroup.add(s);
+    sirens.push(s);
+  }
+
+  return (t) => {
+    for (const B of blips) {
+      const p = 0.65 + 0.55 * Math.abs(Math.sin(t * 5.0 + B.i * 0.9));
+      B.b.scale.setScalar(p);
+      B.b.position.y = 2.6 + ((t * 0.45 + B.i * 0.18) % 1) * 1.4;
+    }
+    btn.position.y = 1.52 + Math.sin(t * 4.0) * 0.04;
+    sirens.forEach((s, i) => {
+      s.scale.setScalar(0.9 + 0.25 * Math.abs(Math.sin(t * 6.5 + i * 1.5)));
+    });
+  };
+}
+
+// ── 1943 Franz Stigler & Charlie Brown Sky Escort diorama (v35) ──────
+function skyEscort(ctx) {
+  const { THREE, heroGroup, tbox, tcyl } = ctx;
+  // Fluffy stylized cloud deck below
+  const clouds = [];
+  for (let i = 0; i < 6; i++) {
+    const c = new THREE.Group();
+    c.add(tbox(2.4, 0.65, 1.4, '#f8fafc', 0, 0, 0));
+    c.add(tbox(1.5, 0.55, 1.1, '#ffffff', 0.3, 0.4, 0));
+    c.position.set(-5.0 + i * 2.1, 0.7 + (i % 2) * 0.35, -3.2 - (i % 3) * 0.8);
+    heroGroup.add(c);
+    clouds.push({ c, i });
+  }
+
+  // Damaged American B-17 bomber (big olive-gray 4-engine plane with smoke trail)
+  const b17 = new THREE.Group();
+  const bFuse = tcyl(0.32, 0.26, 3.0, 12, '#6c757d', 0, 0, 0);
+  bFuse.rotation.z = Math.PI / 2;
+  b17.add(bFuse);
+  b17.add(tbox(0.85, 0.1, 3.2, '#868e96', 0.2, 0.02, 0)); // wide wings
+  b17.add(tbox(0.65, 0.75, 0.12, '#495057', -1.25, 0.42, 0)); // tail fin
+  b17.add(tbox(0.55, 0.22, 0.34, '#74c0fc', 1.05, 0.18, 0)); // cockpit
+  b17.position.set(-1.1, 3.2, -2.5);
+  heroGroup.add(b17);
+
+  // German Bf-109 fighter flying protectively alongside!
+  const bf = new THREE.Group();
+  const fFuse = tcyl(0.2, 0.15, 2.0, 12, '#4a5568', 0, 0, 0);
+  fFuse.rotation.z = Math.PI / 2;
+  bf.add(fFuse);
+  bf.add(tbox(0.55, 0.08, 2.1, '#718096', 0.15, -0.02, 0));
+  bf.add(tbox(0.38, 0.52, 0.08, '#ffd60a', -0.82, 0.28, 0)); // yellow tail marking
+  bf.add(tbox(0.35, 0.18, 0.22, '#90e0ef', 0.45, 0.14, 0));
+  bf.position.set(1.65, 2.85, -1.8);
+  heroGroup.add(bf);
+
+  // Smoke puffs trailing behind damaged B-17 engine
+  const puffs = [];
+  for (let i = 0; i < 4; i++) {
+    const p = tbox(0.45, 0.45, 0.45, '#ced4da', -2.8 - i * 0.6, 3.1, -2.5);
+    heroGroup.add(p);
+    puffs.push({ p, i });
+  }
+
+  return (t) => {
+    b17.position.y = 3.25 + Math.sin(t * 1.9) * 0.22;
+    b17.rotation.x = Math.sin(t * 1.5) * 0.08;
+    bf.position.y = 2.95 + Math.sin(t * 1.9 + 0.5) * 0.22;
+    bf.rotation.x = Math.sin(t * 2.6) * 0.24; // friendly wing-waggle!
+    for (const C of clouds) {
+      C.c.position.x = (((t * 1.3 + C.i * 2.2) % 13.2) - 6.6);
+    }
+    for (const P of puffs) {
+      const c = (t * 0.8 + P.i * 0.25) % 1;
+      P.p.position.set(-2.2 - c * 3.0, 3.2 + c * 0.5, -2.5);
+      P.p.scale.setScalar(0.5 + c * 0.9);
+    }
+  };
+}
+
+// ── 1923 $1 Insulin Patent Lab diorama (v36) ─────────────────────────
+function insulinLab(ctx) {
+  const { THREE, heroGroup, tbox, tcyl } = ctx;
+  // Lab floor & vintage tiled wall
+  heroGroup.add(tbox(18, 0.25, 10, '#dce4ec', 0, 0.12, -1.5));
+  heroGroup.add(tbox(18, 5.8, 0.3, '#264653', 0, 3.0, -4.6));
+
+  // Wooden lab workbench
+  heroGroup.add(tbox(7.2, 1.35, 1.8, '#8d5524', 0, 0.72, -2.6));
+  heroGroup.add(tbox(7.5, 0.18, 2.0, '#e9ecef', 0, 1.45, -2.6));
+
+  // 3 glowing glass insulin vials on the bench
+  const vials = [];
+  const vCols = ['#4dabf7', '#51cf66', '#74c0fc'];
+  for (let i = 0; i < 3; i++) {
+    const v = new THREE.Group();
+    v.add(tcyl(0.36, 0.36, 1.05, 14, vCols[i], 0, 0.52, 0));
+    v.add(tcyl(0.24, 0.24, 0.22, 12, '#dee2e6', 0, 1.16, 0));
+    v.add(tcyl(0.28, 0.28, 0.14, 12, '#e63946', 0, 1.32, 0));
+    v.add(tbox(0.55, 0.42, 0.42, '#ffffff', 0, 0.54, 0.15));
+    v.position.set(-2.2 + i * 1.1, 1.54, -2.5);
+    heroGroup.add(v);
+    vials.push({ v, i });
+  }
+
+  // Giant spinning $1 gold coin on the left-top
+  const coin = new THREE.Group();
+  const disc = tcyl(0.85, 0.85, 0.18, 20, '#ffd60a', 0, 0, 0);
+  disc.rotation.x = Math.PI / 2;
+  coin.add(disc);
+  coin.add(tbox(0.22, 0.95, 0.24, '#b5651d', 0, 0, 0)); // bold "1" pillar
+  coin.position.set(-1.3, 3.75, -2.3);
+  heroGroup.add(coin);
+
+  // Skyrocketing red price bars on the right ($1 -> $300!)
+  const bars = [];
+  const heights = [0.6, 1.3, 2.1, 3.1];
+  for (let i = 0; i < 4; i++) {
+    const b = tbox(0.55, heights[i], 0.55, i === 0 ? '#51cf66' : '#e63946', 1.1 + i * 0.72, 1.54 + heights[i] / 2, -2.5);
+    heroGroup.add(b);
+    bars.push({ b, h: heights[i], i });
+  }
+
+  return (t) => {
+    coin.rotation.y = t * 2.2;
+    coin.position.y = 3.75 + Math.sin(t * 2.5) * 0.18;
+    for (const V of vials) {
+      V.v.position.y = 1.54 + Math.abs(Math.sin(t * 2.4 + V.i * 1.1)) * 0.14;
+    }
+    for (const B of bars) {
+      const k = 0.88 + 0.14 * Math.sin(t * 3.2 + B.i * 0.9);
+      B.b.scale.y = k;
+      B.b.position.y = 1.54 + (B.h * k) / 2;
+    }
+  };
+}
+
 export const EXTRA_HEROES = {
   ai_brain: aiBrain,
   ai_tokens: aiTokens,
   ai_hallu: aiHallu,
   hans_island: hansIsland,
   paris_terminal: parisTerminal,
+  erzincan_prison: erzincanPrison,
+  rhodes_consulate: rhodesConsulate,
+  petrov_bunker: petrovBunker,
+  sky_escort: skyEscort,
+  insulin_lab: insulinLab,
   halic_chain: halicChain,
   ships_hill: shipsHill,
   city_walls: cityWalls,

@@ -1,0 +1,979 @@
+{
+  "voice_id": "jdpQqF5lMnLWcXlPOnAU",
+  "model": "eleven_v4",
+  "duration": 55.704,
+  "words": [
+    {
+      "word": "Ekranda",
+      "start": 0.208,
+      "end": 0.56
+    },
+    {
+      "word": "ülkene",
+      "start": 0.64,
+      "end": 0.96
+    },
+    {
+      "word": "doğru",
+      "start": 1.04,
+      "end": 1.2
+    },
+    {
+      "word": "gelen",
+      "start": 1.24,
+      "end": 1.52
+    },
+    {
+      "word": "beş",
+      "start": 1.6,
+      "end": 1.76
+    },
+    {
+      "word": "nükleer",
+      "start": 1.84,
+      "end": 2.16
+    },
+    {
+      "word": "füze",
+      "start": 2.24,
+      "end": 2.48
+    },
+    {
+      "word": "var",
+      "start": 2.56,
+      "end": 2.64
+    },
+    {
+      "word": "ve",
+      "start": 2.96,
+      "end": 3.04
+    },
+    {
+      "word": "karar",
+      "start": 3.12,
+      "end": 3.36
+    },
+    {
+      "word": "vermek",
+      "start": 3.44,
+      "end": 3.68
+    },
+    {
+      "word": "için",
+      "start": 3.76,
+      "end": 3.92
+    },
+    {
+      "word": "sadece",
+      "start": 4.08,
+      "end": 4.48
+    },
+    {
+      "word": "dakikaların",
+      "start": 4.52,
+      "end": 5.12
+    },
+    {
+      "word": "kaldı!",
+      "start": 5.16,
+      "end": 5.6
+    },
+    {
+      "word": "Bir",
+      "start": 5.989,
+      "end": 6.08
+    },
+    {
+      "word": "adam",
+      "start": 6.2,
+      "end": 6.32
+    },
+    {
+      "word": "emre",
+      "start": 6.4,
+      "end": 6.64
+    },
+    {
+      "word": "karşı",
+      "start": 6.76,
+      "end": 6.96
+    },
+    {
+      "word": "gelip",
+      "start": 7.04,
+      "end": 7.2
+    },
+    {
+      "word": "düğmeye",
+      "start": 7.24,
+      "end": 7.6
+    },
+    {
+      "word": "basmadı",
+      "start": 7.68,
+      "end": 8.08
+    },
+    {
+      "word": "ve",
+      "start": 8.32,
+      "end": 8.48
+    },
+    {
+      "word": "Üçüncü",
+      "start": 8.52,
+      "end": 8.8
+    },
+    {
+      "word": "Dünya",
+      "start": 8.88,
+      "end": 9.12
+    },
+    {
+      "word": "Savaşı'nı",
+      "start": 9.2,
+      "end": 9.6
+    },
+    {
+      "word": "tek",
+      "start": 9.68,
+      "end": 9.76
+    },
+    {
+      "word": "başına",
+      "start": 9.84,
+      "end": 10.16
+    },
+    {
+      "word": "durdurdu!",
+      "start": 10.24,
+      "end": 10.72
+    },
+    {
+      "word": "Peki",
+      "start": 11.024,
+      "end": 11.28
+    },
+    {
+      "word": "ödül",
+      "start": 11.44,
+      "end": 11.68
+    },
+    {
+      "word": "olarak",
+      "start": 11.76,
+      "end": 12.0
+    },
+    {
+      "word": "ne",
+      "start": 12.04,
+      "end": 12.12
+    },
+    {
+      "word": "aldı?",
+      "start": 12.16,
+      "end": 12.48
+    },
+    {
+      "word": "Yirmi",
+      "start": 12.88,
+      "end": 13.08
+    },
+    {
+      "word": "altı",
+      "start": 13.12,
+      "end": 13.28
+    },
+    {
+      "word": "Eylül",
+      "start": 13.36,
+      "end": 13.6
+    },
+    {
+      "word": "bin",
+      "start": 13.64,
+      "end": 13.72
+    },
+    {
+      "word": "dokuz",
+      "start": 13.76,
+      "end": 14.0
+    },
+    {
+      "word": "yüz",
+      "start": 14.08,
+      "end": 14.187
+    },
+    {
+      "word": "seksen",
+      "start": 14.24,
+      "end": 14.48
+    },
+    {
+      "word": "üç",
+      "start": 14.56,
+      "end": 14.64
+    },
+    {
+      "word": "gecesi,",
+      "start": 14.64,
+      "end": 15.36
+    },
+    {
+      "word": "Sovyet",
+      "start": 15.4,
+      "end": 15.76
+    },
+    {
+      "word": "nükleer",
+      "start": 15.8,
+      "end": 16.16
+    },
+    {
+      "word": "erken",
+      "start": 16.24,
+      "end": 16.48
+    },
+    {
+      "word": "uyarı",
+      "start": 16.56,
+      "end": 16.72
+    },
+    {
+      "word": "merkezinde",
+      "start": 16.8,
+      "end": 17.28
+    },
+    {
+      "word": "sirenler",
+      "start": 17.44,
+      "end": 17.84
+    },
+    {
+      "word": "çaldı!",
+      "start": 17.92,
+      "end": 18.32
+    },
+    {
+      "word": "Nöbetçi",
+      "start": 18.704,
+      "end": 19.04
+    },
+    {
+      "word": "subay",
+      "start": 19.12,
+      "end": 19.36
+    },
+    {
+      "word": "Stanislav",
+      "start": 19.48,
+      "end": 19.92
+    },
+    {
+      "word": "Petrov",
+      "start": 19.96,
+      "end": 20.32
+    },
+    {
+      "word": "imkânsız",
+      "start": 20.4,
+      "end": 20.88
+    },
+    {
+      "word": "bir",
+      "start": 20.96,
+      "end": 21.04
+    },
+    {
+      "word": "ikilemdeydi:",
+      "start": 21.12,
+      "end": 22.08
+    },
+    {
+      "word": "Emre",
+      "start": 22.16,
+      "end": 22.4
+    },
+    {
+      "word": "uyup",
+      "start": 22.48,
+      "end": 22.72
+    },
+    {
+      "word": "üstlerine",
+      "start": 22.8,
+      "end": 23.12
+    },
+    {
+      "word": "bildirirse",
+      "start": 23.2,
+      "end": 23.76
+    },
+    {
+      "word": "nükleer",
+      "start": 23.8,
+      "end": 24.16
+    },
+    {
+      "word": "savaş",
+      "start": 24.24,
+      "end": 24.48
+    },
+    {
+      "word": "başlayacak,",
+      "start": 24.56,
+      "end": 25.44
+    },
+    {
+      "word": "bildirmezse",
+      "start": 25.56,
+      "end": 26.16
+    },
+    {
+      "word": "ve",
+      "start": 26.24,
+      "end": 26.32
+    },
+    {
+      "word": "füzeler",
+      "start": 26.4,
+      "end": 26.8
+    },
+    {
+      "word": "gerçekse",
+      "start": 26.92,
+      "end": 27.44
+    },
+    {
+      "word": "kendi",
+      "start": 27.68,
+      "end": 27.92
+    },
+    {
+      "word": "ülkesi",
+      "start": 28.0,
+      "end": 28.32
+    },
+    {
+      "word": "yok",
+      "start": 28.36,
+      "end": 28.48
+    },
+    {
+      "word": "olacaktı!",
+      "start": 28.56,
+      "end": 29.12
+    },
+    {
+      "word": "Petrov",
+      "start": 29.653,
+      "end": 29.84
+    },
+    {
+      "word": "beynini",
+      "start": 29.92,
+      "end": 30.24
+    },
+    {
+      "word": "kullandı:",
+      "start": 30.293,
+      "end": 31.04
+    },
+    {
+      "word": "Amerika",
+      "start": 31.08,
+      "end": 31.44
+    },
+    {
+      "word": "gerçekten",
+      "start": 31.52,
+      "end": 32.0
+    },
+    {
+      "word": "saldırsa",
+      "start": 32.08,
+      "end": 32.64
+    },
+    {
+      "word": "beş",
+      "start": 32.72,
+      "end": 32.88
+    },
+    {
+      "word": "değil",
+      "start": 32.96,
+      "end": 33.2
+    },
+    {
+      "word": "yüzlerce",
+      "start": 33.28,
+      "end": 33.76
+    },
+    {
+      "word": "füze",
+      "start": 33.84,
+      "end": 34.0
+    },
+    {
+      "word": "atardı!",
+      "start": 34.08,
+      "end": 34.88
+    },
+    {
+      "word": "Emre",
+      "start": 34.96,
+      "end": 35.2
+    },
+    {
+      "word": "karşı",
+      "start": 35.28,
+      "end": 35.52
+    },
+    {
+      "word": "gelip",
+      "start": 35.6,
+      "end": 35.76
+    },
+    {
+      "word": "bunun",
+      "start": 35.84,
+      "end": 36.08
+    },
+    {
+      "word": "sistem",
+      "start": 36.187,
+      "end": 36.4
+    },
+    {
+      "word": "hatası",
+      "start": 36.48,
+      "end": 36.8
+    },
+    {
+      "word": "olduğunu",
+      "start": 36.88,
+      "end": 37.12
+    },
+    {
+      "word": "bildirdi",
+      "start": 37.24,
+      "end": 37.6
+    },
+    {
+      "word": "ve",
+      "start": 37.84,
+      "end": 38.0
+    },
+    {
+      "word": "tam",
+      "start": 38.08,
+      "end": 38.32
+    },
+    {
+      "word": "yirmi",
+      "start": 38.4,
+      "end": 38.6
+    },
+    {
+      "word": "üç",
+      "start": 38.64,
+      "end": 38.76
+    },
+    {
+      "word": "dakika",
+      "start": 38.8,
+      "end": 39.2
+    },
+    {
+      "word": "ter",
+      "start": 39.28,
+      "end": 39.44
+    },
+    {
+      "word": "içinde",
+      "start": 39.52,
+      "end": 39.76
+    },
+    {
+      "word": "bekledi!",
+      "start": 39.84,
+      "end": 40.56
+    },
+    {
+      "word": "Haklı",
+      "start": 40.704,
+      "end": 40.96
+    },
+    {
+      "word": "çıktı!",
+      "start": 41.04,
+      "end": 41.68
+    },
+    {
+      "word": "Uydu,",
+      "start": 41.76,
+      "end": 42.16
+    },
+    {
+      "word": "bulutlardan",
+      "start": 42.2,
+      "end": 42.72
+    },
+    {
+      "word": "yansıyan",
+      "start": 42.8,
+      "end": 43.2
+    },
+    {
+      "word": "güneş",
+      "start": 43.28,
+      "end": 43.52
+    },
+    {
+      "word": "ışığını",
+      "start": 43.6,
+      "end": 43.84
+    },
+    {
+      "word": "füze",
+      "start": 43.92,
+      "end": 44.16
+    },
+    {
+      "word": "sanmıştı!",
+      "start": 44.28,
+      "end": 45.04
+    },
+    {
+      "word": "Ama",
+      "start": 45.11,
+      "end": 45.28
+    },
+    {
+      "word": "asıl",
+      "start": 45.36,
+      "end": 45.52
+    },
+    {
+      "word": "şok:",
+      "start": 45.6,
+      "end": 46.16
+    },
+    {
+      "word": "Üstlerini",
+      "start": 46.213,
+      "end": 46.56
+    },
+    {
+      "word": "utandırdığı",
+      "start": 46.64,
+      "end": 47.2
+    },
+    {
+      "word": "için",
+      "start": 47.24,
+      "end": 47.52
+    },
+    {
+      "word": "ödül",
+      "start": 47.56,
+      "end": 47.76
+    },
+    {
+      "word": "yerine",
+      "start": 47.84,
+      "end": 48.16
+    },
+    {
+      "word": "evrak",
+      "start": 48.24,
+      "end": 48.48
+    },
+    {
+      "word": "hatasından",
+      "start": 48.52,
+      "end": 49.04
+    },
+    {
+      "word": "kınama",
+      "start": 49.12,
+      "end": 49.44
+    },
+    {
+      "word": "aldı",
+      "start": 49.56,
+      "end": 49.8
+    },
+    {
+      "word": "ve",
+      "start": 49.92,
+      "end": 50.08
+    },
+    {
+      "word": "erken",
+      "start": 50.16,
+      "end": 50.4
+    },
+    {
+      "word": "emekli",
+      "start": 50.48,
+      "end": 50.8
+    },
+    {
+      "word": "oldu!",
+      "start": 50.88,
+      "end": 51.36
+    },
+    {
+      "word": "İşte",
+      "start": 51.429,
+      "end": 51.6
+    },
+    {
+      "word": "bu",
+      "start": 51.68,
+      "end": 51.76
+    },
+    {
+      "word": "yüzden,",
+      "start": 51.8,
+      "end": 52.4
+    },
+    {
+      "word": "ekranda",
+      "start": 52.48,
+      "end": 52.88
+    },
+    {
+      "word": "beş",
+      "start": 52.96,
+      "end": 53.12
+    },
+    {
+      "word": "füze",
+      "start": 53.2,
+      "end": 53.36
+    },
+    {
+      "word": "varken",
+      "start": 53.44,
+      "end": 53.84
+    },
+    {
+      "word": "sen",
+      "start": 53.92,
+      "end": 54.08
+    },
+    {
+      "word": "olsan",
+      "start": 54.2,
+      "end": 54.4
+    },
+    {
+      "word": "düğmeye",
+      "start": 54.48,
+      "end": 54.8
+    },
+    {
+      "word": "basar",
+      "start": 54.92,
+      "end": 55.12
+    },
+    {
+      "word": "mıydın?",
+      "start": 55.2,
+      "end": 55.76
+    }
+  ],
+  "chunks": [
+    {
+      "text": "Ekranda ülkene doğru",
+      "start": 0.208,
+      "end": 1.24
+    },
+    {
+      "text": "gelen beş nükleer",
+      "start": 1.24,
+      "end": 2.24
+    },
+    {
+      "text": "füze var ve",
+      "start": 2.24,
+      "end": 3.12
+    },
+    {
+      "text": "karar vermek için",
+      "start": 3.12,
+      "end": 3.92
+    },
+    {
+      "text": "sadece dakikaların",
+      "start": 4.08,
+      "end": 5.16
+    },
+    {
+      "text": "kaldı!",
+      "start": 5.16,
+      "end": 5.6
+    },
+    {
+      "text": "Bir adam emre",
+      "start": 5.989,
+      "end": 6.76
+    },
+    {
+      "text": "karşı gelip düğmeye",
+      "start": 6.76,
+      "end": 7.68
+    },
+    {
+      "text": "basmadı ve Üçüncü",
+      "start": 7.68,
+      "end": 8.88
+    },
+    {
+      "text": "Dünya Savaşı'nı tek",
+      "start": 8.88,
+      "end": 9.84
+    },
+    {
+      "text": "başına durdurdu!",
+      "start": 9.84,
+      "end": 10.72
+    },
+    {
+      "text": "Peki ödül olarak",
+      "start": 11.024,
+      "end": 12.04
+    },
+    {
+      "text": "ne aldı?",
+      "start": 12.04,
+      "end": 12.48
+    },
+    {
+      "text": "Yirmi altı Eylül",
+      "start": 12.88,
+      "end": 13.64
+    },
+    {
+      "text": "bin dokuz yüz",
+      "start": 13.64,
+      "end": 14.24
+    },
+    {
+      "text": "seksen üç gecesi,",
+      "start": 14.24,
+      "end": 15.4
+    },
+    {
+      "text": "Sovyet nükleer erken",
+      "start": 15.4,
+      "end": 16.56
+    },
+    {
+      "text": "uyarı merkezinde",
+      "start": 16.56,
+      "end": 17.28
+    },
+    {
+      "text": "sirenler çaldı!",
+      "start": 17.44,
+      "end": 18.32
+    },
+    {
+      "text": "Nöbetçi subay",
+      "start": 18.704,
+      "end": 19.48
+    },
+    {
+      "text": "Stanislav Petrov",
+      "start": 19.48,
+      "end": 20.4
+    },
+    {
+      "text": "imkânsız bir",
+      "start": 20.4,
+      "end": 21.12
+    },
+    {
+      "text": "ikilemdeydi:",
+      "start": 21.12,
+      "end": 22.16
+    },
+    {
+      "text": "Emre uyup üstlerine",
+      "start": 22.16,
+      "end": 23.2
+    },
+    {
+      "text": "bildirirse nükleer",
+      "start": 23.2,
+      "end": 24.24
+    },
+    {
+      "text": "savaş başlayacak,",
+      "start": 24.24,
+      "end": 25.56
+    },
+    {
+      "text": "bildirmezse ve",
+      "start": 25.56,
+      "end": 26.4
+    },
+    {
+      "text": "füzeler gerçekse",
+      "start": 26.4,
+      "end": 27.44
+    },
+    {
+      "text": "kendi ülkesi yok",
+      "start": 27.68,
+      "end": 28.56
+    },
+    {
+      "text": "olacaktı!",
+      "start": 28.56,
+      "end": 29.12
+    },
+    {
+      "text": "Petrov beynini",
+      "start": 29.653,
+      "end": 30.293
+    },
+    {
+      "text": "kullandı:",
+      "start": 30.293,
+      "end": 31.08
+    },
+    {
+      "text": "Amerika gerçekten",
+      "start": 31.08,
+      "end": 32.08
+    },
+    {
+      "text": "saldırsa beş değil",
+      "start": 32.08,
+      "end": 33.28
+    },
+    {
+      "text": "yüzlerce füze",
+      "start": 33.28,
+      "end": 34.08
+    },
+    {
+      "text": "atardı!",
+      "start": 34.08,
+      "end": 34.96
+    },
+    {
+      "text": "Emre karşı gelip",
+      "start": 34.96,
+      "end": 35.84
+    },
+    {
+      "text": "bunun sistem hatası",
+      "start": 35.84,
+      "end": 36.88
+    },
+    {
+      "text": "olduğunu bildirdi ve",
+      "start": 36.88,
+      "end": 38.08
+    },
+    {
+      "text": "tam yirmi üç",
+      "start": 38.08,
+      "end": 38.8
+    },
+    {
+      "text": "dakika ter içinde",
+      "start": 38.8,
+      "end": 39.84
+    },
+    {
+      "text": "bekledi!",
+      "start": 39.84,
+      "end": 40.56
+    },
+    {
+      "text": "Haklı çıktı!",
+      "start": 40.704,
+      "end": 41.76
+    },
+    {
+      "text": "Uydu, bulutlardan",
+      "start": 41.76,
+      "end": 42.8
+    },
+    {
+      "text": "yansıyan güneş",
+      "start": 42.8,
+      "end": 43.6
+    },
+    {
+      "text": "ışığını füze",
+      "start": 43.6,
+      "end": 44.28
+    },
+    {
+      "text": "sanmıştı!",
+      "start": 44.28,
+      "end": 45.11
+    },
+    {
+      "text": "Ama asıl şok:",
+      "start": 45.11,
+      "end": 46.213
+    },
+    {
+      "text": "Üstlerini utandırdığı",
+      "start": 46.213,
+      "end": 47.24
+    },
+    {
+      "text": "için ödül yerine",
+      "start": 47.24,
+      "end": 48.24
+    },
+    {
+      "text": "evrak hatasından",
+      "start": 48.24,
+      "end": 49.12
+    },
+    {
+      "text": "kınama aldı ve",
+      "start": 49.12,
+      "end": 50.16
+    },
+    {
+      "text": "erken emekli oldu!",
+      "start": 50.16,
+      "end": 51.429
+    },
+    {
+      "text": "İşte bu yüzden,",
+      "start": 51.429,
+      "end": 52.48
+    },
+    {
+      "text": "ekranda beş füze",
+      "start": 52.48,
+      "end": 53.44
+    },
+    {
+      "text": "varken sen olsan",
+      "start": 53.44,
+      "end": 54.48
+    },
+    {
+      "text": "düğmeye basar",
+      "start": 54.48,
+      "end": 55.2
+    },
+    {
+      "text": "mıydın?",
+      "start": 55.2,
+      "end": 55.76
+    }
+  ]
+}

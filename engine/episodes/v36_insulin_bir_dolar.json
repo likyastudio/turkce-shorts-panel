@@ -1,0 +1,740 @@
+{
+  "slug": "v36_insulin_bir_dolar",
+  "title": "Milyarder Olmak Yerine İnsülin Patentini 1 Dolara Satan Doktorlar: 100 Yıl Sonra Ne Oldu?",
+  "mp4_name": "AKILALMAZ_v36_Insulin_Patenti_1_Dolar.mp4",
+  "stability": 0.5,
+  "bpm": 124,
+  "music_seed": 36,
+  "youtube_title": "İnsülin Patentini 1 Dolara Sattılar — 100 Yıl Sonra Şirketler Ne Yaptı? 💉💵 #shorts",
+  "youtube_desc": "1923'te insülini keşfeden Frederick Banting ve ekibi milyarder olabilecekken 'İnsülin dünyaya aittir' deyip patenti Toronto Üniversitesi'ne sadece 1 dolara sattı. Peki 100 yıl sonra aynı ilacın fiyatı neden yüzlerce dolara çıktı?\n\n#Shorts #bilim #tarih #insülin #akılalmaz",
+  "ig_caption": "Milyar doları elinin tersiyle itip 1 dolara imza atar mıydın? Bu ikilemi bir arkadaşına gönder 👇\n\n1923'te insülini keşfeden Frederick Banting, Charles Best ve James Collip patenti herkes erişebilsin diye Toronto Üniversitesi'ne sadece 1 dolara devretti. Yüz yıl sonra ise aynı ilaç dev bir sektöre dönüştü ve fiyatı yüzlerce dolara kadar çıktı. Sen olsan patenti 1 dolara mı verirdin, kendi elinde tutup ucuza mı satardın?\n\n#bilim #tarih #sağlık #akılalmaz",
+  "cover_title": "PATENTİ 1 DOLARA SATTI! BUGÜN...",
+  "flow_prompt": "1923 vintage medical lab, smiling doctor holding glowing insulin vial and single $1 gold coin while red price bars skyrocket behind.",
+  "script_v4": "[excited] Milyarder olabileceğin bir icadın patentini sadece bir dolara satar mıydın? [surprised] İnsülini bulan doktorlar sattı, ama yüz yıl sonra hiç beklemedikleri bir şey oldu! [curious] Bu dev ikilem nasıl tersine döndü? [dramatic] Bin dokuz yüz yirmi üçte Kanadalı doktor Frederick Banting, Charles Best ve James Collip milyonlarca diyabet hastasını kurtaran insülini keşfetti! [serious] Önlerinde iki yol vardı: Patenti ellerinde tutup dünyanın en zenginleri olmak ya da herkesin erişmesi için bedavaya bırakmak! [excited] Banting, bir doktorun hayat kurtaran ilaçtan kâr etmesi ahlaksızlıktır dedi ve üç mucit patenti Toronto Üniversitesi'ne sadece bir dolara devretti! [amused] Banting o yıl Nobel ödülünü kazandı ve bugün yüz elli milyondan fazla insan bu sayede yaşıyor! [surprised] Ama acı ironi: Yıllar sonra ilaç şirketleri formülü yenileyip yeni patentler aldı ve aynı ilacın şişesi üç yüz dolara kadar fırladı! [confident] İşte bu yüzden, sen olsan patenti bir dolara mı verirdin, elinde mi tutardın?",
+  "stage": {
+    "fogColor": "#6da6b8",
+    "skyTop": "#1b4353",
+    "skyMid": "#3a7d8c",
+    "skyBot": "#cde8e5",
+    "groundA": "#dce4ec",
+    "groundB": "#c5d3e0",
+    "stoneA": "#6c7a89",
+    "stoneB": "#566370",
+    "stoneGrout": "#2f3640",
+    "curbColor": "#7f8fa6",
+    "plasterA": "#c9ad70",
+    "plasterB": "#b89b5d",
+    "plasterSpot": "#9e8145",
+    "horizonWall": false,
+    "sign": {
+      "title": "TORONTO • 1923",
+      "subtitle": "İNSÜLİN PATENTİ = $1",
+      "bg": "#114b34",
+      "border": "#ffd60a",
+      "titleColor": "#ffd60a",
+      "subColor": "#ffffff"
+    },
+    "boards": [
+      {
+        "header": "1923 • TORONTO ÜNİVERSİTESİ",
+        "line1": "BANTING · BEST · COLLIP İNSÜLİNİ BULDU!",
+        "line2": "MİLYARDER OLMAK YERİNE $1'A DEVRETTİLER!",
+        "line3": "\"İNSÜLİN BANA DEĞİL, DÜNYAYA AİT!\"",
+        "bg": "#114b34",
+        "accent": "#51cf66",
+        "headerColor": "#ffd60a",
+        "desk": true
+      },
+      {
+        "header": "150+ MİLYON HAYAT KURTULDU!",
+        "line1": "BANTING 32 YAŞINDA NOBEL ALDI!",
+        "line2": "ÖDÜL PARASINI EKİBİYLE PAYLAŞTI!",
+        "line3": "AMA 100 YIL SONRA NE OLDU?",
+        "bg": "#0c3c78",
+        "accent": "#4dabf7",
+        "headerColor": "#ffd60a",
+        "desk": false
+      },
+      {
+        "header": "1 DOLARLIK PATENT → 300 DOLAR!",
+        "line1": "ŞİRKETLER YENİ FORMÜLLERİ PATENTLEDİ!",
+        "line2": "FİYATLAR YÜZLERCE DOLARA FIRLADI!",
+        "line3": "SEN OLSAN 1 DOLARA VERİR MİYDİN?",
+        "bg": "#9b111e",
+        "accent": "#ff6b6b",
+        "headerColor": "#ffd60a",
+        "desk": true
+      }
+    ]
+  },
+  "heroProp": {
+    "kind": "insulin_lab"
+  },
+  "characters": [
+    {
+      "id": "banting",
+      "coat": "#f8f9fa",
+      "pants": "#343a40",
+      "skin": "#f5cbb0",
+      "hat": "hair",
+      "hatColor": "#5c4033",
+      "glasses": "round",
+      "collar": true,
+      "collarColor": "#4dabf7",
+      "tie": "#1d3557",
+      "seed": 36
+    },
+    {
+      "id": "patron",
+      "coat": "#212529",
+      "pants": "#121417",
+      "skin": "#f4c298",
+      "hat": "hair",
+      "hatColor": "#868e96",
+      "glasses": "shades",
+      "collar": true,
+      "collarColor": "#ffffff",
+      "tie": "#e63946",
+      "seed": 46
+    }
+  ],
+  "fx": {
+    "year": {
+      "year": "1923",
+      "place": "TORONTO"
+    },
+    "mark": {
+      "symbol": "?",
+      "bg": "#ffd60a"
+    },
+    "badges": {
+      "hookBadge": {
+        "top": "1 DOLAR!",
+        "bottom": "MİLYAR YERİNE $1!",
+        "bg": "#40c057",
+        "fg": "#1b141c"
+      },
+      "board1Badge": {
+        "top": "NOBEL ÖDÜLÜ!",
+        "bottom": "DÜNYAYA HEDİYE!",
+        "bg": "#ffd60a",
+        "fg": "#1b141c"
+      },
+      "board2Badge": {
+        "top": "150 MİLYON CAN!",
+        "bottom": "BÜYÜK İRONİ...",
+        "bg": "#22b8cf",
+        "fg": "#1b141c"
+      },
+      "recordBadge": {
+        "top": "$1 → $300!",
+        "bottom": "SEN NE YAPARDIN?",
+        "bg": "#e63946",
+        "fg": "#ffffff"
+      }
+    }
+  },
+  "scenes": [
+    {
+      "id": "s0",
+      "note": "s0 Hook",
+      "fallback_frac": 0.0,
+      "flash": false,
+      "camA": [
+        0.0,
+        2.02,
+        6.15
+      ],
+      "camB": [
+        0.0,
+        2.1,
+        5.65
+      ],
+      "lookA": [
+        0.0,
+        1.98,
+        -2.2
+      ],
+      "lookB": [
+        0.0,
+        2.06,
+        -2.2
+      ],
+      "focusDist": 5.8,
+      "focusRange": 3.0,
+      "maxBlur": 2.2,
+      "actors": {
+        "banting": {
+          "x": -0.62,
+          "z": 0.2,
+          "face": "smile",
+          "armL": "up",
+          "armR": "point",
+          "talk": true
+        },
+        "patron": {
+          "x": 0.62,
+          "z": 0.2,
+          "face": "shock",
+          "armL": "up",
+          "armR": "hip",
+          "sweat": true,
+          "talk": false
+        }
+      },
+      "fx": [
+        {
+          "id": "hookBadge",
+          "pos": [
+            0.68,
+            3.68,
+            -1.6
+          ],
+          "scale": 0.85,
+          "delay": 0.05,
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "note": "s1 Flash",
+      "anchor": "İnsülini bulan",
+      "fallback_frac": 0.12,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [
+        180.0,
+        2.15,
+        4.95
+      ],
+      "camB": [
+        180.0,
+        2.22,
+        4.5
+      ],
+      "lookA": [
+        180.0,
+        2.12,
+        -4.4
+      ],
+      "lookB": [
+        180.0,
+        2.2,
+        -4.4
+      ],
+      "focusDist": 6.5,
+      "focusRange": 5.0,
+      "maxBlur": 1.3,
+      "actors": {
+        "banting": {
+          "x": 179.42,
+          "z": -0.65,
+          "face": "shock",
+          "armL": "facepalm",
+          "armR": "up",
+          "sweat": true,
+          "talk": true
+        },
+        "patron": {
+          "x": 180.58,
+          "z": -0.65,
+          "face": "smug",
+          "armL": "hip",
+          "armR": "wave",
+          "talk": false
+        }
+      },
+      "fx": [
+        {
+          "id": "board2Badge",
+          "pos": [
+            180.0,
+            1.72,
+            -2.6
+          ],
+          "scale": 0.74,
+          "delay": 0.12,
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "note": "s2 ?",
+      "anchor": "Bu dev ikilem",
+      "fallback_frac": 0.2,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [
+        0.1,
+        1.92,
+        4.75
+      ],
+      "camB": [
+        0.1,
+        1.98,
+        4.25
+      ],
+      "lookA": [
+        0.1,
+        1.88,
+        -2.0
+      ],
+      "lookB": [
+        0.1,
+        1.94,
+        -2.0
+      ],
+      "focusDist": 4.5,
+      "focusRange": 2.4,
+      "maxBlur": 2.6,
+      "actors": {
+        "banting": {
+          "x": 0.1,
+          "z": 0.2,
+          "face": "nervous",
+          "armL": "shrug",
+          "armR": "shrug",
+          "talk": true
+        },
+        "patron": {
+          "hidden": true
+        }
+      },
+      "fx": [
+        {
+          "id": "mark",
+          "pos": [
+            0.15,
+            2.92,
+            -0.25
+          ],
+          "scale": 0.8,
+          "delay": 0.1,
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "note": "s3 Year",
+      "anchor": "Bin dokuz yüz yirmi",
+      "fallback_frac": 0.28,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [
+        0.0,
+        2.05,
+        5.95
+      ],
+      "camB": [
+        0.0,
+        2.0,
+        5.45
+      ],
+      "lookA": [
+        0.0,
+        2.02,
+        -2.2
+      ],
+      "lookB": [
+        0.0,
+        1.98,
+        -2.2
+      ],
+      "focusDist": 6.0,
+      "focusRange": 5.5,
+      "maxBlur": 1.2,
+      "actors": {
+        "banting": {
+          "x": -0.6,
+          "z": 0.2,
+          "face": "grin",
+          "armL": "up",
+          "armR": "point",
+          "propR": "clipboard",
+          "talk": true
+        },
+        "patron": {
+          "x": 0.6,
+          "z": 0.2,
+          "face": "smug",
+          "armL": "hip",
+          "armR": "hip",
+          "talk": false
+        }
+      },
+      "fx": [
+        {
+          "id": "year",
+          "pos": [
+            0.55,
+            3.05,
+            -1.6
+          ],
+          "scale": 0.88,
+          "delay": 0.14,
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "note": "s4 Board1",
+      "anchor": "Önlerinde iki yol",
+      "fallback_frac": 0.41,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [
+        60.0,
+        2.15,
+        4.95
+      ],
+      "camB": [
+        60.0,
+        2.22,
+        4.45
+      ],
+      "lookA": [
+        60.0,
+        2.12,
+        -4.4
+      ],
+      "lookB": [
+        60.0,
+        2.2,
+        -4.4
+      ],
+      "focusDist": 6.5,
+      "focusRange": 5.5,
+      "maxBlur": 1.1,
+      "actors": {
+        "banting": {
+          "x": 59.42,
+          "z": -0.65,
+          "face": "smile",
+          "armL": "up",
+          "armR": "point",
+          "propR": "scroll",
+          "talk": true
+        },
+        "patron": {
+          "x": 60.58,
+          "z": -0.65,
+          "face": "shock",
+          "armL": "up",
+          "armR": "up",
+          "sweat": true,
+          "talk": false
+        }
+      },
+      "fx": [
+        {
+          "id": "board1Badge",
+          "pos": [
+            60.0,
+            1.72,
+            -2.6
+          ],
+          "scale": 0.74,
+          "delay": 0.18,
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "note": "s5 Board2a",
+      "anchor": "Banting, bir doktorun",
+      "fallback_frac": 0.54,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [
+        120.0,
+        2.12,
+        4.85
+      ],
+      "camB": [
+        120.0,
+        2.18,
+        4.35
+      ],
+      "lookA": [
+        120.0,
+        2.14,
+        -4.4
+      ],
+      "lookB": [
+        120.0,
+        2.22,
+        -4.4
+      ],
+      "focusDist": 6.2,
+      "focusRange": 5.5,
+      "maxBlur": 1.1,
+      "actors": {
+        "banting": {
+          "x": 119.42,
+          "z": -0.65,
+          "face": "grin",
+          "armL": "up",
+          "armR": "wave",
+          "hop": 8,
+          "talk": true
+        },
+        "patron": {
+          "x": 120.58,
+          "z": -0.65,
+          "face": "pained",
+          "armL": "facepalm",
+          "armR": "hip",
+          "talk": false
+        }
+      }
+    },
+    {
+      "id": "s6",
+      "note": "s6 Board2b",
+      "anchor": "Banting o yıl",
+      "fallback_frac": 0.67,
+      "flash": false,
+      "camA": [
+        120.0,
+        2.18,
+        4.45
+      ],
+      "camB": [
+        120.0,
+        2.12,
+        4.85
+      ],
+      "lookA": [
+        120.0,
+        2.18,
+        -4.4
+      ],
+      "lookB": [
+        120.0,
+        2.12,
+        -4.4
+      ],
+      "focusDist": 6.2,
+      "focusRange": 5.5,
+      "maxBlur": 1.1,
+      "actors": {
+        "banting": {
+          "x": 119.42,
+          "z": -0.65,
+          "face": "grin",
+          "armL": "up",
+          "armR": "up",
+          "hop": 10,
+          "talk": true
+        },
+        "patron": {
+          "x": 120.58,
+          "z": -0.65,
+          "face": "smug",
+          "armL": "hip",
+          "armR": "point",
+          "talk": false
+        }
+      },
+      "fx": [
+        {
+          "id": "board2Badge",
+          "pos": [
+            120.0,
+            1.72,
+            -2.6
+          ],
+          "scale": 0.76,
+          "delay": 0.14,
+          "sfx": "boing"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "note": "s7 Board3a",
+      "anchor": "Ama acı ironi",
+      "fallback_frac": 0.78,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [
+        180.0,
+        2.12,
+        5.05
+      ],
+      "camB": [
+        180.0,
+        2.2,
+        4.55
+      ],
+      "lookA": [
+        180.0,
+        2.14,
+        -4.4
+      ],
+      "lookB": [
+        180.0,
+        2.22,
+        -4.4
+      ],
+      "focusDist": 6.4,
+      "focusRange": 5.5,
+      "maxBlur": 1.0,
+      "actors": {
+        "banting": {
+          "x": 179.42,
+          "z": -0.65,
+          "face": "shock",
+          "armL": "facepalm",
+          "armR": "up",
+          "sweat": true,
+          "talk": true
+        },
+        "patron": {
+          "x": 180.58,
+          "z": -0.65,
+          "face": "smug",
+          "armL": "wave",
+          "armR": "hip",
+          "talk": false
+        }
+      }
+    },
+    {
+      "id": "s8",
+      "note": "s8 Board3b",
+      "anchor": "üç yüz dolara",
+      "fallback_frac": 0.86,
+      "flash": false,
+      "camA": [
+        180.0,
+        2.2,
+        4.55
+      ],
+      "camB": [
+        180.0,
+        2.16,
+        4.75
+      ],
+      "lookA": [
+        180.0,
+        2.22,
+        -4.4
+      ],
+      "lookB": [
+        180.0,
+        2.18,
+        -4.4
+      ],
+      "focusDist": 6.4,
+      "focusRange": 5.5,
+      "maxBlur": 1.0,
+      "actors": {
+        "banting": {
+          "x": 179.42,
+          "z": -0.65,
+          "face": "pained",
+          "armL": "up",
+          "armR": "point",
+          "sweat": true,
+          "talk": true
+        },
+        "patron": {
+          "x": 180.58,
+          "z": -0.65,
+          "face": "grin",
+          "armL": "up",
+          "armR": "up",
+          "hop": 10,
+          "talk": false
+        }
+      },
+      "fx": [
+        {
+          "id": "recordBadge",
+          "pos": [
+            180.0,
+            1.72,
+            -2.6
+          ],
+          "scale": 0.78,
+          "delay": 0.12,
+          "sfx": "ding"
+        }
+      ],
+      "sparkles": [
+        180.0,
+        1.72,
+        -2.5
+      ]
+    },
+    {
+      "id": "s9",
+      "note": "s9 Loop",
+      "anchor": "İşte bu yüzden",
+      "fallback_frac": 0.93,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [
+        0.0,
+        2.1,
+        5.75
+      ],
+      "camB": [
+        0.0,
+        2.02,
+        6.15
+      ],
+      "lookA": [
+        0.0,
+        2.06,
+        -2.2
+      ],
+      "lookB": [
+        0.0,
+        1.98,
+        -2.2
+      ],
+      "focusDist": 5.8,
+      "focusRange": 3.0,
+      "maxBlur": 2.2,
+      "actors": {
+        "banting": {
+          "x": -0.62,
+          "z": 0.2,
+          "face": "smile",
+          "armL": "up",
+          "armR": "point",
+          "talk": true
+        },
+        "patron": {
+          "x": 0.62,
+          "z": 0.2,
+          "face": "shock",
+          "armL": "up",
+          "armR": "hip",
+          "sweat": true,
+          "talk": false
+        }
+      },
+      "fx": [
+        {
+          "id": "hookBadge",
+          "pos": [
+            0.68,
+            3.68,
+            -1.6
+          ],
+          "scale": 0.85,
+          "delay": 0.05,
+          "sfx": "pop"
+        }
+      ]
+    }
+  ]
+}

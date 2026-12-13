@@ -1,0 +1,739 @@
+{
+  "slug": "v34_stanislav_petrov_1983",
+  "title": "Ekranda 5 Nükleer Füze Varken Emre Karşı Gelip Dünyayı Kurtaran Adam: Stanislav Petrov!",
+  "mp4_name": "AKILALMAZ_v34_Stanislav_Petrov_5_Fuze_Ikilemi.mp4",
+  "stability": 0.5,
+  "bpm": 126,
+  "music_seed": 34,
+  "youtube_title": "Ekranda 5 Nükleer Füze Var, 5 Dakikan Var — Basar mıydın? 🚨☢️ #shorts",
+  "youtube_desc": "26 Eylül 1983 gecesi Sovyet erken uyarı ekranı ABD'den 5 nükleer füze fırlatıldığını gösterdi. Nöbetçi subay Stanislav Petrov emre uyup misilleme başlatmak yerine 'yanlış alarm' dedi — güneşin bulutlardan yansımasıymış! Ödül yerine kınama aldı.\n\n#Shorts #tarih #soğuksavaş #ikilem #akılalmaz",
+  "ig_caption": "Soğukkanlılığına güvendiğin o arkadaşına gönder: 5 dakikan olsa düğmeye basar mıydın? 👇\n\n26 Eylül 1983 gecesi Sovyet radar ekranında ABD'den gelen 5 nükleer füze alarmı çaldı. Protokole göre Stanislav Petrov hemen üstlerine bildirip nükleer misilleme başlatmalıydı. O ise emri çiğneyip 'sistem hatası' dedi ve 23 dakika boyunca bekledi. Alarm güneş ışığının bulutlardan yansıması çıktı — ama ödül yerine evrak hatasından kınama aldı.\n\n#tarih #soğuksavaş #gerçekhikaye #akılalmaz",
+  "cover_title": "5 FÜZE ALARMI! DÜĞMEYE BASMADI!",
+  "flow_prompt": "1983 dark Soviet bunker, sweating officer hovering hand over red button, radar showing 5 red missile arcs.",
+  "script_v4": "[dramatic] Ekranda ülkene doğru gelen beş nükleer füze var ve karar vermek için sadece dakikaların kaldı! [surprised] Bir adam emre karşı gelip düğmeye basmadı ve Üçüncü Dünya Savaşı'nı tek başına durdurdu! [curious] Peki ödül olarak ne aldı? [dramatic] Yirmi altı Eylül bin dokuz yüz seksen üç gecesi, Sovyet nükleer erken uyarı merkezinde sirenler çaldı! [serious] Nöbetçi subay Stanislav Petrov imkânsız bir ikilemdeydi: Emre uyup üstlerine bildirirse nükleer savaş başlayacak, bildirmezse ve füzeler gerçekse kendi ülkesi yok olacaktı! [excited] Petrov beynini kullandı: Amerika gerçekten saldırsa beş değil yüzlerce füze atardı! Emre karşı gelip bunun sistem hatası olduğunu bildirdi ve tam yirmi üç dakika ter içinde bekledi! [amused] Haklı çıktı! Uydu, bulutlardan yansıyan güneş ışığını füze sanmıştı! [surprised] Ama asıl şok: Üstlerini utandırdığı için ödül yerine evrak hatasından kınama aldı ve erken emekli oldu! [confident] İşte bu yüzden, ekranda beş füze varken sen olsan düğmeye basar mıydın?",
+  "stage": {
+    "fogColor": "#1c2541",
+    "skyTop": "#0b132b",
+    "skyMid": "#1c2541",
+    "skyBot": "#3a506b",
+    "groundA": "#2b3545",
+    "groundB": "#1f2733",
+    "stoneA": "#6c7a89",
+    "stoneB": "#566370",
+    "stoneGrout": "#2f3640",
+    "curbColor": "#7f8fa6",
+    "plasterA": "#c9ad70",
+    "plasterB": "#b89b5d",
+    "plasterSpot": "#9e8145",
+    "horizonWall": false,
+    "sign": {
+      "title": "MOSKOVA • 1983",
+      "subtitle": "26 EYLÜL • 5 FÜZE ALARMI",
+      "bg": "#9b111e",
+      "border": "#ffd60a",
+      "titleColor": "#ffd60a",
+      "subColor": "#ffffff"
+    },
+    "boards": [
+      {
+        "header": "26 EYLÜL 1983 • GECE 00:15",
+        "line1": "OKO UYDUSU: \"5 ABD FÜZESİ GELDİ!\"",
+        "line2": "PROTOKOL: HEMEN MİSİLLEME BİLDİR!",
+        "line3": "EMRE UY MU, RİSK AL MI?",
+        "bg": "#9b111e",
+        "accent": "#ff6b6b",
+        "headerColor": "#ffd60a",
+        "desk": true
+      },
+      {
+        "header": "EMRİ ÇİĞNEYİP 23 DK BEKLEDİ!",
+        "line1": "\"SALDIRI 5 FÜZEYLE BAŞLAMAZ!\"",
+        "line2": "SİSTEM HATASI DEDİ · SAVAŞ DURDU!",
+        "line3": "SEBEP: BULUTTAKİ GÜNEŞ YANSIMASI!",
+        "bg": "#0c3c78",
+        "accent": "#4dabf7",
+        "headerColor": "#ffd60a",
+        "desk": false
+      },
+      {
+        "header": "ÖDÜL YERİNE KINAMA ALDI!",
+        "line1": "ÜSTLERİNİ UTANDIRDI · GİZLİ TUTULDU!",
+        "line2": "HİKÂYE ANCAK 1998'DE ORTAYA ÇIKTI!",
+        "line3": "SEN OLSAN DÜĞMEYE BASAR MIYDIN?",
+        "bg": "#114b34",
+        "accent": "#51cf66",
+        "headerColor": "#ffd60a",
+        "desk": true
+      }
+    ]
+  },
+  "heroProp": {
+    "kind": "petrov_bunker"
+  },
+  "characters": [
+    {
+      "id": "petrov",
+      "coat": "#3b5249",
+      "pants": "#25332d",
+      "skin": "#f5cbb0",
+      "hat": "beanie",
+      "hatColor": "#2b3a34",
+      "collar": true,
+      "collarColor": "#ffd60a",
+      "seed": 34
+    },
+    {
+      "id": "komutan",
+      "coat": "#6b1d1d",
+      "pants": "#2b1b12",
+      "skin": "#f0b68a",
+      "hat": "hair",
+      "hatColor": "#868e96",
+      "glasses": "round",
+      "collar": true,
+      "collarColor": "#ffd60a",
+      "seed": 44
+    }
+  ],
+  "fx": {
+    "year": {
+      "year": "1983",
+      "place": "MOSKOVA"
+    },
+    "mark": {
+      "symbol": "?",
+      "bg": "#ffd60a"
+    },
+    "badges": {
+      "hookBadge": {
+        "top": "5 NÜKLEER FÜZE!",
+        "bottom": "BASAR MIYDIN?!",
+        "bg": "#e63946",
+        "fg": "#ffffff"
+      },
+      "board1Badge": {
+        "top": "23 DAKİKA!",
+        "bottom": "DÜNYANIN KADERİ!",
+        "bg": "#ffd60a",
+        "fg": "#1b141c"
+      },
+      "board2Badge": {
+        "top": "YANLIŞ ALARM!",
+        "bottom": "GÜNEŞ YANSIMASI!",
+        "bg": "#22b8cf",
+        "fg": "#1b141c"
+      },
+      "recordBadge": {
+        "top": "ÖDÜL YOK!",
+        "bottom": "KINAMA ALDI!",
+        "bg": "#40c057",
+        "fg": "#1b141c"
+      }
+    }
+  },
+  "scenes": [
+    {
+      "id": "s0",
+      "note": "s0 Hook",
+      "fallback_frac": 0.0,
+      "flash": false,
+      "camA": [
+        0.0,
+        2.02,
+        6.15
+      ],
+      "camB": [
+        0.0,
+        2.1,
+        5.65
+      ],
+      "lookA": [
+        0.0,
+        1.98,
+        -2.2
+      ],
+      "lookB": [
+        0.0,
+        2.06,
+        -2.2
+      ],
+      "focusDist": 5.8,
+      "focusRange": 3.0,
+      "maxBlur": 2.2,
+      "actors": {
+        "petrov": {
+          "x": -0.62,
+          "z": 0.2,
+          "face": "shock",
+          "armL": "up",
+          "armR": "point",
+          "sweat": true,
+          "talk": true
+        },
+        "komutan": {
+          "x": 0.62,
+          "z": 0.2,
+          "face": "stern",
+          "armL": "point",
+          "armR": "up",
+          "talk": false
+        }
+      },
+      "fx": [
+        {
+          "id": "hookBadge",
+          "pos": [
+            0.68,
+            3.68,
+            -1.6
+          ],
+          "scale": 0.85,
+          "delay": 0.05,
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "note": "s1 Flash",
+      "anchor": "Bir adam emre",
+      "fallback_frac": 0.12,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [
+        180.0,
+        2.15,
+        4.95
+      ],
+      "camB": [
+        180.0,
+        2.22,
+        4.5
+      ],
+      "lookA": [
+        180.0,
+        2.12,
+        -4.4
+      ],
+      "lookB": [
+        180.0,
+        2.2,
+        -4.4
+      ],
+      "focusDist": 6.5,
+      "focusRange": 5.0,
+      "maxBlur": 1.3,
+      "actors": {
+        "petrov": {
+          "x": 179.42,
+          "z": -0.65,
+          "face": "stern",
+          "armL": "up",
+          "armR": "hip",
+          "sweat": true,
+          "talk": true
+        },
+        "komutan": {
+          "x": 180.58,
+          "z": -0.65,
+          "face": "shock",
+          "armL": "facepalm",
+          "armR": "up",
+          "talk": false
+        }
+      },
+      "fx": [
+        {
+          "id": "board2Badge",
+          "pos": [
+            180.0,
+            1.72,
+            -2.6
+          ],
+          "scale": 0.74,
+          "delay": 0.12,
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "note": "s2 ?",
+      "anchor": "Peki ödül olarak",
+      "fallback_frac": 0.2,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [
+        0.1,
+        1.92,
+        4.75
+      ],
+      "camB": [
+        0.1,
+        1.98,
+        4.25
+      ],
+      "lookA": [
+        0.1,
+        1.88,
+        -2.0
+      ],
+      "lookB": [
+        0.1,
+        1.94,
+        -2.0
+      ],
+      "focusDist": 4.5,
+      "focusRange": 2.4,
+      "maxBlur": 2.6,
+      "actors": {
+        "petrov": {
+          "x": 0.1,
+          "z": 0.2,
+          "face": "nervous",
+          "armL": "shrug",
+          "armR": "shrug",
+          "sweat": true,
+          "talk": true
+        },
+        "komutan": {
+          "hidden": true
+        }
+      },
+      "fx": [
+        {
+          "id": "mark",
+          "pos": [
+            0.15,
+            2.92,
+            -0.25
+          ],
+          "scale": 0.8,
+          "delay": 0.1,
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "note": "s3 Year",
+      "anchor": "Yirmi altı Eylül",
+      "fallback_frac": 0.28,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [
+        0.0,
+        2.05,
+        5.95
+      ],
+      "camB": [
+        0.0,
+        2.0,
+        5.45
+      ],
+      "lookA": [
+        0.0,
+        2.02,
+        -2.2
+      ],
+      "lookB": [
+        0.0,
+        1.98,
+        -2.2
+      ],
+      "focusDist": 6.0,
+      "focusRange": 5.5,
+      "maxBlur": 1.2,
+      "actors": {
+        "petrov": {
+          "x": -0.6,
+          "z": 0.2,
+          "face": "shock",
+          "armL": "up",
+          "armR": "up",
+          "sweat": true,
+          "talk": true
+        },
+        "komutan": {
+          "x": 0.6,
+          "z": 0.2,
+          "face": "stern",
+          "armL": "point",
+          "armR": "hip",
+          "propR": "clipboard",
+          "talk": false
+        }
+      },
+      "fx": [
+        {
+          "id": "year",
+          "pos": [
+            0.55,
+            3.05,
+            -1.6
+          ],
+          "scale": 0.88,
+          "delay": 0.14,
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "note": "s4 Board1",
+      "anchor": "Nöbetçi subay",
+      "fallback_frac": 0.41,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [
+        60.0,
+        2.15,
+        4.95
+      ],
+      "camB": [
+        60.0,
+        2.22,
+        4.45
+      ],
+      "lookA": [
+        60.0,
+        2.12,
+        -4.4
+      ],
+      "lookB": [
+        60.0,
+        2.2,
+        -4.4
+      ],
+      "focusDist": 6.5,
+      "focusRange": 5.5,
+      "maxBlur": 1.1,
+      "actors": {
+        "petrov": {
+          "x": 59.42,
+          "z": -0.65,
+          "face": "nervous",
+          "armL": "facepalm",
+          "armR": "point",
+          "sweat": true,
+          "talk": true
+        },
+        "komutan": {
+          "x": 60.58,
+          "z": -0.65,
+          "face": "stern",
+          "armL": "up",
+          "armR": "point",
+          "talk": false
+        }
+      },
+      "fx": [
+        {
+          "id": "board1Badge",
+          "pos": [
+            60.0,
+            1.72,
+            -2.6
+          ],
+          "scale": 0.74,
+          "delay": 0.18,
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "note": "s5 Board2a",
+      "anchor": "Petrov beynini",
+      "fallback_frac": 0.54,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [
+        120.0,
+        2.12,
+        4.85
+      ],
+      "camB": [
+        120.0,
+        2.18,
+        4.35
+      ],
+      "lookA": [
+        120.0,
+        2.14,
+        -4.4
+      ],
+      "lookB": [
+        120.0,
+        2.22,
+        -4.4
+      ],
+      "focusDist": 6.2,
+      "focusRange": 5.5,
+      "maxBlur": 1.1,
+      "actors": {
+        "petrov": {
+          "x": 119.42,
+          "z": -0.65,
+          "face": "stern",
+          "armL": "up",
+          "armR": "point",
+          "hop": 8,
+          "talk": true
+        },
+        "komutan": {
+          "x": 120.58,
+          "z": -0.65,
+          "face": "shock",
+          "armL": "up",
+          "armR": "hip",
+          "sweat": true,
+          "talk": false
+        }
+      }
+    },
+    {
+      "id": "s6",
+      "note": "s6 Board2b",
+      "anchor": "Haklı çıktı",
+      "fallback_frac": 0.67,
+      "flash": false,
+      "camA": [
+        120.0,
+        2.18,
+        4.45
+      ],
+      "camB": [
+        120.0,
+        2.12,
+        4.85
+      ],
+      "lookA": [
+        120.0,
+        2.18,
+        -4.4
+      ],
+      "lookB": [
+        120.0,
+        2.12,
+        -4.4
+      ],
+      "focusDist": 6.2,
+      "focusRange": 5.5,
+      "maxBlur": 1.1,
+      "actors": {
+        "petrov": {
+          "x": 119.42,
+          "z": -0.65,
+          "face": "grin",
+          "armL": "up",
+          "armR": "wave",
+          "hop": 10,
+          "talk": true
+        },
+        "komutan": {
+          "x": 120.58,
+          "z": -0.65,
+          "face": "pained",
+          "armL": "facepalm",
+          "armR": "hip",
+          "sweat": true,
+          "talk": false
+        }
+      },
+      "fx": [
+        {
+          "id": "board2Badge",
+          "pos": [
+            120.0,
+            1.72,
+            -2.6
+          ],
+          "scale": 0.76,
+          "delay": 0.14,
+          "sfx": "boing"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "note": "s7 Board3a",
+      "anchor": "Ama asıl şok",
+      "fallback_frac": 0.78,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [
+        180.0,
+        2.12,
+        5.05
+      ],
+      "camB": [
+        180.0,
+        2.2,
+        4.55
+      ],
+      "lookA": [
+        180.0,
+        2.14,
+        -4.4
+      ],
+      "lookB": [
+        180.0,
+        2.22,
+        -4.4
+      ],
+      "focusDist": 6.4,
+      "focusRange": 5.5,
+      "maxBlur": 1.0,
+      "actors": {
+        "petrov": {
+          "x": 179.42,
+          "z": -0.65,
+          "face": "pained",
+          "armL": "shrug",
+          "armR": "shrug",
+          "talk": true
+        },
+        "komutan": {
+          "x": 180.58,
+          "z": -0.65,
+          "face": "stern",
+          "armL": "point",
+          "armR": "hip",
+          "propR": "clipboard",
+          "talk": false
+        }
+      }
+    },
+    {
+      "id": "s8",
+      "note": "s8 Board3b",
+      "anchor": "kınama aldı",
+      "fallback_frac": 0.86,
+      "flash": false,
+      "camA": [
+        180.0,
+        2.2,
+        4.55
+      ],
+      "camB": [
+        180.0,
+        2.16,
+        4.75
+      ],
+      "lookA": [
+        180.0,
+        2.22,
+        -4.4
+      ],
+      "lookB": [
+        180.0,
+        2.18,
+        -4.4
+      ],
+      "focusDist": 6.4,
+      "focusRange": 5.5,
+      "maxBlur": 1.0,
+      "actors": {
+        "petrov": {
+          "x": 179.42,
+          "z": -0.65,
+          "face": "smile",
+          "armL": "wave",
+          "armR": "hip",
+          "hop": 8,
+          "talk": true
+        },
+        "komutan": {
+          "x": 180.58,
+          "z": -0.65,
+          "face": "nervous",
+          "armL": "hip",
+          "armR": "hip",
+          "talk": false
+        }
+      },
+      "fx": [
+        {
+          "id": "recordBadge",
+          "pos": [
+            180.0,
+            1.72,
+            -2.6
+          ],
+          "scale": 0.78,
+          "delay": 0.12,
+          "sfx": "ding"
+        }
+      ],
+      "sparkles": [
+        180.0,
+        1.72,
+        -2.5
+      ]
+    },
+    {
+      "id": "s9",
+      "note": "s9 Loop",
+      "anchor": "İşte bu yüzden",
+      "fallback_frac": 0.93,
+      "flash": true,
+      "cutSfx": "whoosh",
+      "camA": [
+        0.0,
+        2.1,
+        5.75
+      ],
+      "camB": [
+        0.0,
+        2.02,
+        6.15
+      ],
+      "lookA": [
+        0.0,
+        2.06,
+        -2.2
+      ],
+      "lookB": [
+        0.0,
+        1.98,
+        -2.2
+      ],
+      "focusDist": 5.8,
+      "focusRange": 3.0,
+      "maxBlur": 2.2,
+      "actors": {
+        "petrov": {
+          "x": -0.62,
+          "z": 0.2,
+          "face": "shock",
+          "armL": "up",
+          "armR": "point",
+          "sweat": true,
+          "talk": true
+        },
+        "komutan": {
+          "x": 0.62,
+          "z": 0.2,
+          "face": "stern",
+          "armL": "point",
+          "armR": "up",
+          "talk": false
+        }
+      },
+      "fx": [
+        {
+          "id": "hookBadge",
+          "pos": [
+            0.68,
+            3.68,
+            -1.6
+          ],
+          "scale": 0.85,
+          "delay": 0.05,
+          "sfx": "pop"
+        }
+      ]
+    }
+  ]
+}

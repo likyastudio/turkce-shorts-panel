@@ -1,0 +1,814 @@
+{
+  "voice_id": "jdpQqF5lMnLWcXlPOnAU",
+  "model": "eleven_v4",
+  "duration": 49.464,
+  "words": [
+    {
+      "word": "Gece",
+      "start": 0.16,
+      "end": 0.4
+    },
+    {
+      "word": "saat",
+      "start": 0.48,
+      "end": 0.72
+    },
+    {
+      "word": "sıfır",
+      "start": 0.88,
+      "end": 1.12
+    },
+    {
+      "word": "iki",
+      "start": 1.2,
+      "end": 1.28
+    },
+    {
+      "word": "on",
+      "start": 1.36,
+      "end": 1.4400000000000002
+    },
+    {
+      "word": "dörtte,",
+      "start": 1.52,
+      "end": 2.16
+    },
+    {
+      "word": "şiddetli",
+      "start": 2.2,
+      "end": 2.64
+    },
+    {
+      "word": "fırtına",
+      "start": 2.72,
+      "end": 3.04
+    },
+    {
+      "word": "yüzünden",
+      "start": 3.093,
+      "end": 3.44
+    },
+    {
+      "word": "tüm",
+      "start": 3.6,
+      "end": 3.76
+    },
+    {
+      "word": "köşkün",
+      "start": 3.84,
+      "end": 4.16
+    },
+    {
+      "word": "elektrikleri",
+      "start": 4.24,
+      "end": 4.72
+    },
+    {
+      "word": "kesildi",
+      "start": 4.8,
+      "end": 5.2
+    },
+    {
+      "word": "ve",
+      "start": 5.52,
+      "end": 5.6
+    },
+    {
+      "word": "tam",
+      "start": 5.76,
+      "end": 5.92
+    },
+    {
+      "word": "o",
+      "start": 6.0,
+      "end": 6.08
+    },
+    {
+      "word": "karanlıkta",
+      "start": 6.08,
+      "end": 6.64
+    },
+    {
+      "word": "kasadaki",
+      "start": 6.8,
+      "end": 7.28
+    },
+    {
+      "word": "elmas",
+      "start": 7.36,
+      "end": 7.68
+    },
+    {
+      "word": "çalındı!",
+      "start": 7.76,
+      "end": 8.48
+    },
+    {
+      "word": "Polis",
+      "start": 8.72,
+      "end": 9.04
+    },
+    {
+      "word": "üç",
+      "start": 9.12,
+      "end": 9.24
+    },
+    {
+      "word": "kişiyi",
+      "start": 9.28,
+      "end": 9.56
+    },
+    {
+      "word": "sorguya",
+      "start": 9.6,
+      "end": 10.0
+    },
+    {
+      "word": "aldı",
+      "start": 10.08,
+      "end": 10.32
+    },
+    {
+      "word": "ama",
+      "start": 10.56,
+      "end": 10.8
+    },
+    {
+      "word": "biri",
+      "start": 10.88,
+      "end": 11.12
+    },
+    {
+      "word": "tek",
+      "start": 11.28,
+      "end": 11.44
+    },
+    {
+      "word": "bir",
+      "start": 11.52,
+      "end": 11.6
+    },
+    {
+      "word": "cümleyle",
+      "start": 11.64,
+      "end": 12.08
+    },
+    {
+      "word": "kendini",
+      "start": 12.12,
+      "end": 12.48
+    },
+    {
+      "word": "ele",
+      "start": 12.56,
+      "end": 12.64
+    },
+    {
+      "word": "verdi!",
+      "start": 12.72,
+      "end": 13.12
+    },
+    {
+      "word": "Şüpheli",
+      "start": 13.584,
+      "end": 13.92
+    },
+    {
+      "word": "A,",
+      "start": 14.0,
+      "end": 14.24
+    },
+    {
+      "word": "Bahçıvan:",
+      "start": 14.48,
+      "end": 15.44
+    },
+    {
+      "word": "Fırtınada",
+      "start": 15.52,
+      "end": 16.0
+    },
+    {
+      "word": "seranın",
+      "start": 16.08,
+      "end": 16.4
+    },
+    {
+      "word": "camı",
+      "start": 16.48,
+      "end": 16.64
+    },
+    {
+      "word": "kırıldı,",
+      "start": 16.72,
+      "end": 17.28
+    },
+    {
+      "word": "el",
+      "start": 17.36,
+      "end": 17.44
+    },
+    {
+      "word": "fenerimle",
+      "start": 17.48,
+      "end": 17.84
+    },
+    {
+      "word": "dışarı",
+      "start": 17.92,
+      "end": 18.16
+    },
+    {
+      "word": "koştum,",
+      "start": 18.24,
+      "end": 18.8
+    },
+    {
+      "word": "kasaya",
+      "start": 18.88,
+      "end": 19.12
+    },
+    {
+      "word": "yaklaşmadım",
+      "start": 19.16,
+      "end": 19.76
+    },
+    {
+      "word": "bile!",
+      "start": 19.813,
+      "end": 20.0
+    },
+    {
+      "word": "Şüpheli",
+      "start": 20.464,
+      "end": 20.72
+    },
+    {
+      "word": "B,",
+      "start": 20.8,
+      "end": 21.28
+    },
+    {
+      "word": "Evin",
+      "start": 21.32,
+      "end": 21.52
+    },
+    {
+      "word": "Misafiri:",
+      "start": 21.64,
+      "end": 22.56
+    },
+    {
+      "word": "Karanlıkta",
+      "start": 22.6,
+      "end": 23.04
+    },
+    {
+      "word": "koridorda",
+      "start": 23.12,
+      "end": 23.52
+    },
+    {
+      "word": "yürürken",
+      "start": 23.6,
+      "end": 24.08
+    },
+    {
+      "word": "elimle",
+      "start": 24.16,
+      "end": 24.48
+    },
+    {
+      "word": "duvarı",
+      "start": 24.52,
+      "end": 24.76
+    },
+    {
+      "word": "yoklayıp",
+      "start": 24.8,
+      "end": 25.2
+    },
+    {
+      "word": "odama",
+      "start": 25.24,
+      "end": 25.44
+    },
+    {
+      "word": "geçtim,",
+      "start": 25.52,
+      "end": 26.08
+    },
+    {
+      "word": "kimseyi",
+      "start": 26.2,
+      "end": 26.48
+    },
+    {
+      "word": "görmedim!",
+      "start": 26.56,
+      "end": 27.2
+    },
+    {
+      "word": "Şüpheli",
+      "start": 27.347,
+      "end": 27.68
+    },
+    {
+      "word": "C,",
+      "start": 27.76,
+      "end": 28.16
+    },
+    {
+      "word": "Aşçı:",
+      "start": 28.24,
+      "end": 29.04
+    },
+    {
+      "word": "Uyku",
+      "start": 29.08,
+      "end": 29.28
+    },
+    {
+      "word": "tutmadı,",
+      "start": 29.36,
+      "end": 30.0
+    },
+    {
+      "word": "mutfağa",
+      "start": 30.08,
+      "end": 30.4
+    },
+    {
+      "word": "inip",
+      "start": 30.44,
+      "end": 30.64
+    },
+    {
+      "word": "mikrodalgada",
+      "start": 30.693,
+      "end": 31.28
+    },
+    {
+      "word": "kendime",
+      "start": 31.32,
+      "end": 31.68
+    },
+    {
+      "word": "süt",
+      "start": 31.733,
+      "end": 31.84
+    },
+    {
+      "word": "ısıttım,",
+      "start": 31.92,
+      "end": 32.48
+    },
+    {
+      "word": "kasa",
+      "start": 32.56,
+      "end": 32.72
+    },
+    {
+      "word": "odasına",
+      "start": 32.8,
+      "end": 33.2
+    },
+    {
+      "word": "hiç",
+      "start": 33.28,
+      "end": 33.44
+    },
+    {
+      "word": "gitmedim!",
+      "start": 33.52,
+      "end": 34.16
+    },
+    {
+      "word": "Beş",
+      "start": 34.297,
+      "end": 34.376999999999995
+    },
+    {
+      "word": "saniyen",
+      "start": 34.4,
+      "end": 34.8
+    },
+    {
+      "word": "başladı!",
+      "start": 34.88,
+      "end": 35.6
+    },
+    {
+      "word": "Videoyu",
+      "start": 35.76,
+      "end": 36.0
+    },
+    {
+      "word": "durdur",
+      "start": 36.08,
+      "end": 36.4
+    },
+    {
+      "word": "ve",
+      "start": 36.44,
+      "end": 36.519999999999996
+    },
+    {
+      "word": "yorumlara",
+      "start": 36.56,
+      "end": 37.04
+    },
+    {
+      "word": "A,",
+      "start": 37.2,
+      "end": 37.6
+    },
+    {
+      "word": "B",
+      "start": 37.72,
+      "end": 37.84
+    },
+    {
+      "word": "ya",
+      "start": 37.92,
+      "end": 38.0
+    },
+    {
+      "word": "da",
+      "start": 38.04,
+      "end": 38.12
+    },
+    {
+      "word": "C",
+      "start": 38.16,
+      "end": 38.32
+    },
+    {
+      "word": "yaz!",
+      "start": 38.4,
+      "end": 38.88
+    },
+    {
+      "word": "Sence",
+      "start": 38.96,
+      "end": 39.12
+    },
+    {
+      "word": "yalancı",
+      "start": 39.2,
+      "end": 39.52
+    },
+    {
+      "word": "kim?",
+      "start": 39.64,
+      "end": 40.08
+    },
+    {
+      "word": "Süre",
+      "start": 40.16,
+      "end": 40.32
+    },
+    {
+      "word": "doldu!",
+      "start": 40.4,
+      "end": 41.04
+    },
+    {
+      "word": "Cevap",
+      "start": 41.08,
+      "end": 41.44
+    },
+    {
+      "word": "C,",
+      "start": 41.6,
+      "end": 42.0
+    },
+    {
+      "word": "Aşçı!",
+      "start": 42.08,
+      "end": 42.8
+    },
+    {
+      "word": "Çünkü",
+      "start": 42.84,
+      "end": 43.12
+    },
+    {
+      "word": "fırtına",
+      "start": 43.16,
+      "end": 43.44
+    },
+    {
+      "word": "yüzünden",
+      "start": 43.52,
+      "end": 43.92
+    },
+    {
+      "word": "tüm",
+      "start": 44.0,
+      "end": 44.16
+    },
+    {
+      "word": "köşkte",
+      "start": 44.24,
+      "end": 44.56
+    },
+    {
+      "word": "elektrikler",
+      "start": 44.64,
+      "end": 45.04
+    },
+    {
+      "word": "kesikti",
+      "start": 45.12,
+      "end": 45.6
+    },
+    {
+      "word": "—",
+      "start": 45.92,
+      "end": 46.0
+    },
+    {
+      "word": "elektrik",
+      "start": 46.027,
+      "end": 46.32
+    },
+    {
+      "word": "yokken",
+      "start": 46.4,
+      "end": 46.72
+    },
+    {
+      "word": "mikrodalgada",
+      "start": 46.8,
+      "end": 47.36
+    },
+    {
+      "word": "süt",
+      "start": 47.44,
+      "end": 47.6
+    },
+    {
+      "word": "ısıtamazsın!",
+      "start": 47.68,
+      "end": 48.56
+    },
+    {
+      "word": "Doğru",
+      "start": 48.6,
+      "end": 48.8
+    },
+    {
+      "word": "bildin",
+      "start": 48.88,
+      "end": 49.04
+    },
+    {
+      "word": "mi?",
+      "start": 49.12,
+      "end": 49.52
+    }
+  ],
+  "chunks": [
+    {
+      "text": "Gece saat sıfır",
+      "start": 0.16,
+      "end": 1.2
+    },
+    {
+      "text": "iki on dörtte,",
+      "start": 1.2,
+      "end": 2.2
+    },
+    {
+      "text": "şiddetli fırtına",
+      "start": 2.2,
+      "end": 3.093
+    },
+    {
+      "text": "yüzünden tüm köşkün",
+      "start": 3.093,
+      "end": 4.24
+    },
+    {
+      "text": "elektrikleri kesildi",
+      "start": 4.24,
+      "end": 5.2
+    },
+    {
+      "text": "ve tam o",
+      "start": 5.52,
+      "end": 6.08
+    },
+    {
+      "text": "karanlıkta kasadaki",
+      "start": 6.08,
+      "end": 7.36
+    },
+    {
+      "text": "elmas çalındı!",
+      "start": 7.36,
+      "end": 8.48
+    },
+    {
+      "text": "Polis üç kişiyi",
+      "start": 8.72,
+      "end": 9.6
+    },
+    {
+      "text": "sorguya aldı ama",
+      "start": 9.6,
+      "end": 10.88
+    },
+    {
+      "text": "biri tek bir",
+      "start": 10.88,
+      "end": 11.64
+    },
+    {
+      "text": "cümleyle kendini ele",
+      "start": 11.64,
+      "end": 12.72
+    },
+    {
+      "text": "verdi!",
+      "start": 12.72,
+      "end": 13.12
+    },
+    {
+      "text": "Şüpheli A, Bahçıvan:",
+      "start": 13.584,
+      "end": 15.52
+    },
+    {
+      "text": "Fırtınada seranın",
+      "start": 15.52,
+      "end": 16.48
+    },
+    {
+      "text": "camı kırıldı, el",
+      "start": 16.48,
+      "end": 17.48
+    },
+    {
+      "text": "fenerimle dışarı",
+      "start": 17.48,
+      "end": 18.24
+    },
+    {
+      "text": "koştum, kasaya",
+      "start": 18.24,
+      "end": 19.16
+    },
+    {
+      "text": "yaklaşmadım bile!",
+      "start": 19.16,
+      "end": 20.0
+    },
+    {
+      "text": "Şüpheli B, Evin",
+      "start": 20.464,
+      "end": 21.64
+    },
+    {
+      "text": "Misafiri:",
+      "start": 21.64,
+      "end": 22.6
+    },
+    {
+      "text": "Karanlıkta koridorda",
+      "start": 22.6,
+      "end": 23.6
+    },
+    {
+      "text": "yürürken elimle",
+      "start": 23.6,
+      "end": 24.52
+    },
+    {
+      "text": "duvarı yoklayıp",
+      "start": 24.52,
+      "end": 25.24
+    },
+    {
+      "text": "odama geçtim,",
+      "start": 25.24,
+      "end": 26.2
+    },
+    {
+      "text": "kimseyi görmedim!",
+      "start": 26.2,
+      "end": 27.2
+    },
+    {
+      "text": "Şüpheli C, Aşçı:",
+      "start": 27.347,
+      "end": 29.08
+    },
+    {
+      "text": "Uyku tutmadı,",
+      "start": 29.08,
+      "end": 30.08
+    },
+    {
+      "text": "mutfağa inip",
+      "start": 30.08,
+      "end": 30.693
+    },
+    {
+      "text": "mikrodalgada kendime",
+      "start": 30.693,
+      "end": 31.733
+    },
+    {
+      "text": "süt ısıttım, kasa",
+      "start": 31.733,
+      "end": 32.8
+    },
+    {
+      "text": "odasına hiç",
+      "start": 32.8,
+      "end": 33.52
+    },
+    {
+      "text": "gitmedim!",
+      "start": 33.52,
+      "end": 34.297
+    },
+    {
+      "text": "Beş saniyen başladı!",
+      "start": 34.297,
+      "end": 35.6
+    },
+    {
+      "text": "Videoyu durdur ve",
+      "start": 35.76,
+      "end": 36.56
+    },
+    {
+      "text": "yorumlara A, B",
+      "start": 36.56,
+      "end": 37.92
+    },
+    {
+      "text": "ya da C",
+      "start": 37.92,
+      "end": 38.4
+    },
+    {
+      "text": "yaz!",
+      "start": 38.4,
+      "end": 38.96
+    },
+    {
+      "text": "Sence yalancı kim?",
+      "start": 38.96,
+      "end": 40.16
+    },
+    {
+      "text": "Süre doldu!",
+      "start": 40.16,
+      "end": 41.08
+    },
+    {
+      "text": "Cevap C, Aşçı!",
+      "start": 41.08,
+      "end": 42.84
+    },
+    {
+      "text": "Çünkü fırtına",
+      "start": 42.84,
+      "end": 43.52
+    },
+    {
+      "text": "yüzünden tüm köşkte",
+      "start": 43.52,
+      "end": 44.64
+    },
+    {
+      "text": "elektrikler kesikti",
+      "start": 44.64,
+      "end": 45.6
+    },
+    {
+      "text": "— elektrik yokken",
+      "start": 45.92,
+      "end": 46.8
+    },
+    {
+      "text": "mikrodalgada süt",
+      "start": 46.8,
+      "end": 47.68
+    },
+    {
+      "text": "ısıtamazsın!",
+      "start": 47.68,
+      "end": 48.6
+    },
+    {
+      "text": "Doğru bildin mi?",
+      "start": 48.6,
+      "end": 49.52
+    }
+  ]
+}

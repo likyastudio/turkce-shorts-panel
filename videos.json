@@ -993,6 +993,34 @@
     "duration": 54.97
   },
   {
+    "slug": "v37_gizem_sorgu_elmas",
+    "title": "Gece 02:14 Köşk Soygunu: 3 Şüpheli Sorguda — Tek Kelimeyle Kendini Ele Veren Yalancı Kim?",
+    "status": "Hazır",
+    "script": "Gece saat sıfır iki on dörtte, şiddetli fırtına yüzünden tüm köşkün elektrikleri kesildi ve tam o karanlıkta kasadaki elmas çalındı! Polis üç kişiyi sorguya aldı ama biri tek bir cümleyle kendini ele verdi! Şüpheli A, Bahçıvan: Fırtınada seranın camı kırıldı, el fenerimle dışarı koştum, kasaya yaklaşmadım bile! Şüpheli B, Evin Misafiri: Karanlıkta koridorda yürürken elimle duvarı yoklayıp odama geçtim, kimseyi görmedim! Şüpheli C, Aşçı: Uyku tutmadı, mutfağa inip mikrodalgada kendime süt ısıttım, kasa odasına hiç gitmedim! Beş saniyen başladı! Videoyu durdur ve yorumlara A, B ya da C yaz! Sence yalancı kim? Süre doldu! Cevap C, Aşçı! Çünkü fırtına yüzünden tüm köşkte elektrikler kesikti — elektrik yokken mikrodalgada süt ısıtamazsın! Doğru bildin mi?",
+    "meta": {
+      "youtube": {
+        "title": "3 Şüpheli Sorguda — %92 Yalancıyı Bulamıyor! 🕵️‍♂️🔦 #shorts",
+        "description": "Gece 02:14'te şiddetli fırtına yüzünden köşkün elektrikleri kesildi ve tam o karanlıkta kasadaki elmas çalındı. Üç şüpheli sorguya alındı ama biri tek bir cümleyle kendini ele verdi! 5 saniyede yalancıyı bulabilecek misin?\n\n#Shorts #gizem #dedektif #test #akılalmaz"
+      },
+      "instagram": {
+        "caption": "Dedektiflik zekâsına güvendiğin o arkadaşına gönder — 5 saniyede bulabilecek mi? 👇\n\nGece 02:14'te fırtına yüzünden köşkün elektrikleri kesildi ve kasadaki elmas çalındı. Üç şüpheli sorguda: A Bahçıvan, B Misafir, C Aşçı. Biri tek bir detayla kendini ele verdi! Cevabını duymadan önce yorumlara A, B ya da C yaz.\n\n#gizem #bulmaca #dedektif #akılalmaz"
+      },
+      "cover_title": "YALANCI KİM? %92 YANILIYOR!",
+      "flow_prompt": "Dark neo-noir detective interrogation room, sly chef holding ceramic mug under single hanging lamp, moody thriller lighting."
+    },
+    "words": 113,
+    "frames": 1494,
+    "voice": "files/v37_gizem_sorgu_elmas/work/voice.mp3",
+    "qa": "files/v37_gizem_sorgu_elmas/out/qa_sheet.jpg",
+    "video": "files/v37_gizem_sorgu_elmas/out/AKILALMAZ_v37_Gizem_Sorgu_Elmas_Yalanci_Kim.mp4",
+    "fileName": "AKILALMAZ_v37_Gizem_Sorgu_Elmas_Yalanci_Kim.mp4",
+    "sizeMB": 7.7,
+    "updated": "2026-12-14T16:08:37.196616+00:00",
+    "width": 1080,
+    "height": 1920,
+    "duration": 49.81
+  },
+  {
     "slug": "long01_1453_karadan_gemiler",
     "title": "1453: Fatih 70 Gemiyi Bir Gecede Karadan Nasıl Yürüttü?",
     "status": "Hazır",

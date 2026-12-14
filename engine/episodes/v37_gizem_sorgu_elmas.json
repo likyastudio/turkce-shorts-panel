@@ -1,0 +1,79 @@
+{
+  "slug": "v37_gizem_sorgu_elmas",
+  "title": "Gece 02:14 Köşk Soygunu: 3 Şüpheli Sorguda — Tek Kelimeyle Kendini Ele Veren Yalancı Kim?",
+  "mp4_name": "AKILALMAZ_v37_Gizem_Sorgu_Elmas_Yalanci_Kim.mp4",
+  "stability": 0.48,
+  "music_seed": 37,
+  "youtube_title": "3 Şüpheli Sorguda — %92 Yalancıyı Bulamıyor! 🕵️‍♂️🔦 #shorts",
+  "youtube_desc": "Gece 02:14'te şiddetli fırtına yüzünden köşkün elektrikleri kesildi ve tam o karanlıkta kasadaki elmas çalındı. Üç şüpheli sorguya alındı ama biri tek bir cümleyle kendini ele verdi! 5 saniyede yalancıyı bulabilecek misin?\n\n#Shorts #gizem #dedektif #test #akılalmaz",
+  "ig_caption": "Dedektiflik zekâsına güvendiğin o arkadaşına gönder — 5 saniyede bulabilecek mi? 👇\n\nGece 02:14'te fırtına yüzünden köşkün elektrikleri kesildi ve kasadaki elmas çalındı. Üç şüpheli sorguda: A Bahçıvan, B Misafir, C Aşçı. Biri tek bir detayla kendini ele verdi! Cevabını duymadan önce yorumlara A, B ya da C yaz.\n\n#gizem #bulmaca #dedektif #akılalmaz",
+  "cover_title": "YALANCI KİM? %92 YANILIYOR!",
+  "flow_prompt": "Dark neo-noir detective interrogation room, sly chef holding ceramic mug under single hanging lamp, moody thriller lighting.",
+  "script_v4": "[dramatic] Gece saat sıfır iki on dörtte, şiddetli fırtına yüzünden tüm köşkün elektrikleri kesildi ve tam o karanlıkta kasadaki elmas çalındı! Polis üç kişiyi sorguya aldı ama biri tek bir cümleyle kendini ele verdi! [serious] Şüpheli A, Bahçıvan: Fırtınada seranın camı kırıldı, el fenerimle dışarı koştum, kasaya yaklaşmadım bile! [curious] Şüpheli B, Evin Misafiri: Karanlıkta koridorda yürürken elimle duvarı yoklayıp odama geçtim, kimseyi görmedim! [amused] Şüpheli C, Aşçı: Uyku tutmadı, mutfağa inip mikrodalgada kendime süt ısıttım, kasa odasına hiç gitmedim! [excited] Beş saniyen başladı! Videoyu durdur ve yorumlara A, B ya da C yaz! Sence yalancı kim? [dramatic] Süre doldu! Cevap C, Aşçı! Çünkü fırtına yüzünden tüm köşkte elektrikler kesikti — elektrik yokken mikrodalgada süt ısıtamazsın! Doğru bildin mi?",
+  "split_images": [
+    "files/v37_gizem_sorgu_elmas/scenes/suspect_a.jpg",
+    "files/v37_gizem_sorgu_elmas/scenes/suspect_b.jpg",
+    "files/v37_gizem_sorgu_elmas/scenes/suspect_c.jpg"
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "kind": "hook",
+      "image": "files/v37_gizem_sorgu_elmas/scenes/crime_scene.jpg",
+      "motion": "zoom_in",
+      "pill": "DOSYA #01 · GECE 02:14",
+      "headline": "YALANCIYI BUL!",
+      "fallback_frac": 0.0
+    },
+    {
+      "id": "s1",
+      "kind": "suspect",
+      "letter": "A",
+      "name": "BAHÇIVAN",
+      "quote": "\"El fenerimle seraya koştum!\"",
+      "image": "files/v37_gizem_sorgu_elmas/scenes/suspect_a.jpg",
+      "motion": "zoom_in",
+      "anchor": "Şüpheli A",
+      "fallback_frac": 0.22
+    },
+    {
+      "id": "s2",
+      "kind": "suspect",
+      "letter": "B",
+      "name": "MİSAFİR",
+      "quote": "\"Duvarı yoklayıp odama geçtim!\"",
+      "image": "files/v37_gizem_sorgu_elmas/scenes/suspect_b.jpg",
+      "motion": "pan_right",
+      "anchor": "Şüpheli B",
+      "fallback_frac": 0.38
+    },
+    {
+      "id": "s3",
+      "kind": "suspect",
+      "letter": "C",
+      "name": "AŞÇI",
+      "quote": "\"Mikrodalgada süt ısıttım!\"",
+      "image": "files/v37_gizem_sorgu_elmas/scenes/suspect_c.jpg",
+      "motion": "zoom_in",
+      "anchor": "Şüpheli C",
+      "fallback_frac": 0.54
+    },
+    {
+      "id": "s4",
+      "kind": "countdown",
+      "headline": "YALANCI HANGİSİ?",
+      "anchor": "Beş saniyen",
+      "fallback_frac": 0.70
+    },
+    {
+      "id": "s5",
+      "kind": "reveal",
+      "image": "files/v37_gizem_sorgu_elmas/scenes/reveal_clue.jpg",
+      "motion": "zoom_in",
+      "headline": "CEVAP: C — AŞÇI!",
+      "sub": "ELEKTRİK YOKKEN MİKRODALGA ÇALIŞMAZ!",
+      "anchor": "Süre doldu",
+      "fallback_frac": 0.83
+    }
+  ]
+}

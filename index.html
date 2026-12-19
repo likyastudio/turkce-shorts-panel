@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Likya Studio</title>
+<title>AKILALMAZ — Likya Editorial Studio (OpenDesign Atelier Zero)</title>
 <meta name="description" content="Likya Studio: YouTube Shorts ve Instagram Reels üretim, kapak ve yayın planı paneli.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -659,7 +659,7 @@
   <div class="brand">
     <img class="brand-star" src="brand/logo-192.png" alt="" width="32" height="32">
     <div class="brand-text">
-      <h1>Likya Studio</h1>
+      <h1>AKILALMAZ <span style="font-size:18px;color:var(--coral);font-weight:600">Atelier</span></h1>
       <div class="sub" id="sum">Yükleniyor…</div>
     </div>
   </div>
@@ -861,7 +861,7 @@ const BRAND_COVER_CONFIG = {
     styles: [
       { id: 'likya_cinema',    label: '🎬 Likya Sinematik', suffix: ', high-craft anamorphic cinema still, dramatic rim lighting, luxury studio art direction, rich filmic shadows with warm coral and amber key light, shallow depth of field' },
       { id: 'likya_noir',      label: 'Stüdyo Noir',        suffix: ', moody neo-noir architectural studio lighting, high-contrast obsidian shadows, sharp silver and gold specular highlights, prestige movie poster aesthetic' },
-      { id: 'likya_editorial', label: 'Editoryal',  suffix: ', modern tactile editorial cinema artwork, warm archival ivory and deep ink tones, bold Swiss composition, crisp focal silhouette' },
+      { id: 'likya_editorial', label: 'Atelier Editoryal',  suffix: ', modern tactile editorial cinema artwork, warm archival ivory and deep ink tones, bold Swiss composition, crisp focal silhouette' },
       { id: '3d',              label: 'Sinematik 3D',       suffix: ', photorealistic stylized 3D studio render, volumetric rim lighting, ultra-sharp focal subject' },
       { id: 'default',         label: 'Ham Prompt',         suffix: '' },
     ],
@@ -929,7 +929,7 @@ function applyTheme(t) {
   document.documentElement.dataset.theme = t;
   localStorage.setItem('likya_theme', t);
   const b = document.getElementById('btn-theme');
-  if (b) b.textContent = t === 'dark' ? '☀️ Açık' : '🌙 Koyu';
+  if (b) b.textContent = t === 'dark' ? '☀️ Atelier' : '🌙 Koyu';
 }
 function toggleTheme() {
   applyTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');

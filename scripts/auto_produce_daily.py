@@ -54,14 +54,28 @@ def next_video_number(videos: list[dict]) -> int:
 
 
 def fetch_story(existing_titles: list[str]) -> dict:
-    r = requests.post(
-        f"{API_URL}/api/ai/generate-story",
-        headers=HEADERS,
-        json={"existing_titles": existing_titles, "topic_hint": TOPIC_HINT},
-        timeout=90,
-    )
-    r.raise_for_status()
-    return r.json()["story"]
+    for attempt in range(3):
+        try:
+            r = requests.post(
+                f"{API_URL}/api/ai/generate-story",
+                headers=HEADERS,
+                json={"existing_titles": existing_titles, "topic_hint": TOPIC_HINT},
+                timeout=90,
+            )
+            r.raise_for_status()
+            return r.json()["story"]
+        except requests.HTTPError as exc:
+            if exc.response is None or exc.response.status_code < 500 or attempt == 2:
+                raise
+        except requests.RequestException:
+            if attempt == 2:
+                raise
+
+        delay = 5 * (2 ** attempt)
+        print(f"  Senaryo API geçici hata verdi; {delay} sn sonra tekrar deneniyor ({attempt + 2}/3)...")
+        time.sleep(delay)
+
+    raise RuntimeError("Senaryo üretimi başarısız.")
 
 
 def synthesize_elevenlabs(text: str, out_mp3: Path) -> tuple[float, list[dict]]:

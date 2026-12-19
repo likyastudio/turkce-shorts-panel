@@ -524,6 +524,12 @@ def update_scheduled_post(post_id: int, status: str, error_message: Optional[str
             f"UPDATE scheduled_posts SET status={p}, error_message={p}, updated_at={p} WHERE id={p}",
             (status, error_message, now, post_id),
         )
+    if status == "Hata":
+        try:
+            from app.services.notify import notify_failure
+            notify_failure(post_id, error_message)
+        except Exception:
+            pass
 
 
 def reschedule_post(post_id: int, scheduled_at_iso: str, account_ids: Optional[list[int]] = None) -> Optional[dict[str, Any]]:

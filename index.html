@@ -639,6 +639,11 @@
   .studio-hero h2 { font-size: 20px; letter-spacing: -0.01em; }
   .gal-card.selected { box-shadow: 0 0 0 2px var(--coral); }
   .gal-card:hover { transform: none; }
+  .kpi-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+  .kpi { background: var(--bone); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 12px 14px; }
+  .kpi .k { font-size: 11px; font-weight: 700; letter-spacing: 0.05em; color: var(--ink-faint); }
+  .kpi .v { font-size: 26px; font-weight: 800; line-height: 1.2; margin: 2px 0; }
+  .kpi .s { font-size: 12px; color: var(--ink-mute); }
 </style>
 </head>
 <body class="locked">
@@ -665,7 +670,8 @@
   </div>
 
   <nav class="seg-nav" aria-label="Ana Menü">
-    <button id="btn-videos" class="nav-on" onclick="setView('videos')">Videolar</button>
+    <button id="btn-today" class="nav-on" onclick="setView('today')">Bugün</button>
+    <button id="btn-videos" onclick="setView('videos')">Videolar</button>
     <button id="btn-covers" onclick="setView('covers')">Kapak Stüdyosu</button>
     <button id="btn-schedule" onclick="setView('schedule')">Yayın Planı</button>
     <button id="btn-viral" onclick="setView('viral')">Viral Kontrol</button>
@@ -688,7 +694,7 @@
 <div id="toast-root" aria-live="polite"></div>
 
 <script>
-let videos = [], kit = null, sel = null, tab = 'social', view = 'videos', sig = '';
+let videos = [], kit = null, sel = null, tab = 'social', view = 'today', sig = '';
 let accounts = [], pubByVideo = {}, apiHealth = null;
 let savedCovers = {}, generatingCovers = {}, coverSyncing = false;
 let scheduledPosts = [], nextSlot = null, nextByBrand = {}, schedRule = '', ytQuotaToday = { used: 0, limit: 5 };
@@ -1719,7 +1725,7 @@ async function clearScheduleErrorsInner(brand) {
 
 function setView(v) {
   view = v;
-  ['videos', 'covers', 'schedule', 'viral', 'reports', 'channel', 'settings'].forEach(k => {
+  ['today', 'videos', 'covers', 'schedule', 'viral', 'reports', 'channel', 'settings'].forEach(k => {
     const el = document.getElementById('btn-' + k);
     if (el) el.classList.toggle('nav-on', v === k);
   });
@@ -2324,9 +2330,62 @@ function renderViralStudio(el) {
     </div>`;
 }
 
+/* Bugün: günlük özet ekranı */
+function renderToday(el) {
+  const now = new Date();
+  const dayKey = d => new Date(d).toLocaleDateString('sv-SE', { timeZone: 'Europe/Istanbul' });
+  const today = dayKey(now);
+  const tomorrow = dayKey(new Date(now.getTime() + 86400000));
+  const failed = scheduledPosts.filter(p => p.status === 'Hata');
+  const pending = scheduledPosts.filter(p => p.status === 'Planlandı' || p.status === 'Yayınlanıyor');
+  const todayPosts = pending.filter(p => dayKey(p.scheduled_at) === today);
+  const tomorrowPosts = pending.filter(p => dayKey(p.scheduled_at) === tomorrow);
+  const noCover = pending.filter(p => !getCoverUrl(p.video_id, p.cover_url || ''));
+  const notOnYt = pending.filter(p => !p.yt_uploaded);
+  const q = ytQuotaToday || { used: 0, limit: 5 };
+  const when = p => esc(p.label_tr || fmtDateTr(p.scheduled_at));
+  const row = (p, actions = '') => `
+    <div class="name-row" style="flex-wrap:wrap">
+      <div style="min-width:0">
+        <b>${esc(p.title || p.video_id)}</b>
+        <div class="panel-sub">${esc(brandLabel(p.brand))} · ${when(p)}${p.error_message ? ' · <span style="color:var(--err)">' + esc(String(p.error_message).slice(0, 140)) + '</span>' : ''}</div>
+      </div>
+      <div class="row">${actions}</div>
+    </div>`;
+  const section = (title, count, body, empty) => `
+    <div class="panel" style="margin-bottom:16px">
+      <h3 style="margin:0 0 10px;font-size:15px">${title} <span class="badge b-mut">${count}</span></h3>
+      ${count ? body : `<div class="panel-sub">${empty}</div>`}
+    </div>`;
+  const kpi = (k, v, s, warn) => `<div class="kpi"><div class="k">${k}</div><div class="v" style="${warn ? 'color:var(--err)' : ''}">${v}</div><div class="s">${s}</div></div>`;
+
+  el.innerHTML = `
+    <div class="workspace-full">
+      <div class="studio-hero"><div><h2>Bugün</h2></div>
+        <div class="row"><button class="btn sm" onclick="load(true)">⟳ Yenile</button><button class="btn sm primary" onclick="openUploadModal('all','ALL')">➕ Video Yükle &amp; Planla</button></div>
+      </div>
+      <div class="kpi-strip" style="margin-bottom:18px">
+        ${kpi('BUGÜN YAYINLANACAK', todayPosts.length, 'Yarın: ' + tomorrowPosts.length)}
+        ${kpi('HATA VEREN', failed.length, failed.length ? 'Aşağıdan yeniden planlayın' : 'Sorun yok', failed.length > 0)}
+        ${kpi('KAPAĞI EKSİK', noCover.length, 'Planlı videolar içinde', noCover.length > 0)}
+        ${kpi('YT\'YE YÜKLENMEMİŞ', notOnYt.length, 'Saatinde panelden gönderilir')}
+        ${kpi('YOUTUBE KOTA', q.used + ' / ' + q.limit, 'Bugünkü yükleme', q.limit && q.used >= q.limit)}
+      </div>
+      ${section('⚠️ Hata Veren Yayınlar', failed.length, failed.map(p => row(p,
+        `<button class="btn sm ink-btn" onclick="reschedulePost(${Number(p.id)})">🔁 Sıradaki Slota Planla</button><button class="btn sm" onclick="runScheduleNow(${Number(p.id)})">Şimdi Yayınla</button>`)).join(''), 'Hata veren yayın yok.')}
+      ${section('📅 Bugün Yayınlanacaklar', todayPosts.length, todayPosts.map(p => row(p,
+        `<button class="btn sm" onclick="openEditSchedule(${Number(p.id)})">✏️ Düzenle</button>`)).join(''), 'Bugün için planlı yayın yok.')}
+      ${section('Yarın', tomorrowPosts.length, tomorrowPosts.map(p => row(p,
+        `<button class="btn sm" onclick="openEditSchedule(${Number(p.id)})">✏️ Düzenle</button>`)).join(''), 'Yarın için planlı yayın yok.')}
+      ${section('🎨 Kapağı Eksik Planlı Videolar', noCover.length, noCover.map(p => row(p,
+        `<button class="btn sm ink-btn" onclick="openScheduleCoverModal(${Number(p.id)})">🎨 Kapak Üret</button>`)).join(''), 'Tüm planlı videoların kapağı hazır.')}
+    </div>`;
+}
+
 function renderAll(force) {
   if (!getCfg().session) return;
   const app = document.getElementById('app');
+  if (view === 'today') { renderToday(app); return; }
   if (view === 'covers') { renderCoverStudio(app); return; }
   if (view === 'schedule') { renderSchedule(app); return; }
   if (view === 'viral') { renderViralStudio(app); return; }
@@ -4137,6 +4196,7 @@ async function boot() {
   if (location.hash.includes('cancelled=')) toast('Kanal bağlama iptal edildi.', 'info');
   if (/connected=|cancelled=/.test(location.hash)) history.replaceState(null, '', location.pathname + '#settings');
   if (location.hash.startsWith('#settings')) view = 'settings';
+  else if (location.hash.startsWith('#videos')) view = 'videos';
   else if (location.hash.startsWith('#covers')) view = 'covers';
   else if (location.hash.startsWith('#schedule')) view = 'schedule';
   else if (location.hash.startsWith('#viral')) view = 'viral';

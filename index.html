@@ -721,6 +721,37 @@
   .kpi .v { font-family: "JetBrains Mono", ui-monospace, monospace; font-variant-numeric: tabular-nums; font-size: 28px; font-weight: 700; line-height: 1.2; margin: 5px 0 3px; color: var(--ink); }
   .kpi .s { font-size: 12px; color: var(--ink-mute); }
 
+  /* Ayarlar: Marka bazlı düzenli kanal kartları */
+  .settings-bar {
+    display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+    padding: 14px 20px; margin-bottom: 18px;
+    background: var(--bone); border: 1px solid var(--line); border-radius: var(--radius-md);
+    box-shadow: var(--shadow-card);
+  }
+  .brand-card-head {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+    padding-bottom: 11px; margin-bottom: 12px;
+    border-bottom: 1px solid var(--line);
+  }
+  .brand-card-title { font-size: 15.5px; font-weight: 800; letter-spacing: -0.01em; display: flex; align-items: center; gap: 6px; }
+  .plat-pills { display: inline-flex; gap: 5px; flex-wrap: wrap; }
+  .ch-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+    padding: 9px 11px; background: var(--paper-warm); border: 1px solid var(--line); border-radius: var(--radius-sm);
+    margin-bottom: 8px;
+  }
+  .ch-row:last-child { margin-bottom: 0; }
+  .ch-main { min-width: 0; flex: 1 1 180px; }
+  .ch-name { font-size: 13.5px; font-weight: 700; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .ch-id { font-size: 11px; color: var(--ink-faint); margin-top: 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .ch-missing {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+    margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--line);
+    font-size: 12px; color: var(--ink-mute);
+  }
+  .brand-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; align-items: start; }
+  @media (max-width: 860px) { .brand-grid { grid-template-columns: minmax(0, 1fr); } }
+
   /* Elit Google Giriş Ekranı */
   #login {
     display: none;
@@ -4126,13 +4157,83 @@ async function changeAccountBrand(id, brand) {
   }
 }
 
+function accountTokenBadge(a) {
+  if (a.platform === 'FB') return '<span class="badge b-ok" title="Facebook Sayfa token\'ı süresizdir">Süresiz</span>';
+  if (a.platform === 'YT') return '<span class="badge b-ok" title="YouTube token\'ı otomatik yenilenir">Aktif</span>';
+  if (!a.expires_at) return '<span class="badge b-ok">Bağlı</span>';
+  const days = Math.ceil((Date.parse(a.expires_at) - Date.now()) / 86400000);
+  if (!Number.isFinite(days)) return '<span class="badge b-ok">Bağlı</span>';
+  if (days <= 0) return '<span class="badge b-err" title="Instagram token süresi doldu, yeniden bağlayın">Süresi doldu</span>';
+  if (days <= 10) return `<span class="badge b-warn" title="Instagram token'ı yakında yenilenmeli">${days}g kaldı</span>`;
+  return `<span class="badge b-ok" title="Instagram uzun süreli token">${days}g geçerli</span>`;
+}
+
 function renderSettings(el) {
   const { apiUrl } = getCfg();
   const stBadge = apiHealth?.ok
-    ? `<span class="badge b-ok"><span class="dot"></span> Bağlı · ${esc(apiHealth.db).toUpperCase()} · ${esc(apiHealth.gcs_bucket)}</span>`
+    ? `<span class="badge b-ok"><span class="dot"></span> Bağlı · ${esc(apiHealth.db).toUpperCase()}</span>`
     : apiUrl
       ? `<span class="badge b-err"><span class="dot"></span> Bağlantı Hatası: ${esc(apiHealth?.error || 'Ulaşılamadı')}</span>`
       : `<span class="badge b-mut">Yapılandırılmadı</span>`;
+
+  const knownIds = new Set(BRANDS_LIST.map(b => b.id));
+  const platOrder = { YT: 0, IG: 1, FB: 2 };
+  const sortAccs = list => list.slice().sort((a, b) => (platOrder[a.platform] ?? 9) - (platOrder[b.platform] ?? 9) || String(a.account_name).localeCompare(String(b.account_name), 'tr'));
+  const unassigned = sortAccs(accounts.filter(a => !knownIds.has(a.brand || '')));
+
+  const accRow = (a, isUnassigned = false) => `
+    <div class="ch-row">
+      <div class="ch-main">
+        <div class="ch-name">
+          <span>${platIcon(a.platform)} ${platName(a.platform)}</span>
+          <span style="color:var(--ink-faint)">·</span>
+          <span>${esc(a.account_name)}</span>
+          ${accountTokenBadge(a)}
+        </div>
+        <div class="ch-id mono" title="${esc(a.external_id)}">ID: ${esc(a.external_id)}</div>
+      </div>
+      <div class="row" style="gap:6px">
+        <select style="width:auto;padding:5px 8px;font-size:12px" onchange="changeAccountBrand(${a.id}, this.value)" title="Marka seç" aria-label="${esc(a.account_name)} markası">
+          ${isUnassigned ? '<option value="" selected disabled>Marka seçin…</option>' : ''}
+          ${BRANDS_LIST.map(b => `<option value="${b.id}" ${(a.brand || '') === b.id ? 'selected' : ''}>${b.icon} ${b.label}</option>`).join('')}
+        </select>
+        <button class="btn sm danger" onclick="delAccount(${a.id})">Kaldır</button>
+      </div>
+    </div>`;
+
+  const brandCard = b => {
+    const bAccs = sortAccs(accounts.filter(a => (a.brand || '') === b.id));
+    const hasYT = bAccs.some(a => a.platform === 'YT');
+    const hasIG = bAccs.some(a => a.platform === 'IG');
+    const hasFB = bAccs.some(a => a.platform === 'FB');
+    const missing = [];
+    if (!hasYT) missing.push({ key: 'youtube', label: '▶️ YouTube' });
+    if (!hasIG) missing.push({ key: 'instagram', label: '📸 Instagram' });
+    if (!hasFB) missing.push({ key: 'facebook', label: '📘 Facebook' });
+
+    return `
+      <div class="panel" style="padding:18px 20px">
+        <div class="brand-card-head">
+          <div>
+            <div class="brand-card-title">${b.icon} ${esc(b.label)}</div>
+            <div class="panel-sub" style="margin-top:2px">${esc(b.handles)}</div>
+          </div>
+          <div class="plat-pills">
+            <span class="badge ${hasYT ? 'b-ok' : 'b-mut'}">YT ${hasYT ? '✓' : '—'}</span>
+            <span class="badge ${hasIG ? 'b-ok' : 'b-mut'}">IG ${hasIG ? '✓' : '—'}</span>
+            <span class="badge ${hasFB ? 'b-ok' : 'b-mut'}">FB ${hasFB ? '✓' : '—'}</span>
+          </div>
+        </div>
+        ${bAccs.length ? bAccs.map(a => accRow(a, false)).join('') : '<div class="panel-sub">Bu markaya henüz kanal atanmamış.</div>'}
+        ${missing.length ? `
+          <div class="ch-missing">
+            <span>Eksik platform:</span>
+            <div class="row" style="gap:6px">
+              ${missing.map(m => `<button class="btn sm" ${!apiUrl ? 'disabled' : ''} onclick="connectChannel('${m.key}', '${b.id}')">+ ${m.label}</button>`).join('')}
+            </div>
+          </div>` : ''}
+      </div>`;
+  };
 
   el.innerHTML = `
     <div class="workspace-full">
@@ -4140,44 +4241,47 @@ function renderSettings(el) {
         <div>
           <div class="eyebrow">BÖLÜM VI · SİSTEM & ÇOKLU MARKA OAUTH</div>
           <h2>Stüdyo Ayarları</h2>
-          <p>Cloud Run API bağlantısını ve 4 markanızın (<b>AKILALMAZ, Kadim Anadolu, Likya Studios, WhoOwnsFood / FoodBallsTV</b>) YouTube & Instagram kanallarını buradan eşleştirin.</p>
         </div>
         ${stBadge}
       </div>
 
-      <div class="grid2">
-        <div class="panel">
-          <h3 style="margin:0 0 14px;font-size:16px">Google Girişi</h3>
-          <div class="name-row"><div><b>${esc(localStorage.getItem('likya_email') || '')}</b><div class="panel-sub">Bu tarayıcıda oturum açık (en fazla 14 gün)</div></div><span class="badge b-ok">Açık</span></div>
-          <div class="row" style="margin-top:14px"><button class="btn" onclick="endSession('')">Çıkış Yap</button></div>
-          <div class="panel-sub" style="margin-top:14px">Panele yalnızca izin verilen Google hesapları girebilir.</div>
+      <div class="settings-bar">
+        <div class="row" style="gap:10px">
+          <span class="badge b-ok"><span class="dot"></span>Oturum Açık</span>
+          <b>${esc(localStorage.getItem('likya_email') || 'Google Hesabı')}</b>
+          <span class="panel-sub">· Yalnızca yetkili hesaplar erişebilir</span>
         </div>
+        <button class="btn sm" onclick="endSession('')">Çıkış Yap</button>
+      </div>
 
-        <div class="panel">
-          <h3 style="margin:0 0 14px;font-size:16px">OAuth 2.0 Bağlı Kanallar (${accounts.length})</h3>
-          <div class="row" style="margin-bottom:16px">
-            <select id="cfg_conn_brand" aria-label="Bağlanacak kanalın markası" style="width:auto">
-              ${BRANDS_LIST.map(b => `<option value="${b.id}">${b.icon} ${b.label}</option>`).join('')}
-            </select>
-            <button class="btn ink-btn" ${!apiUrl?'disabled':''} onclick="connectChannel('youtube')">▶️ YouTube Bağla</button>
-            <button class="btn" ${!apiUrl?'disabled':''} onclick="connectChannel('instagram')">📸 Instagram Bağla</button>
-            <button class="btn" ${!apiUrl?'disabled':''} onclick="connectChannel('facebook')">📘 Facebook Sayfası Bağla</button>
-          </div>
-          ${accounts.length ? accounts.map(a => `
-            <div class="name-row" style="flex-wrap:wrap">
-              <div>
-                <b>${platIcon(a.platform)} ${platName(a.platform)}</b> · ${esc(a.account_name)}
-                <div class="panel-sub mono">ID: ${esc(a.external_id)}</div>
-              </div>
-              <div class="row">
-                <select style="width:auto;padding:5px 8px;font-size:12px" onchange="changeAccountBrand(${a.id}, this.value)" title="Marka seç" aria-label="${esc(a.account_name)} markası">
-                  ${BRANDS_LIST.some(b => b.id === (a.brand||'akilalmaz')) ? '' : '<option value="" selected disabled>Marka seçin</option>'}
-                  ${BRANDS_LIST.map(b => `<option value="${b.id}" ${(a.brand||'akilalmaz')===b.id?'selected':''}>${b.icon} ${b.label}</option>`).join('')}
-                </select>
-                <button class="btn sm danger" onclick="delAccount(${a.id})">Kaldır</button>
-              </div>
-            </div>`).join('') : '<div class="panel-sub">Henüz bağlı kanal yok.</div>'}
+      <div class="settings-bar">
+        <div>
+          <div style="font-size:15px;font-weight:800">Bağlı Kanallar (${accounts.length})</div>
+          <div class="panel-sub">Yeni kanal bağlamak için marka seçin veya aşağıdaki marka kartlarındaki <b>+</b> düğmelerini kullanın.</div>
         </div>
+        <div class="row" style="gap:8px">
+          <select id="cfg_conn_brand" aria-label="Bağlanacak kanalın markası" style="width:auto;padding:7px 10px">
+            ${BRANDS_LIST.map(b => `<option value="${b.id}">${b.icon} ${b.label}</option>`).join('')}
+          </select>
+          <button class="btn sm ink-btn" ${!apiUrl?'disabled':''} onclick="connectChannel('youtube')">▶️ YouTube</button>
+          <button class="btn sm" ${!apiUrl?'disabled':''} onclick="connectChannel('instagram')">📸 Instagram</button>
+          <button class="btn sm" ${!apiUrl?'disabled':''} onclick="connectChannel('facebook')">📘 Facebook</button>
+        </div>
+      </div>
+
+      ${unassigned.length ? `
+        <div class="panel" style="margin-bottom:20px;border-color:var(--gold);padding:18px 20px">
+          <div class="brand-card-head" style="margin-bottom:10px">
+            <div>
+              <div class="brand-card-title" style="color:var(--warn)">⚠️ Marka Ataması Bekleyen Kanallar (${unassigned.length})</div>
+              <div class="panel-sub">Her kanalın sağından markasını seçtiğinizde ilgili marka kartına taşınır.</div>
+            </div>
+          </div>
+          ${unassigned.map(a => accRow(a, true)).join('')}
+        </div>` : ''}
+
+      <div class="brand-grid">
+        ${BRANDS_LIST.map(brandCard).join('')}
       </div>
     </div>`;
 }
@@ -4195,10 +4299,10 @@ async function delAccount(id) {
 }
 
 // Kanal bağlama, API anahtarıyla başlatılır; böylece başkası kendi kanalını panele bağlayamaz
-async function connectChannel(platform) {
+async function connectChannel(platform, brandOverride) {
   const { apiUrl } = getCfg();
   const back = location.origin + location.pathname;
-  const brand = document.getElementById('cfg_conn_brand').value;
+  const brand = brandOverride || document.getElementById('cfg_conn_brand')?.value || 'akilalmaz';
   try {
     const res = await jsonPost(`/api/oauth/${platform}/start`, { redirect_to: back, brand });
     location.href = res.url;

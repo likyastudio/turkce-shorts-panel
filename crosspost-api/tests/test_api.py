@@ -428,7 +428,7 @@ def test_instagram_is_ai_generated_flag():
     assert _mock_ig_calls(True).get("is_ai_generated") == "true"
     assert "is_ai_generated" not in _mock_ig_calls(False)
 
-    # 2. Schedule defaults: kadimanadolu -> True, explicit False -> False
+    # 2. Schedule defaults: ALL brands default to True, explicit False -> False
     r1 = client.post("/api/schedule", headers=HDR, json={
         "brand": "kadimanadolu", "video_id": "ka_ai_def", "video_url": "https://example.com/a.mp4",
         "title": "KA Default", "scheduled_at": _future(6), "sync_youtube_now": False,
@@ -442,18 +442,24 @@ def test_instagram_is_ai_generated_flag():
     })
     assert r2.status_code == 200 and r2.json()["post"]["is_ai_generated"] is False
 
-    # 3. Schedule defaults: akilalmaz -> False, explicit True -> True
-    r3 = client.post("/api/schedule", headers=HDR, json={
-        "brand": "akilalmaz", "video_id": "ak_ai_def", "video_url": "https://example.com/c.mp4",
-        "title": "AK Default", "scheduled_at": _future(8), "sync_youtube_now": False,
-    })
-    assert r3.status_code == 200 and r3.json()["post"]["is_ai_generated"] is False
+    # 3. Other brands (akilalmaz, foodballstv, likyastudios) also default to True, explicit False -> False
+    for idx, b in enumerate(("akilalmaz", "foodballstv", "likyastudios"), start=8):
+        rb = client.post("/api/schedule", headers=HDR, json={
+            "brand": b, "video_id": f"{b}_ai_def", "video_url": f"https://example.com/{b}.mp4",
+            "title": f"{b} Default", "scheduled_at": _future(idx), "sync_youtube_now": False,
+        })
+        assert rb.status_code == 200 and rb.json()["post"]["is_ai_generated"] is True
 
     r4 = client.post("/api/schedule", headers=HDR, json={
-        "brand": "akilalmaz", "video_id": "ak_ai_on", "video_url": "https://example.com/d.mp4",
-        "title": "AK On", "scheduled_at": _future(9), "sync_youtube_now": False, "is_ai_generated": True,
+        "brand": "akilalmaz", "video_id": "ak_ai_off", "video_url": "https://example.com/d.mp4",
+        "title": "AK Off", "scheduled_at": _future(12), "sync_youtube_now": False, "is_ai_generated": False,
     })
-    assert r4.status_code == 200 and r4.json()["post"]["is_ai_generated"] is True
+    assert r4.status_code == 200 and r4.json()["post"]["is_ai_generated"] is False
+
+    # Env override IG_AI_LABEL_BRANDS can still restrict defaults when explicitly set
+    with patch.dict(os.environ, {"IG_AI_LABEL_BRANDS": "kadimanadolu"}):
+        assert db.resolve_is_ai_generated("kadimanadolu", None) is True
+        assert db.resolve_is_ai_generated("akilalmaz", None) is False
 
     # 4. PATCH is_ai_generated allowed even after yt_uploaded=True
     db.mark_scheduled_yt_uploaded(ka_id, "https://youtube.com/shorts/ka1")
@@ -462,11 +468,11 @@ def test_instagram_is_ai_generated_flag():
     r_patch2 = client.patch(f"/api/schedule/{ka_id}", headers=HDR, json={"is_ai_generated": True})
     assert r_patch2.status_code == 200 and r_patch2.json()["post"]["is_ai_generated"] is True
 
-    # 5. Legacy NULL row for kadimanadolu resolves to True and propagates to publish_to_instagram
-    ig_acc = db.upsert_account("IG", "@kadimanadoluu", "ig-ka-ai-test", "tok", None, None, brand="kadimanadolu")
+    # 5. Legacy NULL row for ANY brand (e.g. akilalmaz) resolves to True and propagates to publish_to_instagram
+    ig_acc = db.upsert_account("IG", "@akilalmaz", "ig-ak-ai-test", "tok", None, None, brand="akilalmaz")
     legacy = db.create_scheduled_post(
-        brand="kadimanadolu", video_id="ka_legacy_null", video_url="https://example.com/leg.mp4",
-        title="Legacy KA", description="d", scheduled_at_iso=_future(10), account_ids=[ig_acc["id"]],
+        brand="akilalmaz", video_id="ak_legacy_null", video_url="https://example.com/leg.mp4",
+        title="Legacy AK", description="d", scheduled_at_iso=_future(13), account_ids=[ig_acc["id"]],
     )
     with db.get_conn() as (conn, _p, _g):
         conn.execute("UPDATE scheduled_posts SET is_ai_generated=NULL WHERE id=?", (legacy["id"],))

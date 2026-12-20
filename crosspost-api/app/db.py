@@ -127,14 +127,17 @@ def _now() -> str:
 
 
 def _ai_label_default_brands() -> set[str]:
-    raw = os.getenv("IG_AI_LABEL_BRANDS", "kadimanadolu")
+    raw = os.getenv("IG_AI_LABEL_BRANDS", "*")
     return {b.strip().lower() for b in raw.split(",") if b.strip()}
 
 
 def resolve_is_ai_generated(brand: Optional[str], value: Optional[bool]) -> bool:
     if value is not None:
         return bool(value)
-    return (brand or "akilalmaz").strip().lower() in _ai_label_default_brands()
+    brands = _ai_label_default_brands()
+    if "*" in brands or "all" in brands:
+        return True
+    return (brand or "akilalmaz").strip().lower() in brands
 
 
 def upsert_account(

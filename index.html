@@ -3072,7 +3072,7 @@ function openPublishModal(slug) {
         <div class="fld"><label for="p_title">YouTube Shorts Başlık</label><input id="p_title" type="text" maxlength="100" value="${esc(v.meta?.youtube?.title || v.title)}"></div>
         <div class="fld"><label for="p_desc">YouTube Shorts Açıklama</label><textarea id="p_desc" maxlength="4900" rows="3">${esc(v.meta?.youtube?.description || '')}</textarea></div>
         <div class="fld"><label for="p_ig">Instagram Reels Açıklama</label><textarea id="p_ig" maxlength="2200" rows="3">${esc(v.meta?.instagram?.caption || '')}</textarea></div>
-        <label class="tg" style="margin-bottom:12px"><input type="checkbox" id="p_ai_label" ${initBrand === 'kadimanadolu' ? 'checked' : ''}> 🤖 Instagram "AI Etiketi Ekle" (Reels'te AI bilgisi etiketi açık paylaşılır)</label>
+        <label class="tg" style="margin-bottom:12px"><input type="checkbox" id="p_ai_label" checked> 🤖 Instagram "AI Etiketi Ekle" (Reels'te AI bilgisi etiketi açık paylaşılır)</label>
         <div class="fld"><label for="p_thumb">Instagram Kapak Karesi (ms)</label><input id="p_thumb" type="number" value="1500" min="0" step="500"></div>
         <div id="p_msg" class="panel-sub" style="margin-bottom:10px"></div>
         <div class="row">
@@ -3090,8 +3090,6 @@ function onPublishBrand(brand) {
   document.getElementById('p_slot_hint').textContent = slot?.label_tr || '';
   if (slot?.scheduled_at_tr) document.getElementById('p_dt').value = slot.scheduled_at_tr.slice(0, 16);
   document.querySelectorAll('input[name="acc_id"]').forEach(cb => { cb.checked = cb.dataset.brand === brand; });
-  const ai = document.getElementById('p_ai_label');
-  if (ai) ai.checked = (brand === 'kadimanadolu');
 }
 
 // Yanlış kanala yayını önler: seçim yoksa durdurur, başka markanın kanalı seçiliyse onay ister
@@ -3354,7 +3352,7 @@ function openUploadModal(defaultBrand, platformMode = 'ALL') {
         </div>
         <div class="fld">
           <label for="u_brand">Hedef Marka <span class="hint" id="u_slot_hint">${esc(slotLbl)}</span></label>
-          <select id="u_brand" onchange="const s=nextByBrand[this.value]||nextSlot;document.getElementById('u_slot_hint').textContent=document.getElementById('u_dt_hint').textContent=(s?.label_tr||'06:01–06:07 TR');if(s?.scheduled_at_tr)document.getElementById('u_dt').value=s.scheduled_at_tr.slice(0,16);syncUploadChannelSelection(this.value,'${pm}');const ai=document.getElementById('u_ai_label');if(ai)ai.checked=(this.value==='kadimanadolu')">
+          <select id="u_brand" onchange="const s=nextByBrand[this.value]||nextSlot;document.getElementById('u_slot_hint').textContent=document.getElementById('u_dt_hint').textContent=(s?.label_tr||'06:01–06:07 TR');if(s?.scheduled_at_tr)document.getElementById('u_dt').value=s.scheduled_at_tr.slice(0,16);syncUploadChannelSelection(this.value,'${pm}')">
             ${BRANDS_LIST.map(x => `<option value="${x.id}" ${x.id===b?'selected':''}>${x.icon} ${x.label} (${x.handles})</option>`).join('')}
           </select>
         </div>
@@ -3373,7 +3371,7 @@ function openUploadModal(defaultBrand, platformMode = 'ALL') {
         </div>
         <div class="fld"><label for="u_title">${pm === 'IG' ? 'Reels Başlığı / Kayıt Adı' : 'YouTube Shorts Başlığı'}</label><input id="u_title" type="text" maxlength="100" placeholder="${pm === 'IG' ? 'Kısa başlık / konu adı' : 'Çarpıcı başlık #shorts'}"></div>
         ${pm !== 'IG' ? `<div class="fld"><label for="u_desc">YouTube Açıklama & Etiketler</label><textarea id="u_desc" maxlength="4900" rows="2" placeholder="Kısa açıklama + #shorts #etiketler"></textarea></div>` : ''}
-        ${pm !== 'YT' ? `<div class="fld"><label for="u_ig">Instagram Reels Açıklama & Etiketler</label><textarea id="u_ig" maxlength="2200" rows="3" placeholder="Reels açıklaması + #reels #keşfet"></textarea></div><label class="tg" style="margin-bottom:12px"><input type="checkbox" id="u_ai_label" ${b === 'kadimanadolu' ? 'checked' : ''}> 🤖 Instagram "AI Etiketi Ekle" (Reels'te AI bilgisi etiketi açık paylaşılır)</label>` : ''}
+        ${pm !== 'YT' ? `<div class="fld"><label for="u_ig">Instagram Reels Açıklama & Etiketler</label><textarea id="u_ig" maxlength="2200" rows="3" placeholder="Reels açıklaması + #reels #keşfet"></textarea></div><label class="tg" style="margin-bottom:12px"><input type="checkbox" id="u_ai_label" checked> 🤖 Instagram "AI Etiketi Ekle" (Reels'te AI bilgisi etiketi açık paylaşılır)</label>` : ''}
         <div class="fld">
           <label for="u_cov_file">Kapak Görseli Dosyası (JPG/PNG — opsiyonel, YouTube Studio'ya otomatik eklenir)</label>
           <input id="u_cov_file" type="file" accept="image/jpeg,image/png,image/webp" style="padding:8px;background:var(--paper);border:1px dashed var(--line-strong);border-radius:6px;width:100%">

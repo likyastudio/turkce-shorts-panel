@@ -57,7 +57,7 @@ def main() -> None:
         "--ai-label",
         action=argparse.BooleanOptionalAction,
         default=None,
-        help="Instagram Reels 'AI Etiketi Ekle' (is_ai_generated) anahtarı. Verilmezse kadimanadolu için açık, diğer markalar için kapalıdır (--no-ai-label ile kapatılabilir).",
+        help="Instagram Reels 'AI Etiketi Ekle' (is_ai_generated) anahtarı. Tüm markalar için varsayılan açıktır (--no-ai-label ile kapatılabilir).",
     )
     p.add_argument("--api-key", default="", help="X-API-Key (opsiyonel, LIKYA_API_KEY env'den okunur)")
     args = p.parse_args()
@@ -139,7 +139,7 @@ def main() -> None:
         account_ids = [int(a["id"]) for a in yt_accs]
         print(f"  ✓ Yalnızca YouTube seçildi (IG hariç): {[a.get('account_name') for a in yt_accs]} (ids={account_ids})")
 
-    is_ai = args.ai_label if args.ai_label is not None else (args.brand == "kadimanadolu")
+    is_ai = True if args.ai_label is None else bool(args.ai_label)
     print(f"[3/3] {args.brand} yayın kuyruğuna planlanıyor...")
     payload = {
         "brand": args.brand,

@@ -64,7 +64,7 @@ def init_db() -> None:
                 """
                 CREATE TABLE IF NOT EXISTS social_accounts (
                     id            INTEGER PRIMARY KEY AUTOINCREMENT,
-                    platform      TEXT NOT NULL CHECK (platform IN ('YT', 'IG')),
+                    platform      TEXT NOT NULL CHECK (platform IN ('YT', 'IG', 'FB')),
                     brand         TEXT NOT NULL DEFAULT 'akilalmaz',
                     account_name  TEXT NOT NULL,
                     external_id   TEXT NOT NULL,
@@ -78,7 +78,7 @@ def init_db() -> None:
                     id                INTEGER PRIMARY KEY AUTOINCREMENT,
                     video_id          TEXT NOT NULL,
                     account_id        INTEGER,
-                    platform          TEXT NOT NULL CHECK (platform IN ('YT', 'IG')),
+                    platform          TEXT NOT NULL CHECK (platform IN ('YT', 'IG', 'FB')),
                     account_name      TEXT,
                     status            TEXT NOT NULL DEFAULT 'Bekliyor',
                     platform_post_url TEXT,

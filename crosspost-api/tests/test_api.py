@@ -485,3 +485,90 @@ def test_instagram_is_ai_generated_flag():
         asyncio.run(main._execute_scheduled_post(loaded, manual=True))
     assert m_ig.called
     assert m_ig.call_args.kwargs["is_ai_generated"] is True
+
+
+def test_facebook_oauth_and_reel_publish(tmp_path):
+    from unittest.mock import MagicMock
+    from urllib.parse import parse_qs, urlparse
+    from app.services.facebook import publish_to_facebook_reel
+
+    # 1. Facebook OAuth start uses pages_manage_posts and existing Meta callback URL
+    with patch.dict(os.environ, {"META_APP_ID": "mid", "META_APP_SECRET": "msec", "PUBLIC_API_BASE": "https://api.example"}):
+        r = client.post("/api/oauth/facebook/start", headers=HDR, json={"redirect_to": "https://studio.likyastudios.live/", "brand": "kadimanadolu"})
+        assert r.status_code == 200
+        q = parse_qs(urlparse(r.json()["url"]).query)
+        assert "pages_manage_posts" in q["scope"][0]
+        assert q["redirect_uri"] == ["https://api.example/api/oauth/instagram/callback"]
+        state = q["state"][0]
+
+        # 2. Callback imports Pages with never-expiring Page Access Tokens
+        def fake_get(url, params=None, timeout=20):
+            m = MagicMock()
+            if url.endswith("/oauth/access_token"):
+                m.json.return_value = {"access_token": "long_user_tok", "expires_in": 5184000}
+            elif url.endswith("/me/accounts"):
+                m.json.return_value = {"data": [
+                    {"id": "pg_ka", "name": "Kadim Anadolu", "access_token": "page_tok_ka"},
+                    {"id": "pg_ak", "name": "Akıl Almaz Klipler", "access_token": "page_tok_ak"},
+                ]}
+            elif url.endswith("/me/businesses"):
+                m.json.return_value = {"data": []}
+            return m
+
+        with patch("app.oauth.requests.get", side_effect=fake_get):
+            cb = client.get("/api/oauth/instagram/callback", params={"code": "fbcode", "state": state}, follow_redirects=False)
+        assert cb.status_code == 307
+        assert cb.headers["location"].endswith("#settings?connected=FB")
+
+    fb_accs = [a for a in db.list_accounts(include_tokens=True) if a["platform"] == "FB"]
+    assert {a["external_id"] for a in fb_accs} >= {"pg_ka", "pg_ak"}
+    ka_page = [a for a in fb_accs if a["external_id"] == "pg_ka"][0]
+    assert ka_page["access_token"] == "page_tok_ka"
+    assert ka_page["expires_at"] is None  # Page token never expires
+
+    # 3. publish_to_facebook_reel executes start -> rupload(file_url) -> finish(is_ai_generated="true")
+    calls = []
+    def fake_post(url, data=None, headers=None, timeout=30):
+        calls.append((url, dict(data or {}), dict(headers or {})))
+        m = MagicMock()
+        if data and data.get("upload_phase") == "start":
+            m.json.return_value = {"video_id": "fbvid_1", "upload_url": "https://rupload.facebook.com/video-upload/fbvid_1"}
+        elif "rupload.facebook.com" in url:
+            m.json.return_value = {"success": True}
+        elif data and data.get("upload_phase") == "finish":
+            m.json.return_value = {"success": True, "post_id": "pg_ka_999"}
+        return m
+
+    fake_meta = MagicMock()
+    fake_meta.return_value.json.return_value = {"permalink_url": "/reel/fbvid_1/"}
+    with patch("app.services.facebook.requests.post", side_effect=fake_post), \
+         patch("app.services.facebook.requests.get", side_effect=fake_meta):
+        out = publish_to_facebook_reel(
+            page_id="pg_ka",
+            page_access_token="page_tok_ka",
+            description="Test FB Reel",
+            title="FB Title",
+            video_url="https://storage.googleapis.com/demo.mp4",
+            is_ai_generated=True,
+        )
+    assert out["platform"] == "FB" and out["url"] == "https://www.facebook.com/reel/fbvid_1/"
+    assert calls[1][2]["file_url"] == "https://storage.googleapis.com/demo.mp4"
+    assert calls[2][1]["is_ai_generated"] == "true"
+
+    # 4. End-to-end /api/publish with FB account logs "Yayında"
+    mp4 = tmp_path / "fb_demo.mp4"
+    mp4.write_bytes(b"\x00\x00\x00\x18ftypmp42")
+    with patch("app.main.upload_to_gcs_and_get_signed_url", return_value="https://storage.googleapis.com/signed/fb.mp4"), \
+         patch("app.main.publish_to_facebook_reel", return_value={"platform": "FB", "status": "Yayında", "url": "https://www.facebook.com/reel/fbvid_2/"}) as m_fb:
+        r_pub = client.post("/api/publish", headers=HDR, json={
+            "video_id": "v_fb_test",
+            "local_file_path": str(mp4),
+            "title": "FB Test",
+            "description": "FB Desc",
+            "account_ids": [ka_page["id"]],
+        })
+        assert r_pub.status_code == 200 and m_fb.called
+        assert m_fb.call_args.kwargs["is_ai_generated"] is True
+    st = client.get("/api/publish/status?video_id=v_fb_test", headers=HDR).json()
+    assert st["by_video"]["v_fb_test"][0]["platform"] == "FB"
+    assert st["by_video"]["v_fb_test"][0]["status"] == "Yayında"

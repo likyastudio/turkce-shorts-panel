@@ -198,11 +198,80 @@ def instagram_oauth_start(body: OAuthStartIn):
     return {"url": "https://www.facebook.com/v21.0/dialog/oauth?" + urllib.parse.urlencode(params)}
 
 
+@router.post("/facebook/start", dependencies=[Depends(verify_api_key)])
+def facebook_oauth_start(body: OAuthStartIn):
+    """Facebook Sayfaları (Reels) bağlantısı. Meta konsolunda zaten kayıtlı olan /api/oauth/instagram/callback adresini kullanır."""
+    aid = os.getenv("META_APP_ID", META_APP_ID)
+    if not aid:
+        raise HTTPException(status_code=400, detail="META_APP_ID ortam değişkeni tanımlı değil.")
+    base = os.getenv("PUBLIC_API_BASE", PUBLIC_API_BASE).rstrip("/")
+    params = {
+        "client_id": aid,
+        "redirect_uri": f"{base}/api/oauth/instagram/callback",
+        "response_type": "code",
+        "scope": "pages_show_list,pages_read_engagement,pages_manage_posts,business_management",
+        "auth_type": "rerequest",
+        "state": _new_state("FB", body),
+    }
+    return {"url": "https://www.facebook.com/v21.0/dialog/oauth?" + urllib.parse.urlencode(params)}
+
+
+def _finish_facebook_pages_oauth(st: dict, access: str):
+    """Discovers managed Facebook Pages and stores their never-expiring Page Access Tokens."""
+    page_fields = "id,name,access_token"
+    pages = requests.get(
+        f"{IG_GRAPH_BASE_URL}/me/accounts",
+        params={"fields": page_fields, "limit": 100, "access_token": access},
+        timeout=20,
+    ).json()
+    candidate_pages: list[dict] = list(pages.get("data", []))
+    try:
+        biz = requests.get(
+            f"{IG_GRAPH_BASE_URL}/me/businesses",
+            params={
+                "fields": f"id,name,owned_pages{{{page_fields}}},client_pages{{{page_fields}}}",
+                "limit": 50,
+                "access_token": access,
+            },
+            timeout=20,
+        ).json()
+        for b in biz.get("data", []):
+            candidate_pages.extend((b.get("owned_pages") or {}).get("data", []))
+            candidate_pages.extend((b.get("client_pages") or {}).get("data", []))
+    except Exception:
+        pass
+
+    discovered: dict[str, tuple[str, str]] = {}
+    for pg in candidate_pages:
+        pid = str(pg.get("id") or "").strip()
+        ptok = str(pg.get("access_token") or "").strip()
+        pname = str(pg.get("name") or f"Facebook Sayfası {pid}").strip()
+        if pid and ptok and pid not in discovered:
+            discovered[pid] = (pname, ptok)
+
+    if not discovered:
+        err_msg = (pages.get("error") or {}).get("message") if isinstance(pages.get("error"), dict) else ""
+        raise HTTPException(
+            status_code=400,
+            detail=(
+                "Yönettiğiniz bir Facebook Sayfası veya yayın izni (pages_manage_posts) bulunamadı. "
+                "Meta onay ekranında tüm sayfaları seçtiğinizden emin olun."
+                + (f" [Meta: {err_msg}]" if err_msg else "")
+            ),
+        )
+
+    new_brand = st["b"] if len(discovered) == 1 else "atanmadi"
+    for pid, (pname, ptok) in discovered.items():
+        # Page tokens minted from a long-lived user token do not expire on their own.
+        db.upsert_account("FB", pname, pid, ptok, None, None, brand=new_brand)
+    return RedirectResponse(f"{st['r']}#settings?connected=FB")
+
+
 @router.get("/instagram/callback")
 def instagram_oauth_callback(state: str = "", code: Optional[str] = None, error: Optional[str] = None):
-    st = read_state(state, "IG")
+    st = read_state(state, "IG", "FB")
     if error or not code:
-        return RedirectResponse(f"{st['r']}#settings?cancelled=IG")
+        return RedirectResponse(f"{st['r']}#settings?cancelled={st['p']}")
     aid = os.getenv("META_APP_ID", META_APP_ID)
     asec = os.getenv("META_APP_SECRET", META_APP_SECRET)
     base = os.getenv("PUBLIC_API_BASE", PUBLIC_API_BASE).rstrip("/")
@@ -234,6 +303,9 @@ def instagram_oauth_callback(state: str = "", code: Optional[str] = None, error:
     ).json()
     access = ll.get("access_token", tok["access_token"])
     expires_at = (datetime.now(timezone.utc) + timedelta(seconds=int(ll.get("expires_in", 5184000)))).isoformat()
+
+    if st["p"] == "FB":
+        return _finish_facebook_pages_oauth(st, access)
 
     # 3. Discover linked Instagram Business/Creator accounts via user's Facebook Pages
     page_fields = "id,name,instagram_business_account{id,username},connected_instagram_account{id,username}"

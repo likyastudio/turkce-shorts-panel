@@ -904,6 +904,8 @@ const brandShort = id => {
   const b = BRANDS_LIST.find(x => x.id === id);
   return b ? `${b.icon} ${b.label}` : '⚡ AKILALMAZ';
 };
+const platIcon = p => p === 'YT' ? '▶️' : p === 'FB' ? '📘' : '📸';
+const platName = p => p === 'YT' ? 'YouTube' : p === 'FB' ? 'Facebook' : 'Instagram';
 
 const COVER_STYLES = [
   { id: 'default', label: 'Varsayılan Prompt', suffix: '' },
@@ -1946,7 +1948,7 @@ function platformBadgesHtml(slug) {
   const logs = pubByVideo[slug] || [];
   if (!logs.length) return '';
   return `<div class="plat-row">${logs.map(l => {
-    const ic = l.platform === 'YT' ? 'YT' : 'IG';
+    const ic = l.platform === 'YT' ? 'YT' : (l.platform === 'FB' ? 'FB' : 'IG');
     const inner = `<span class="dot"></span>${ic} · ${esc(l.status)}`;
     return l.platform_post_url
       ? `<a class="badge ${badge(l.status)}" href="${esc(l.platform_post_url)}" target="_blank" rel="noreferrer" title="${esc(l.account_name || '')}">${inner} ↗</a>`
@@ -3032,8 +3034,8 @@ function openPublishModal(slug) {
     ? `<div class="block" style="border-color:var(--warn)"><b>Cloud Run API URL tanımlı değil</b><div class="panel-sub" style="margin-top:4px">Önce Ayarlar sekmesinden Cloud Run URL ve API anahtarınızı girin.</div><div class="row" style="margin-top:10px"><button class="btn primary sm" onclick="closeModal();setView('settings')">Ayarlara Git</button></div></div>`
     : accounts.length === 0
       ? `<div class="block" style="border-color:var(--warn)"><b>Bağlı kanal bulunamadı</b><div class="panel-sub" style="margin-top:4px">Planlama yapabilirsiniz; yayın saati gelmeden Ayarlar'dan YouTube/IG bağlamanız yeterlidir.</div><div class="row" style="margin-top:10px"><button class="btn primary sm" onclick="closeModal();setView('settings')">Kanal Bağla</button></div></div>`
-      : `<div class="fld"><label>Hedef Kanallar (YouTube & Instagram)</label>${accounts.map(a =>
-          `<label class="name-row" style="cursor:pointer"><span><input type="checkbox" name="acc_id" value="${a.id}" data-brand="${esc(a.brand || 'akilalmaz')}" ${(a.brand || 'akilalmaz') === initBrand ? 'checked' : ''}> <b>${a.platform==='YT'?'▶️ YouTube':'📸 Instagram'}</b> · ${esc(a.account_name)} <span class="badge b-mut" style="margin-left:4px">${esc(brandLabel(a.brand || 'akilalmaz'))}</span></span><span class="badge b-ok">Bağlı</span></label>`
+      : `<div class="fld"><label>Hedef Kanallar (YouTube, Instagram & Facebook)</label>${accounts.map(a =>
+          `<label class="name-row" style="cursor:pointer"><span><input type="checkbox" name="acc_id" value="${a.id}" data-brand="${esc(a.brand || 'akilalmaz')}" ${(a.brand || 'akilalmaz') === initBrand ? 'checked' : ''}> <b>${platIcon(a.platform)} ${platName(a.platform)}</b> · ${esc(a.account_name)} <span class="badge b-mut" style="margin-left:4px">${esc(brandLabel(a.brand || 'akilalmaz'))}</span></span><span class="badge b-ok">Bağlı</span></label>`
         ).join('')}</div>`;
 
   document.getElementById('modal-root').innerHTML = `
@@ -3041,7 +3043,7 @@ function openPublishModal(slug) {
       <div class="modal">
         <div class="panel-head" style="margin-bottom:14px">
           <div>
-            <h3 style="margin:0;font-size:18px;font-weight:800">YT & IG Yayın & Planlama</h3>
+            <h3 style="margin:0;font-size:18px;font-weight:800">YT, IG & FB Yayın & Planlama</h3>
             <div class="panel-sub">${esc(v.title)}</div>
           </div>
           <button class="btn ghost icon-btn" onclick="closeModal()" aria-label="Kapat">✕</button>
@@ -3071,8 +3073,8 @@ function openPublishModal(slug) {
         ${coverBannerHtml}
         <div class="fld"><label for="p_title">YouTube Shorts Başlık</label><input id="p_title" type="text" maxlength="100" value="${esc(v.meta?.youtube?.title || v.title)}"></div>
         <div class="fld"><label for="p_desc">YouTube Shorts Açıklama</label><textarea id="p_desc" maxlength="4900" rows="3">${esc(v.meta?.youtube?.description || '')}</textarea></div>
-        <div class="fld"><label for="p_ig">Instagram Reels Açıklama</label><textarea id="p_ig" maxlength="2200" rows="3">${esc(v.meta?.instagram?.caption || '')}</textarea></div>
-        <label class="tg" style="margin-bottom:12px"><input type="checkbox" id="p_ai_label" checked> 🤖 Instagram "AI Etiketi Ekle" (Reels'te AI bilgisi etiketi açık paylaşılır)</label>
+        <div class="fld"><label for="p_ig">Instagram & Facebook Reels Açıklama</label><textarea id="p_ig" maxlength="2200" rows="3">${esc(v.meta?.instagram?.caption || '')}</textarea></div>
+        <label class="tg" style="margin-bottom:12px"><input type="checkbox" id="p_ai_label" checked> 🤖 Instagram & Facebook "AI Etiketi Ekle" (Reels'te AI bilgisi etiketi açık paylaşılır)</label>
         <div class="fld"><label for="p_thumb">Instagram Kapak Karesi (ms)</label><input id="p_thumb" type="number" value="1500" min="0" step="500"></div>
         <div id="p_msg" class="panel-sub" style="margin-bottom:10px"></div>
         <div class="row">
@@ -3263,7 +3265,7 @@ function runScheduleNow(id) { return once('post' + id, () => runScheduleNowInner
 async function runScheduleNowInner(id) {
   const p = scheduledPosts.find(x => x.id === id);
   const names = p ? getScheduledTargets(p).filter(a => !(p.yt_uploaded && a.platform === 'YT')).map(a => a.account_name) : [];
-  const ytNote = p?.yt_uploaded ? '\n\nYouTube\'daki video kendi planlı saatinde yayınlanır; şimdi yalnızca Instagram\'a gönderilir.' : '';
+  const ytNote = p?.yt_uploaded ? '\n\nYouTube\'daki video kendi planlı saatinde yayınlanır; şimdi yalnızca Instagram / Facebook\'a gönderilir.' : '';
   if (!confirm(`"${p?.title || ''}" HEMEN yayınlansın mı?\nKanallar: ${names.join(', ') || 'yok'}${ytNote}`)) return;
   try {
     await apiFetch(`/api/schedule/${id}/run-now`, { method: 'POST' });
@@ -3310,7 +3312,7 @@ function toggleUploadMode(mode) {
 
 function openUploadModal(defaultBrand, platformMode = 'ALL') {
   const b = (defaultBrand && defaultBrand !== 'all') ? defaultBrand : (activeBrandFilter !== 'all' ? activeBrandFilter : 'likyastudios');
-  const pm = (platformMode === 'YT' || platformMode === 'IG') ? platformMode : 'ALL';
+  const pm = (platformMode === 'YT' || platformMode === 'IG' || platformMode === 'FB') ? platformMode : 'ALL';
   const slotObj = nextByBrand[b] || nextSlot;
   const slotLbl = slotObj?.label_tr || '06:01–06:07 TR';
   const defaultTrLocal = slotObj?.scheduled_at_tr ? slotObj.scheduled_at_tr.slice(0, 16) : '';
@@ -3318,23 +3320,28 @@ function openUploadModal(defaultBrand, platformMode = 'ALL') {
     ? '▶️ YouTube Shorts Yayın & Planla'
     : pm === 'IG'
       ? '📸 Instagram Reels Yayın & Planla'
-      : '➕ Ortak (YT + IG) Yükle & Planla';
+      : pm === 'FB'
+        ? '📘 Facebook Reels Yayın & Planla'
+        : '➕ Ortak (YT + IG + FB) Yükle & Planla';
   const modalSub = pm === 'YT'
     ? 'Sadece seçtiğiniz YouTube kanalına Shorts olarak planlayın veya anında yayınlayın.'
     : pm === 'IG'
       ? 'Sadece seçtiğiniz Instagram hesabına Reels olarak planlayın veya anında yayınlayın.'
-      : 'MP4 dosyasını seçtiğiniz YouTube + Instagram kanallarına birlikte planlayın veya yayınlayın.';
+      : pm === 'FB'
+        ? 'Sadece seçtiğiniz Facebook Sayfasına Reels olarak planlayın veya anında yayınlayın.'
+        : 'MP4 dosyasını seçtiğiniz YouTube, Instagram ve Facebook kanallarına birlikte planlayın veya yayınlayın.';
 
   const filteredAccs = pm === 'ALL' ? accounts : accounts.filter(a => a.platform === pm);
+  const platTitle = pm === 'YT' ? 'YouTube' : pm === 'IG' ? 'Instagram' : pm === 'FB' ? 'Facebook' : 'YouTube, Instagram & Facebook';
   const chHtml = filteredAccs.length ? `
     <div class="fld">
-      <label>Hedef Kanallar (${pm === 'YT' ? 'YouTube' : pm === 'IG' ? 'Instagram' : 'YouTube & Instagram'})</label>
+      <label>Hedef Kanallar (${platTitle})</label>
       ${filteredAccs.map(a => {
         const ab = a.brand || 'akilalmaz';
         const checked = ab === b ? 'checked' : '';
-        return `<label class="name-row" style="cursor:pointer"><span><input type="checkbox" name="u_acc_id" value="${a.id}" data-brand="${esc(ab)}" data-platform="${esc(a.platform)}" ${checked}> <b>${a.platform==='YT'?'▶️ YouTube':'📸 Instagram'}</b> · ${esc(a.account_name)} <span class="badge b-mut" style="margin-left:4px">${esc(brandLabel(ab))}</span></span><span class="badge b-ok">Bağlı</span></label>`;
+        return `<label class="name-row" style="cursor:pointer"><span><input type="checkbox" name="u_acc_id" value="${a.id}" data-brand="${esc(ab)}" data-platform="${esc(a.platform)}" ${checked}> <b>${platIcon(a.platform)} ${platName(a.platform)}</b> · ${esc(a.account_name)} <span class="badge b-mut" style="margin-left:4px">${esc(brandLabel(ab))}</span></span><span class="badge b-ok">Bağlı</span></label>`;
       }).join('')}
-    </div>` : `<div class="block" style="border-color:var(--warn);margin-bottom:12px"><b>Bağlı ${pm === 'YT' ? 'YouTube' : pm === 'IG' ? 'Instagram' : 'YouTube/Instagram'} kanalı bulunamadı</b><div class="panel-sub" style="margin-top:4px">Planlama yapabilirsiniz; yayın saatinden önce VI. Ayarlar'dan kanalı bağlayıp markasını seçmeniz yeterlidir.</div></div>`;
+    </div>` : `<div class="block" style="border-color:var(--warn);margin-bottom:12px"><b>Bağlı ${platTitle} kanalı bulunamadı</b><div class="panel-sub" style="margin-top:4px">Planlama yapabilirsiniz; yayın saatinden önce Ayarlar'dan kanalı bağlayıp markasını seçmeniz yeterlidir.</div></div>`;
 
   document.getElementById('modal-root').innerHTML = `
     <div class="modal-bg" onclick="if(event.target===this)closeModal()">
@@ -3362,16 +3369,16 @@ function openUploadModal(defaultBrand, platformMode = 'ALL') {
             <input id="u_dt" type="datetime-local" value="${esc(defaultTrLocal)}" disabled>
           </div>
           <label class="tg"><input type="checkbox" id="u_auto_slot" checked onchange="document.getElementById('u_dt').disabled=this.checked"> Otomatik sıradaki haftalık slotu kullan (06:01–06:07 TR)</label>
-          ${pm !== 'IG' ? `<label class="tg" style="margin-top:6px"><input type="checkbox" id="u_yt_sync" checked> YouTube Studio'ya hemen <b>"Planlandı"</b> olarak yükle (<code class="mono">publishAt</code>)</label>` : ''}
+          ${pm !== 'IG' && pm !== 'FB' ? `<label class="tg" style="margin-top:6px"><input type="checkbox" id="u_yt_sync" checked> YouTube Studio'ya hemen <b>"Planlandı"</b> olarak yükle (<code class="mono">publishAt</code>)</label>` : ''}
         </div>
         ${chHtml}
         <div class="fld">
           <label for="u_file">Video Dosyası (.mp4)</label>
           <input id="u_file" type="file" accept="video/mp4" style="padding:8px;background:var(--paper);border:1px dashed var(--line-strong);border-radius:6px;width:100%">
         </div>
-        <div class="fld"><label for="u_title">${pm === 'IG' ? 'Reels Başlığı / Kayıt Adı' : 'YouTube Shorts Başlığı'}</label><input id="u_title" type="text" maxlength="100" placeholder="${pm === 'IG' ? 'Kısa başlık / konu adı' : 'Çarpıcı başlık #shorts'}"></div>
-        ${pm !== 'IG' ? `<div class="fld"><label for="u_desc">YouTube Açıklama & Etiketler</label><textarea id="u_desc" maxlength="4900" rows="2" placeholder="Kısa açıklama + #shorts #etiketler"></textarea></div>` : ''}
-        ${pm !== 'YT' ? `<div class="fld"><label for="u_ig">Instagram Reels Açıklama & Etiketler</label><textarea id="u_ig" maxlength="2200" rows="3" placeholder="Reels açıklaması + #reels #keşfet"></textarea></div><label class="tg" style="margin-bottom:12px"><input type="checkbox" id="u_ai_label" checked> 🤖 Instagram "AI Etiketi Ekle" (Reels'te AI bilgisi etiketi açık paylaşılır)</label>` : ''}
+        <div class="fld"><label for="u_title">${pm === 'IG' || pm === 'FB' ? 'Reels Başlığı / Kayıt Adı' : 'YouTube Shorts Başlığı'}</label><input id="u_title" type="text" maxlength="100" placeholder="${pm === 'IG' || pm === 'FB' ? 'Kısa başlık / konu adı' : 'Çarpıcı başlık #shorts'}"></div>
+        ${pm !== 'IG' && pm !== 'FB' ? `<div class="fld"><label for="u_desc">YouTube Açıklama & Etiketler</label><textarea id="u_desc" maxlength="4900" rows="2" placeholder="Kısa açıklama + #shorts #etiketler"></textarea></div>` : ''}
+        ${pm !== 'YT' ? `<div class="fld"><label for="u_ig">${pm === 'FB' ? 'Facebook Reels' : 'Instagram & Facebook Reels'} Açıklama & Etiketler</label><textarea id="u_ig" maxlength="2200" rows="3" placeholder="Reels açıklaması + #reels #keşfet"></textarea></div><label class="tg" style="margin-bottom:12px"><input type="checkbox" id="u_ai_label" checked> 🤖 Instagram & Facebook "AI Etiketi Ekle" (Reels'te AI bilgisi etiketi açık paylaşılır)</label>` : ''}
         <div class="fld">
           <label for="u_cov_file">Kapak Görseli Dosyası (JPG/PNG — opsiyonel, YouTube Studio'ya otomatik eklenir)</label>
           <input id="u_cov_file" type="file" accept="image/jpeg,image/png,image/webp" style="padding:8px;background:var(--paper);border:1px dashed var(--line-strong);border-radius:6px;width:100%">
@@ -3404,7 +3411,7 @@ async function submitUploadInner() {
   const ig = (igEl ? igEl.value.trim() : '') || desc;
   const covPrompt = document.getElementById('u_cov').value.trim();
   const isAi = pm === 'YT' ? false : !!document.getElementById('u_ai_label')?.checked;
-  const syncYt = pm === 'IG' ? false : (document.getElementById('u_yt_sync')?.checked ?? true);
+  const syncYt = (pm === 'IG' || pm === 'FB') ? false : (document.getElementById('u_yt_sync')?.checked ?? true);
   const autoSlot = document.getElementById('u_auto_slot')?.checked ?? true;
   const dtVal = document.getElementById('u_dt')?.value || '';
   let selectedAccIds, schedIso;
@@ -3481,7 +3488,7 @@ async function submitUploadInner() {
         }),
       });
       closeModal();
-      toast(`${brandLabel(brand)} · ${pm === 'IG' ? 'Instagram' : pm === 'YT' ? 'YouTube' : 'YT + IG'} yayını başlatıldı!`, 'ok');
+      toast(`${brandLabel(brand)} · ${pm === 'IG' ? 'Instagram' : pm === 'YT' ? 'YouTube' : pm === 'FB' ? 'Facebook' : 'YT + IG + FB'} yayını başlatıldı!`, 'ok');
     } else {
       msg.textContent = '3/3 · Yayın planına ve kanallara ekleniyor…';
       const payload = {
@@ -3716,8 +3723,8 @@ function postMatchesBrand(p, brandId) {
 const openDescs = new Set();
 function scheduleTextHtml(p, scope) {
   const parts = [];
-  if (scope !== 'IG') parts.push(['YouTube açıklaması', p.description]);
-  if (scope !== 'YT') parts.push(['Instagram metni', p.ig_caption || p.description]);
+  if (scope !== 'IG' && scope !== 'FB') parts.push(['YouTube açıklaması', p.description]);
+  if (scope !== 'YT') parts.push([scope === 'FB' ? 'Facebook Reels metni' : 'Instagram & Facebook metni', p.ig_caption || p.description]);
   const first = (parts[0][1] || '').trim();
   const key = `${p.id}_${scope || ''}`;
   if (!parts.some(x => (x[1] || '').trim())) return '<div class="panel-sub" style="color:var(--warn)">Açıklama yazılmamış</div>';
@@ -3745,7 +3752,7 @@ function openVideoPreview(id) {
           onerror="this.outerHTML='<div class=&quot;ph&quot;>Video dosyası açılamadı.</div>'"></video>
         <div style="margin-top:14px">
           ${copyBlock('pv_yt', 'YouTube açıklaması', p.description || '')}
-          ${copyBlock('pv_ig', 'Instagram metni', p.ig_caption || '')}
+          ${copyBlock('pv_ig', 'Instagram & Facebook metni', p.ig_caption || '')}
         </div>
       </div>
     </div>`;
@@ -3763,12 +3770,12 @@ function openEditSchedule(id) {
           <div class="panel-sub">${esc(brandLabel(p.brand))} · ${esc(p.label_tr || '')}</div></div>
           <button class="btn ghost icon-btn" onclick="closeModal()" aria-label="Kapat">✕</button>
         </div>
-        ${lock ? '<div class="block" style="border-color:var(--warn)">Video YouTube\'a planlı yüklendi. Başlık, açıklama ve saati YouTube Studio\'dan değiştirin; burada yalnızca Instagram metni ve AI etiketi değişir.</div>' : ''}
+        ${lock ? '<div class="block" style="border-color:var(--warn)">Video YouTube\'a planlı yüklendi. Başlık, açıklama ve saati YouTube Studio\'dan değiştirin; burada yalnızca Instagram/Facebook metni ve AI etiketi değişir.</div>' : ''}
         <div class="fld"><label for="e_dt">Yayın Tarihi & Saati (Türkiye)</label><input id="e_dt" type="datetime-local" value="${isoToTrLocal(p.scheduled_at)}" ${lock}></div>
         <div class="fld"><label for="e_title">Başlık</label><input id="e_title" type="text" maxlength="100" value="${esc(p.title)}" ${lock}></div>
         <div class="fld"><label for="e_desc">YouTube açıklaması</label><textarea id="e_desc" maxlength="4900" rows="4" ${lock}>${esc(p.description || '')}</textarea></div>
-        <div class="fld"><label for="e_ig">Instagram metni</label><textarea id="e_ig" maxlength="2200" rows="4">${esc(p.ig_caption || '')}</textarea></div>
-        <label class="tg" style="margin-bottom:12px"><input type="checkbox" id="e_ai_label" ${p.is_ai_generated ? 'checked' : ''}> 🤖 Instagram "AI Etiketi Ekle" (Reels'te AI bilgisi etiketi açık paylaşılır)</label>
+        <div class="fld"><label for="e_ig">Instagram & Facebook Reels metni</label><textarea id="e_ig" maxlength="2200" rows="4">${esc(p.ig_caption || '')}</textarea></div>
+        <label class="tg" style="margin-bottom:12px"><input type="checkbox" id="e_ai_label" ${p.is_ai_generated ? 'checked' : ''}> 🤖 Instagram & Facebook "AI Etiketi Ekle" (Reels'te AI bilgisi etiketi açık paylaşılır)</label>
         <div id="e_msg" class="panel-sub" style="margin-bottom:10px"></div>
         <div class="row">
           <button id="e_btn" class="btn primary" onclick="submitEditSchedule(${Number(p.id)})">Kaydet</button>
@@ -3826,9 +3833,9 @@ function renderScheduleCard(p, platformScope, apiUrl) {
         }
         const st = p.status === 'Planlandı' ? 'Saatinde panelden gönderilecek' : p.status;
         const cls = badge(p.status);
-        return `<span class="badge ${cls}">📸 ${esc(a.account_name)} · ${st}</span>`;
+        return `<span class="badge ${cls}">${platIcon(a.platform)} ${esc(a.account_name)} · ${st}</span>`;
       }).join('')}</div>`
-    : `<div class="panel-sub" style="margin-top:4px">${platformScope === 'IG' ? 'Bu marka için henüz bağlı Instagram hesabı yok' : 'Bu marka için henüz bağlı YouTube kanalı yok'} (<a href="#settings" onclick="setView('settings');return false">VI. Ayarlar</a>).</div>`;
+    : `<div class="panel-sub" style="margin-top:4px">${platformScope === 'IG' ? 'Bu marka için henüz bağlı Instagram hesabı yok' : platformScope === 'FB' ? 'Bu marka için henüz bağlı Facebook sayfası yok' : 'Bu marka için henüz bağlı YouTube kanalı yok'} (<a href="#settings" onclick="setView('settings');return false">Ayarlar</a>).</div>`;
 
   return `
     <article class="sched-card">
@@ -3841,11 +3848,11 @@ function renderScheduleCard(p, platformScope, apiUrl) {
           <span class="badge b-mut">${esc(brandLabel(brand))}</span>
           <span class="mono" style="color:var(--coral);font-weight:700;font-size:12.5px">${esc(p.label_tr || p.scheduled_at)}</span>
           <span class="badge ${badge(p.status)}"><span class="dot"></span>${esc(p.status)}</span>
-          ${platformScope !== 'IG' && p.yt_uploaded
+          ${platformScope !== 'IG' && platformScope !== 'FB' && p.yt_uploaded
             ? `<a class="badge b-ok" href="${esc(p.yt_video_url || '#')}" target="_blank" rel="noreferrer"><span class="dot"></span>YT Planlandı ↗</a>`
             : ''}
           ${platformScope !== 'YT' && p.is_ai_generated
-            ? `<span class="badge b-info" title="Instagram Reels paylaşımında is_ai_generated=true gönderilir">🤖 AI Etiketi</span>`
+            ? `<span class="badge b-info" title="Instagram & Facebook Reels paylaşımında is_ai_generated=true gönderilir">🤖 AI Etiketi</span>`
             : ''}
           ${covUrl
             ? `<span class="badge b-ok">9:16 Kapak ✓</span>`
@@ -3863,7 +3870,7 @@ function renderScheduleCard(p, platformScope, apiUrl) {
         </button>
         <button class="btn sm" onclick="openInViralStudio('${escJsAttr(p.video_id)}', '${escJsAttr(brand)}')">🔥 Viral</button>
         ${p.status === 'Hata' ? `<button class="btn sm ink-btn" onclick="reschedulePost(${Number(p.id)})">🔁 Sıradaki Slota Planla</button>` : ''}
-        ${platformScope !== 'IG' && !p.yt_uploaded && p.status === 'Planlandı' ? `<button class="btn sm ink-btn" onclick="syncPostToYouTube(${Number(p.id)})">YT'ye Planla</button>` : ''}
+        ${platformScope !== 'IG' && platformScope !== 'FB' && !p.yt_uploaded && p.status === 'Planlandı' ? `<button class="btn sm ink-btn" onclick="syncPostToYouTube(${Number(p.id)})">YT'ye Planla</button>` : ''}
         ${p.status === 'Planlandı' || p.status === 'Hata' ? `<button class="btn sm" onclick="runScheduleNow(${Number(p.id)})">Şimdi Yayınla</button>` : ''}
         <button class="btn sm" onclick="openVideoPreview(${Number(p.id)})">▶ İzle</button>
         ${p.status === 'Planlandı' || p.status === 'Hata' ? `<button class="btn sm" onclick="openEditSchedule(${Number(p.id)})">✏️ Düzenle</button>` : ''}
@@ -3914,6 +3921,7 @@ function renderSchedule(el) {
     : accounts.filter(a => (a.brand || 'akilalmaz') === activeBrandFilter);
   const ytAccounts = brandAccounts.filter(a => a.platform === 'YT');
   const igAccounts = brandAccounts.filter(a => a.platform === 'IG');
+  const fbAccounts = brandAccounts.filter(a => a.platform === 'FB');
 
   const ytPosts = visible.filter(p => {
     const t = getScheduledTargets(p);
@@ -3925,17 +3933,22 @@ function renderSchedule(el) {
     if (Array.isArray(p.account_ids) && p.account_ids.length) return t.some(a => a.platform === 'IG');
     return t.length === 0 || t.some(a => a.platform === 'IG');
   });
+  const fbPosts = visible.filter(p => {
+    const t = getScheduledTargets(p);
+    if (Array.isArray(p.account_ids) && p.account_ids.length) return t.some(a => a.platform === 'FB');
+    return t.some(a => a.platform === 'FB');
+  });
 
   el.innerHTML = `
     <div class="workspace-full">
       <div class="studio-hero">
         <div>
-          <div class="eyebrow">BÖLÜM III · 4 MARKA YOUTUBE & INSTAGRAM YAYIN MERKEZİ</div>
-          <h2>Yayın Planı & YouTube / Instagram Masası</h2>
-          <p>Her marka (<b>AKILALMAZ, Kadim Anadolu, Likya Studios, WhoOwnsFood / FoodBallsTV</b>) için <b>YouTube Shorts</b> ve <b>Instagram Reels</b> videolarını ayrı ayrı veya birlikte planlayıp yayınlayın.</p>
+          <div class="eyebrow">BÖLÜM III · 4 MARKA YOUTUBE, INSTAGRAM & FACEBOOK YAYIN MERKEZİ</div>
+          <h2>Yayın Planı & YouTube / Instagram / Facebook Masası</h2>
+          <p>Her marka (<b>AKILALMAZ, Kadim Anadolu, Likya Studios, WhoOwnsFood / FoodBallsTV</b>) için <b>YouTube Shorts</b>, <b>Instagram Reels</b> ve <b>Facebook Reels</b> videolarını ayrı ayrı veya birlikte planlayıp yayınlayın.</p>
         </div>
         <div class="row">
-          <button class="btn primary" ${!apiUrl?'disabled':''} onclick="openUploadModal('${activeBrand}', 'ALL')">➕ Ortak (YT + IG) Planla</button>
+          <button class="btn primary" ${!apiUrl?'disabled':''} onclick="openUploadModal('${activeBrand}', 'ALL')">➕ Ortak (YT + IG + FB) Planla</button>
           <button class="btn ink-btn" ${!apiUrl?'disabled':''} onclick="bulkScheduleAll()">⚡ AKILALMAZ Videolarını Sırala</button>
           <button class="btn" ${!apiUrl || coverSyncing?'disabled':''} onclick="syncAllCoversToYouTube()">${coverSyncing ? '<span class="spinner"></span> Senkronlanıyor…' : '🖼️ Kapakları YT\'ye Senkronla'}</button>
           ${visible.some(p => p.error_message || p.status === 'Hata')
@@ -3983,7 +3996,7 @@ function renderSchedule(el) {
               <div class="panel-sub" style="margin-top:4px">
                 ${ytAccounts.length
                   ? ytAccounts.map(a => `<span class="badge b-ok" style="margin-right:4px">▶️ ${esc(a.account_name)}</span>`).join('')
-                  : `Bu marka için bağlı YouTube kanalı yok · <a href="#settings" onclick="setView('settings');return false">VI. Ayarlar'dan bağla</a>`}
+                  : `Bu marka için bağlı YouTube kanalı yok · <a href="#settings" onclick="setView('settings');return false">Ayarlar'dan bağla</a>`}
               </div>
             </div>
             <div class="row" style="gap:6px">
@@ -4005,7 +4018,7 @@ function renderSchedule(el) {
               <div class="panel-sub" style="margin-top:4px">
                 ${igAccounts.length
                   ? igAccounts.map(a => `<span class="badge b-ok" style="margin-right:4px">📸 ${esc(a.account_name)}</span>`).join('')
-                  : `Bu marka için bağlı Instagram hesabı yok · <a href="#settings" onclick="setView('settings');return false">VI. Ayarlar'dan bağla</a>`}
+                  : `Bu marka için bağlı Instagram hesabı yok · <a href="#settings" onclick="setView('settings');return false">Ayarlar'dan bağla</a>`}
               </div>
             </div>
             <button class="btn sm primary" ${!apiUrl?'disabled':''} onclick="openUploadModal('${activeBrand}', 'IG')">➕ Instagram'a Planla / Yayınla</button>
@@ -4015,6 +4028,23 @@ function renderSchedule(el) {
             ? `<div class="sched-list">${igPosts.map(p => renderScheduleCard(p, 'IG', apiUrl)).join('')}</div>`
             : `<div class="ph">Bu marka için Instagram Reels kuyruğunda henüz video yok.<br><button class="btn sm primary" style="margin-top:10px" ${!apiUrl?'disabled':''} onclick="openUploadModal('${activeBrand}', 'IG')">➕ İlk Instagram Reels'ini Planla / Yayınla</button></div>`}
         </div>
+      </div>
+
+      <div class="panel" style="margin-top:20px">
+        <div class="panel-head" style="margin-bottom:12px">
+          <div>
+            <h3 style="margin:0;font-size:17px;font-weight:800">📘 Facebook Reels · Yayın & Planlama (${fbPosts.length})</h3>
+            <div class="panel-sub" style="margin-top:4px">
+              ${fbAccounts.length
+                ? fbAccounts.map(a => `<span class="badge b-ok" style="margin-right:4px">📘 ${esc(a.account_name)}</span>`).join('')
+                : `Bu marka için bağlı Facebook sayfası yok · <a href="#settings" onclick="setView('settings');return false">Ayarlar'dan bağla</a>`}
+            </div>
+          </div>
+          <button class="btn sm primary" ${!apiUrl?'disabled':''} onclick="openUploadModal('${activeBrand}', 'FB')">➕ Facebook'a Planla / Yayınla</button>
+        </div>
+        ${fbPosts.length
+          ? `<div class="sched-list">${fbPosts.map(p => renderScheduleCard(p, 'FB', apiUrl)).join('')}</div>`
+          : `<div class="ph">${fbAccounts.length ? 'Bu marka için Facebook Reels kuyruğunda henüz video yok.' : 'Facebook sayfalarını Ayarlar sekmesinden bağladıktan sonra planlı Reels videoları saatinde Facebook Sayfalarına da otomatik paylaşılır.'}</div>`}
       </div>
     </div>`;
 }
@@ -4129,13 +4159,14 @@ function renderSettings(el) {
             <select id="cfg_conn_brand" aria-label="Bağlanacak kanalın markası" style="width:auto">
               ${BRANDS_LIST.map(b => `<option value="${b.id}">${b.icon} ${b.label}</option>`).join('')}
             </select>
-            <button class="btn ink-btn" ${!apiUrl?'disabled':''} onclick="connectChannel('youtube')">YouTube Kanalı Bağla</button>
-            <button class="btn" ${!apiUrl?'disabled':''} onclick="connectChannel('instagram')">Instagram Hesabı Bağla</button>
+            <button class="btn ink-btn" ${!apiUrl?'disabled':''} onclick="connectChannel('youtube')">▶️ YouTube Bağla</button>
+            <button class="btn" ${!apiUrl?'disabled':''} onclick="connectChannel('instagram')">📸 Instagram Bağla</button>
+            <button class="btn" ${!apiUrl?'disabled':''} onclick="connectChannel('facebook')">📘 Facebook Sayfası Bağla</button>
           </div>
           ${accounts.length ? accounts.map(a => `
             <div class="name-row" style="flex-wrap:wrap">
               <div>
-                <b>${a.platform==='YT'?'▶️ YouTube':'📸 Instagram'}</b> · ${esc(a.account_name)}
+                <b>${platIcon(a.platform)} ${platName(a.platform)}</b> · ${esc(a.account_name)}
                 <div class="panel-sub mono">ID: ${esc(a.external_id)}</div>
               </div>
               <div class="row">
@@ -4206,7 +4237,7 @@ function renderReports(el) {
     </div>`;
 
   const body = analyticsLoading && !analyticsData
-    ? `<div class="panel"><div class="ph">YouTube & Instagram canlı izlenme verileri alınıyor…</div></div>`
+    ? `<div class="panel"><div class="ph">YouTube, Instagram & Facebook canlı izlenme verileri alınıyor…</div></div>`
     : analyticsError
       ? `<div class="panel" style="border-color:var(--err)"><b>Rapor alınamadı:</b> ${esc(analyticsError)}</div>`
       : !analyticsData
@@ -4234,12 +4265,12 @@ function renderReports(el) {
                     <div class="row" style="gap:10px;align-items:center">
                       ${c.thumbnail ? `<img src="${esc(c.thumbnail)}" alt="" style="width:42px;height:42px;border-radius:50%;object-fit:cover;border:1px solid var(--line)">` : ''}
                       <div>
-                        <div style="font-weight:700">${c.platform==='YT'?'▶️':'📸'} ${esc(c.title)} <span class="badge">${esc(brandLabel(c.brand))}</span></div>
+                        <div style="font-weight:700">${platIcon(c.platform)} ${esc(c.title)} <span class="badge">${esc(brandLabel(c.brand))}</span></div>
                         <div class="panel-sub mono">${esc(c.custom_url || c.id)}</div>
                       </div>
                     </div>
                     <div style="text-align:right">
-                      <div style="font-weight:800;font-size:15px">${fmtNum(c.subscribers)} abone</div>
+                      <div style="font-weight:800;font-size:15px">${fmtNum(c.subscribers)} takipçi</div>
                       <div class="panel-sub">${fmtNum(c.video_count)} video</div>
                     </div>
                   </div>
@@ -4289,7 +4320,7 @@ function renderReports(el) {
                           </td>
                           <td style="padding:10px 8px">
                             <div style="font-weight:600">${esc(brandLabel(v.brand))}</div>
-                            <div class="panel-sub">${v.platform==='YT'?'▶️ YouTube':'📸 Instagram'} · ${esc(v.account_name||'')}</div>
+                            <div class="panel-sub">${platIcon(v.platform)} ${platName(v.platform)} · ${esc(v.account_name||'')}</div>
                           </td>
                           <td style="padding:10px 8px"><span class="badge ${stCls}">${esc(v.state)}</span></td>
                           <td style="padding:10px 8px;text-align:right;font-weight:800;font-size:15px" class="mono">${fmtNum(v.views)}</td>

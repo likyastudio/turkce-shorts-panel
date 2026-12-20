@@ -23,6 +23,7 @@ from app.oauth import auth_router, router as oauth_router
 from app.security import verify_api_key, verify_scheduler
 from app.services import covers as covers_svc
 from app.services import scheduler as sched_svc
+from app.services.facebook import publish_to_facebook_reel
 from app.services.instagram import publish_to_instagram
 from app.services.storage import download_video_to_tmp, upload_to_gcs_and_get_signed_url
 from app.services.youtube import apply_youtube_thumbnail, fetch_youtube_analytics, publish_to_youtube
@@ -47,7 +48,7 @@ def _startup():
 
 
 class ManualAccountIn(BaseModel):
-    platform: str = Field(pattern="^(YT|IG)$")
+    platform: str = Field(pattern="^(YT|IG|FB)$")
     account_name: str
     external_id: str
     access_token: str
@@ -77,6 +78,8 @@ class PublishRequest(BaseModel):
     yt_client_secret: Optional[str] = None
     ig_user_id: Optional[str] = None
     ig_access_token: Optional[str] = None
+    fb_page_id: Optional[str] = None
+    fb_access_token: Optional[str] = None
 
 
 async def _run_single_target(
@@ -133,6 +136,20 @@ async def _run_single_target(
                 is_ai_generated=is_ai,
             )
             db.update_publish_log(log_id, "Yayında", platform_post_url=res.get("url"))
+        elif platform == "FB":
+            caption = req.ig_caption or f"{req.title}\n\n{req.description}"
+            is_ai = db.resolve_is_ai_generated(acc.get("brand"), req.is_ai_generated)
+            res = await asyncio.to_thread(
+                publish_to_facebook_reel,
+                page_id=acc["external_id"],
+                page_access_token=acc["access_token"],
+                description=caption,
+                title=req.title,
+                video_url=signed_url,
+                local_file_path=local_path,
+                is_ai_generated=is_ai,
+            )
+            db.update_publish_log(log_id, "Yayında", platform_post_url=res.get("url"))
         else:
             raise RuntimeError(f"Desteklenmeyen platform: {platform}")
     except Exception as e:
@@ -140,7 +157,7 @@ async def _run_single_target(
 
 
 async def process_cross_post(req: PublishRequest, targets: list[tuple[int, dict]]):
-    """Background coordinator: prepares local MP4 + GCS Signed URL (if IG targeted), then publishes concurrently."""
+    """Background coordinator: prepares local MP4 + GCS Signed URL (if IG/FB targeted), then publishes concurrently."""
     temp_downloaded = None
     try:
         local_path = req.local_file_path
@@ -150,9 +167,9 @@ async def process_cross_post(req: PublishRequest, targets: list[tuple[int, dict]
             temp_downloaded = await asyncio.to_thread(download_video_to_tmp, req.video_url, req.video_id)
             local_path = temp_downloaded
 
-        needs_ig = any(acc["platform"] == "IG" for _, acc in targets)
+        needs_signed = any(acc["platform"] in ("IG", "FB") for _, acc in targets)
         signed_url = None
-        if needs_ig:
+        if needs_signed:
             use_gcs = os.getenv("USE_GCS_SIGNED_URL", "true").lower() in ("1", "true", "yes")
             if use_gcs and os.getenv("GCS_BUCKET_NAME"):
                 blob_name = f"temp-exports/{req.video_id}.mp4"
@@ -187,6 +204,7 @@ def health():
         "gcs_bucket": os.getenv("GCS_BUCKET_NAME", "likya-temp-videos"),
         "oauth_youtube_ready": bool(os.getenv("YT_CLIENT_ID")),
         "oauth_instagram_ready": bool(os.getenv("META_APP_ID")),
+        "oauth_facebook_ready": bool(os.getenv("META_APP_ID")),
     }
 
 
@@ -248,6 +266,11 @@ async def trigger_publish(req: PublishRequest, background_tasks: BackgroundTasks
             accounts.append({
                 "id": None, "platform": "IG", "account_name": "Instagram", "external_id": req.ig_user_id,
                 "access_token": req.ig_access_token,
+            })
+        if req.fb_page_id and req.fb_access_token:
+            accounts.append({
+                "id": None, "platform": "FB", "account_name": "Facebook", "external_id": req.fb_page_id,
+                "access_token": req.fb_access_token,
             })
         # Kanal seçilmeden "tüm markaların tüm kanallarına" yayınlamak yanlış kanala gönderir; reddet.
         if not accounts:
@@ -605,7 +628,7 @@ def _resolve_post_accounts(post: dict) -> list[dict]:
     wanted = None
     if found:
         # Eksik id'lerin platformu bilinmiyor: bulunanların dışında kalan platformları markadan tamamla
-        wanted = {"YT", "IG"} - have
+        wanted = {"YT", "IG", "FB"} - have
     brand_accs = db.list_accounts(include_tokens=True, brand=post_brand)
     extra = [a for a in brand_accs if (wanted is None or a.get("platform") in wanted) and a.get("id") not in {f.get("id") for f in found}]
     return found + extra
@@ -1611,9 +1634,82 @@ def _fetch_ig_analytics(acc: dict) -> dict:
     return {"platform": "IG", "channel": channel, "videos": videos}
 
 
+def _fetch_fb_analytics(acc: dict) -> dict:
+    """Fetches Facebook Page profile and recent Reels metrics via Meta Graph API."""
+    import requests as _req
+
+    page_id = acc.get("external_id")
+    token = acc.get("access_token")
+    base = os.getenv("FB_GRAPH_BASE_URL", os.getenv("IG_GRAPH_BASE_URL", "https://graph.facebook.com/v21.0")).rstrip("/")
+    prof = _req.get(
+        f"{base}/{page_id}",
+        params={"fields": "id,name,followers_count,fan_count,link,picture{url}", "access_token": token},
+        timeout=20,
+    ).json()
+    pic = ((prof.get("picture") or {}).get("data") or {}).get("url")
+    channel = {
+        "id": page_id,
+        "title": prof.get("name") or acc.get("account_name") or "Facebook Sayfası",
+        "custom_url": prof.get("link") or f"https://www.facebook.com/{page_id}",
+        "thumbnail": pic,
+        "subscribers": int(prof.get("followers_count") or prof.get("fan_count") or 0),
+        "total_views": 0,
+        "video_count": 0,
+    }
+    reels_resp = _req.get(
+        f"{base}/{page_id}/video_reels",
+        params={"fields": "id,description,permalink_url,created_time,length,thumbnails", "limit": 25, "access_token": token},
+        timeout=20,
+    ).json()
+    videos = []
+    for r in reels_resp.get("data") or []:
+        rid = str(r.get("id") or "")
+        if not rid:
+            continue
+        views, likes, comments = 0, 0, 0
+        try:
+            ins = _req.get(
+                f"{base}/{rid}/video_insights",
+                params={"metric": "fb_reels_total_plays,post_video_likes_by_reaction_type", "access_token": token},
+                timeout=10,
+            ).json()
+            for item in ins.get("data") or []:
+                vals = item.get("values") or []
+                if item.get("name") == "fb_reels_total_plays" and vals:
+                    views = int(vals[0].get("value") or 0)
+        except Exception:
+            pass
+        desc = (r.get("description") or "").strip()
+        title = desc.splitlines()[0][:90] if desc else "Facebook Reels"
+        p_url = r.get("permalink_url") or f"https://www.facebook.com/reel/{rid}/"
+        if p_url and not p_url.startswith("http"):
+            p_url = f"https://www.facebook.com{p_url}"
+        thumbs = ((r.get("thumbnails") or {}).get("data") or [])
+        thumb = thumbs[0].get("uri") if thumbs else ""
+        channel["total_views"] += views
+        videos.append({
+            "platform": "FB",
+            "video_id": rid,
+            "title": title,
+            "thumbnail": thumb,
+            "url": p_url,
+            "published_at": r.get("created_time"),
+            "publish_at": None,
+            "privacy_status": "public",
+            "state": "Yayında",
+            "views": views,
+            "likes": likes,
+            "comments": comments,
+            "engagement_rate": round(((likes + comments) / views) * 100, 2) if views > 0 else 0.0,
+            "duration": "",
+        })
+    channel["video_count"] = len(videos)
+    return {"platform": "FB", "channel": channel, "videos": videos}
+
+
 @app.get("/api/analytics", dependencies=[Depends(verify_api_key)])
 async def get_analytics(brand: Optional[str] = None, refresh: bool = False):
-    """Live YouTube & Instagram analytics for all connected channels and their published/scheduled videos."""
+    """Live YouTube, Instagram & Facebook analytics for all connected channels and their published/scheduled videos."""
     from datetime import datetime, timezone
 
     cache_key = (brand or "all").strip().lower()
@@ -1660,6 +1756,8 @@ async def get_analytics(brand: Optional[str] = None, refresh: bool = False):
                 )
             elif plat == "IG":
                 res = await asyncio.to_thread(_fetch_ig_analytics, acc)
+            elif plat == "FB":
+                res = await asyncio.to_thread(_fetch_fb_analytics, acc)
             else:
                 continue
 

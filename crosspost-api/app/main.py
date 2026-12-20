@@ -65,6 +65,7 @@ class PublishRequest(BaseModel):
     video_url: Optional[str] = None
     thumb_offset_ms: Optional[int] = None
     cover_url: Optional[str] = None
+    is_ai_generated: Optional[bool] = None
     category_id: str = "24"
     privacy_status: str = "public"
     # Preferred: DB account IDs from social_accounts
@@ -120,6 +121,7 @@ async def _run_single_target(
             if not signed_url:
                 raise RuntimeError("Instagram paylaşımı için geçerli video URL'si üretilemedi.")
             caption = req.ig_caption or f"{req.title}\n\n{req.description}"
+            is_ai = db.resolve_is_ai_generated(acc.get("brand"), req.is_ai_generated)
             res = await asyncio.to_thread(
                 publish_to_instagram,
                 video_url=signed_url,
@@ -128,6 +130,7 @@ async def _run_single_target(
                 ig_access_token=acc["access_token"],
                 thumb_offset_ms=req.thumb_offset_ms,
                 cover_url=req.cover_url,
+                is_ai_generated=is_ai,
             )
             db.update_publish_log(log_id, "Yayında", platform_post_url=res.get("url"))
         else:
@@ -445,6 +448,7 @@ class SchedulePostRequest(BaseModel):
     ig_caption: Optional[str] = None
     cover_url: Optional[str] = None
     thumb_offset_ms: int = 1500
+    is_ai_generated: Optional[bool] = None
     account_ids: Optional[list[int]] = None
     scheduled_at: Optional[str] = None  # ISO 8601 (UTC or +03:00); if omitted, auto_next_slot is used
     auto_next_slot: bool = False
@@ -459,6 +463,7 @@ class BulkDailyItem(BaseModel):
     ig_caption: Optional[str] = None
     cover_url: Optional[str] = None
     thumb_offset_ms: int = 1500
+    is_ai_generated: Optional[bool] = None
 
 
 class BulkDailyRequest(BaseModel):
@@ -643,6 +648,7 @@ async def _execute_scheduled_post(post: dict, manual: bool = False) -> bool:
             ig_caption=post.get("ig_caption"),
             cover_url=post.get("cover_url"),
             thumb_offset_ms=post.get("thumb_offset_ms") or 1500,
+            is_ai_generated=bool(post.get("is_ai_generated")),
             account_ids=[a["id"] for a in accounts if a.get("id")],
         )
         targets: list[tuple[int, dict]] = []
@@ -737,6 +743,7 @@ async def create_schedule(req: SchedulePostRequest):
         ig_caption=req.ig_caption,
         cover_url=req.cover_url,
         thumb_offset_ms=req.thumb_offset_ms,
+        is_ai_generated=req.is_ai_generated,
         account_ids=req.account_ids or [],
     )
     yt_sync_res = None
@@ -778,6 +785,7 @@ async def bulk_schedule_daily(req: BulkDailyRequest):
             ig_caption=item.ig_caption,
             cover_url=item.cover_url,
             thumb_offset_ms=item.thumb_offset_ms,
+            is_ai_generated=item.is_ai_generated,
             account_ids=req.account_ids or [],
         )
         created_rows.append(row)
@@ -865,11 +873,12 @@ class EditScheduleRequest(BaseModel):
     description: Optional[str] = Field(default=None, max_length=5000)
     ig_caption: Optional[str] = Field(default=None, max_length=2200)
     scheduled_at: Optional[str] = None
+    is_ai_generated: Optional[bool] = None
 
 
 @app.patch("/api/schedule/{post_id}", dependencies=[Depends(verify_api_key)])
 def edit_schedule(post_id: int, body: EditScheduleRequest):
-    """Planlı gönderinin başlığını, açıklamalarını veya saatini değiştirir."""
+    """Planlı gönderinin başlığını, açıklamalarını, AI etiketini veya saatini değiştirir."""
     post = db.get_scheduled_post(post_id)
     if not post:
         raise HTTPException(status_code=404, detail="Planlanmış gönderi bulunamadı.")
@@ -881,6 +890,8 @@ def edit_schedule(post_id: int, body: EditScheduleRequest):
         v = getattr(body, k)
         if v is not None and v != (post.get(k) or ""):
             fields[k] = v
+    if body.is_ai_generated is not None and bool(body.is_ai_generated) != bool(post.get("is_ai_generated")):
+        fields["is_ai_generated"] = bool(body.is_ai_generated)
     if body.scheduled_at:
         new_at = _parse_schedule_time(body.scheduled_at)
         if datetime.fromisoformat(new_at) != datetime.fromisoformat(post["scheduled_at"].replace("Z", "+00:00")):
@@ -890,7 +901,7 @@ def edit_schedule(post_id: int, body: EditScheduleRequest):
     if post.get("yt_uploaded") and set(fields) & {"title", "description", "scheduled_at"}:
         raise HTTPException(
             status_code=409,
-            detail="Bu video YouTube'a planlı olarak yüklendi. Başlık, açıklama ve saati YouTube Studio'dan değiştirin; burada yalnızca Instagram metni değişir.",
+            detail="Bu video YouTube'a planlı olarak yüklendi. Başlık, açıklama ve saati YouTube Studio'dan değiştirin; burada yalnızca Instagram metni ve AI etiketi değişir.",
         )
     if fields and not db.edit_scheduled_post(post_id, fields):
         raise HTTPException(status_code=409, detail="Gönderi şu anda yükleniyor. Biraz sonra tekrar deneyin.")

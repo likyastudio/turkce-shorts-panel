@@ -389,3 +389,93 @@ def test_stale_account_ids_fall_back_to_brand_accounts():
     assert [a["id"] for a in accs] == [ig_id]
     # Geçerli id'ler olduğu gibi kullanılır
     assert [a["id"] for a in _resolve_post_accounts({"brand": "stalebrand", "account_ids": [ig_id]})] == [ig_id]
+
+
+def test_instagram_is_ai_generated_flag():
+    import asyncio
+    from unittest.mock import MagicMock
+    from app import main
+    from app.services.instagram import publish_to_instagram
+
+    # 1. publish_to_instagram sends is_ai_generated="true" only when enabled
+    def _mock_ig_calls(is_ai):
+        posted = {}
+        def fake_post(url, data=None, timeout=30):
+            m = MagicMock()
+            if url.endswith("/media"):
+                posted.update(data or {})
+                m.json.return_value = {"id": "cont_1"}
+            else:
+                m.json.return_value = {"id": "media_1"}
+            return m
+        fake_get = MagicMock()
+        fake_get.return_value.json.side_effect = [
+            {"status_code": "FINISHED"},
+            {"permalink": "https://www.instagram.com/reel/test/"},
+        ]
+        with patch("app.services.instagram.requests.post", side_effect=fake_post), \
+             patch("app.services.instagram.requests.get", side_effect=fake_get):
+            publish_to_instagram(
+                video_url="https://example.com/v.mp4",
+                caption="cap",
+                ig_user_id="123",
+                ig_access_token="tok",
+                is_ai_generated=is_ai,
+                poll_interval_sec=0,
+            )
+        return posted
+
+    assert _mock_ig_calls(True).get("is_ai_generated") == "true"
+    assert "is_ai_generated" not in _mock_ig_calls(False)
+
+    # 2. Schedule defaults: kadimanadolu -> True, explicit False -> False
+    r1 = client.post("/api/schedule", headers=HDR, json={
+        "brand": "kadimanadolu", "video_id": "ka_ai_def", "video_url": "https://example.com/a.mp4",
+        "title": "KA Default", "scheduled_at": _future(6), "sync_youtube_now": False,
+    })
+    assert r1.status_code == 200 and r1.json()["post"]["is_ai_generated"] is True
+    ka_id = r1.json()["post"]["id"]
+
+    r2 = client.post("/api/schedule", headers=HDR, json={
+        "brand": "kadimanadolu", "video_id": "ka_ai_off", "video_url": "https://example.com/b.mp4",
+        "title": "KA Off", "scheduled_at": _future(7), "sync_youtube_now": False, "is_ai_generated": False,
+    })
+    assert r2.status_code == 200 and r2.json()["post"]["is_ai_generated"] is False
+
+    # 3. Schedule defaults: akilalmaz -> False, explicit True -> True
+    r3 = client.post("/api/schedule", headers=HDR, json={
+        "brand": "akilalmaz", "video_id": "ak_ai_def", "video_url": "https://example.com/c.mp4",
+        "title": "AK Default", "scheduled_at": _future(8), "sync_youtube_now": False,
+    })
+    assert r3.status_code == 200 and r3.json()["post"]["is_ai_generated"] is False
+
+    r4 = client.post("/api/schedule", headers=HDR, json={
+        "brand": "akilalmaz", "video_id": "ak_ai_on", "video_url": "https://example.com/d.mp4",
+        "title": "AK On", "scheduled_at": _future(9), "sync_youtube_now": False, "is_ai_generated": True,
+    })
+    assert r4.status_code == 200 and r4.json()["post"]["is_ai_generated"] is True
+
+    # 4. PATCH is_ai_generated allowed even after yt_uploaded=True
+    db.mark_scheduled_yt_uploaded(ka_id, "https://youtube.com/shorts/ka1")
+    r_patch = client.patch(f"/api/schedule/{ka_id}", headers=HDR, json={"is_ai_generated": False})
+    assert r_patch.status_code == 200 and r_patch.json()["post"]["is_ai_generated"] is False
+    r_patch2 = client.patch(f"/api/schedule/{ka_id}", headers=HDR, json={"is_ai_generated": True})
+    assert r_patch2.status_code == 200 and r_patch2.json()["post"]["is_ai_generated"] is True
+
+    # 5. Legacy NULL row for kadimanadolu resolves to True and propagates to publish_to_instagram
+    ig_acc = db.upsert_account("IG", "@kadimanadoluu", "ig-ka-ai-test", "tok", None, None, brand="kadimanadolu")
+    legacy = db.create_scheduled_post(
+        brand="kadimanadolu", video_id="ka_legacy_null", video_url="https://example.com/leg.mp4",
+        title="Legacy KA", description="d", scheduled_at_iso=_future(10), account_ids=[ig_acc["id"]],
+    )
+    with db.get_conn() as (conn, _p, _g):
+        conn.execute("UPDATE scheduled_posts SET is_ai_generated=NULL WHERE id=?", (legacy["id"],))
+    loaded = db.get_scheduled_post(legacy["id"])
+    assert loaded["is_ai_generated"] is True
+
+    with patch("app.main.download_video_to_tmp", return_value="/tmp/fake_leg.mp4"), \
+         patch("app.main.upload_to_gcs_and_get_signed_url", return_value="https://storage.googleapis.com/leg.mp4"), \
+         patch("app.main.publish_to_instagram", return_value={"platform": "IG", "status": "Yayında", "url": "https://www.instagram.com/reel/leg/"}) as m_ig:
+        asyncio.run(main._execute_scheduled_post(loaded, manual=True))
+    assert m_ig.called
+    assert m_ig.call_args.kwargs["is_ai_generated"] is True

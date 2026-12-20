@@ -36,6 +36,7 @@ CREATE TABLE IF NOT EXISTS scheduled_posts (
     ig_caption      TEXT,
     cover_url       TEXT,
     thumb_offset_ms INTEGER DEFAULT 1500,
+    is_ai_generated BOOLEAN,
     account_ids     TEXT NOT NULL DEFAULT '[]',
     scheduled_at    TIMESTAMPTZ NOT NULL,
     status          VARCHAR(24) NOT NULL DEFAULT 'Planlandı',
@@ -52,6 +53,7 @@ ALTER TABLE scheduled_posts ADD COLUMN IF NOT EXISTS yt_video_url TEXT;
 ALTER TABLE scheduled_posts ADD COLUMN IF NOT EXISTS yt_sync_started_at TIMESTAMPTZ;
 ALTER TABLE scheduled_posts ADD COLUMN IF NOT EXISTS yt_thumb_synced BOOLEAN NOT NULL DEFAULT FALSE;
 ALTER TABLE scheduled_posts ADD COLUMN IF NOT EXISTS brand VARCHAR(32) NOT NULL DEFAULT 'akilalmaz';
+ALTER TABLE scheduled_posts ADD COLUMN IF NOT EXISTS is_ai_generated BOOLEAN;
 
 CREATE INDEX IF NOT EXISTS idx_scheduled_posts_due ON scheduled_posts (status, scheduled_at ASC);
 

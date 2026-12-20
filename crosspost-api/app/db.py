@@ -97,6 +97,7 @@ def init_db() -> None:
                     ig_caption      TEXT,
                     cover_url       TEXT,
                     thumb_offset_ms INTEGER DEFAULT 1500,
+                    is_ai_generated INTEGER,
                     account_ids     TEXT NOT NULL DEFAULT '[]',
                     scheduled_at    TEXT NOT NULL,
                     status          TEXT NOT NULL DEFAULT 'Planlandı',
@@ -115,10 +116,25 @@ def init_db() -> None:
                 conn.execute("ALTER TABLE scheduled_posts ADD COLUMN yt_thumb_synced INTEGER NOT NULL DEFAULT 0")
             except Exception:
                 pass
+            try:
+                conn.execute("ALTER TABLE scheduled_posts ADD COLUMN is_ai_generated INTEGER")
+            except Exception:
+                pass
 
 
 def _now() -> str:
     return datetime.now(timezone.utc).isoformat()
+
+
+def _ai_label_default_brands() -> set[str]:
+    raw = os.getenv("IG_AI_LABEL_BRANDS", "kadimanadolu")
+    return {b.strip().lower() for b in raw.split(",") if b.strip()}
+
+
+def resolve_is_ai_generated(brand: Optional[str], value: Optional[bool]) -> bool:
+    if value is not None:
+        return bool(value)
+    return (brand or "akilalmaz").strip().lower() in _ai_label_default_brands()
 
 
 def upsert_account(
@@ -277,7 +293,7 @@ def list_publish_logs(video_id: Optional[str] = None) -> list[dict[str, Any]]:
 
 
 _SCHED_COLS = (
-    "id, brand, video_id, video_url, title, description, ig_caption, cover_url, thumb_offset_ms, "
+    "id, brand, video_id, video_url, title, description, ig_caption, cover_url, thumb_offset_ms, is_ai_generated, "
     "account_ids, scheduled_at, status, yt_uploaded, yt_video_url, yt_thumb_synced, error_message, created_at, updated_at"
 )
 
@@ -295,6 +311,8 @@ def _norm_sched_row(r: dict[str, Any]) -> dict[str, Any]:
     r["yt_uploaded"] = bool(r.get("yt_uploaded"))
     r["yt_thumb_synced"] = bool(r.get("yt_thumb_synced"))
     r["brand"] = r.get("brand") or "akilalmaz"
+    raw_ai = r.get("is_ai_generated")
+    r["is_ai_generated"] = resolve_is_ai_generated(r["brand"], None if raw_ai is None else bool(raw_ai))
     return r
 
 
@@ -309,25 +327,27 @@ def create_scheduled_post(
     thumb_offset_ms: int = 1500,
     account_ids: Optional[list[int]] = None,
     brand: str = "akilalmaz",
+    is_ai_generated: Optional[bool] = None,
 ) -> dict[str, Any]:
     import json as _json
     now = _now()
     acc_json = _json.dumps(account_ids or [])
+    ai_bool = resolve_is_ai_generated(brand, is_ai_generated)
     with get_conn() as (conn, p, is_pg):
         cur = conn.cursor()
         if is_pg:
             cur.execute(
                 "INSERT INTO scheduled_posts "
-                "(brand, video_id, video_url, title, description, ig_caption, cover_url, thumb_offset_ms, account_ids, scheduled_at, status, yt_uploaded, created_at, updated_at) "
-                f"VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,'Planlandı',FALSE,%s,%s) RETURNING {_SCHED_COLS}",
-                (brand, video_id, video_url, title, description, ig_caption, cover_url, thumb_offset_ms, acc_json, scheduled_at_iso, now, now),
+                "(brand, video_id, video_url, title, description, ig_caption, cover_url, thumb_offset_ms, is_ai_generated, account_ids, scheduled_at, status, yt_uploaded, created_at, updated_at) "
+                f"VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,'Planlandı',FALSE,%s,%s) RETURNING {_SCHED_COLS}",
+                (brand, video_id, video_url, title, description, ig_caption, cover_url, thumb_offset_ms, bool(ai_bool), acc_json, scheduled_at_iso, now, now),
             )
             return _norm_sched_row(_rows(cur, True)[0])
         cur.execute(
             "INSERT INTO scheduled_posts "
-            "(brand, video_id, video_url, title, description, ig_caption, cover_url, thumb_offset_ms, account_ids, scheduled_at, status, yt_uploaded, created_at, updated_at) "
-            "VALUES (?,?,?,?,?,?,?,?,?,?,'Planlandı',0,?,?)",
-            (brand, video_id, video_url, title, description, ig_caption, cover_url, thumb_offset_ms, acc_json, scheduled_at_iso, now, now),
+            "(brand, video_id, video_url, title, description, ig_caption, cover_url, thumb_offset_ms, is_ai_generated, account_ids, scheduled_at, status, yt_uploaded, created_at, updated_at) "
+            "VALUES (?,?,?,?,?,?,?,?,?,?,?,'Planlandı',0,?,?)",
+            (brand, video_id, video_url, title, description, ig_caption, cover_url, thumb_offset_ms, 1 if ai_bool else 0, acc_json, scheduled_at_iso, now, now),
         )
         rid = int(cur.lastrowid)
         cur.execute(f"SELECT {_SCHED_COLS} FROM scheduled_posts WHERE id=?", (rid,))
@@ -440,10 +460,12 @@ def get_publish_logs_by_ids(ids: list[int]) -> list[dict[str, Any]]:
 
 def edit_scheduled_post(post_id: int, fields: dict[str, Any]) -> bool:
     """Yalnızca henüz yayınlanmamış (Planlandı/Hata) gönderinin metnini/saatini değiştirir."""
-    allowed = {k: v for k, v in fields.items() if k in ("title", "description", "ig_caption", "scheduled_at", "status")}
+    allowed = {k: v for k, v in fields.items() if k in ("title", "description", "ig_caption", "scheduled_at", "status", "is_ai_generated")}
     if not allowed:
         return False
-    with get_conn() as (conn, p, _is_pg):
+    with get_conn() as (conn, p, is_pg):
+        if "is_ai_generated" in allowed and allowed["is_ai_generated"] is not None:
+            allowed["is_ai_generated"] = bool(allowed["is_ai_generated"]) if is_pg else (1 if allowed["is_ai_generated"] else 0)
         cur = conn.cursor()
         sets = ", ".join(f"{k}={p}" for k in allowed)
         cur.execute(

@@ -27,3 +27,4 @@ python3 likya_push.py \
 2. `--scheduled-at` belirtilmezse sistem o markanın sıradaki **06:01–06:07 TR** haftalık slotunu otomatik atar.
 3. Kendi tasarladığımız kapak (`kapak.jpg`, 1080x1920) varsa **her zaman `--cover-file`** ile ver; stüdyoya bu yüklenir ve YouTube küçük resmi + Instagram kapağı olur. `--cover-prompt` yalnızca yedektir (kapak dosyası yoksa veya yüklenemezse). Yayındaki/planlı bir videonun kapağını sonradan değiştirmek için: `curl -H "X-API-Key: $LIKYA_API_KEY" -F key=<video-id> -F file=@kapak.jpg $API/api/covers/upload`.
 4. `--cover-prompt` her zaman İngilizce, 9:16 dikey, çarpıcı ve yazısız (`no text`) olarak yaz.
+5. Instagram Reels **AI Etiketi** (`is_ai_generated`): `kadimanadolu` için varsayılan **açık**tır. Diğer markalarda `--ai-label` ile açılabilir, `kadimanadolu` için `--no-ai-label` ile kapatılabilir.

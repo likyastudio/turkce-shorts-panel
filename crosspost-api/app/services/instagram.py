@@ -15,6 +15,7 @@ def publish_to_instagram(
     ig_access_token: str,
     thumb_offset_ms: Optional[int] = None,
     cover_url: Optional[str] = None,
+    is_ai_generated: bool = False,
     poll_interval_sec: float = 5.0,
     max_polls: int = 24,
 ) -> dict:
@@ -28,6 +29,8 @@ def publish_to_instagram(
         "share_to_feed": "true",
         "access_token": ig_access_token,
     }
+    if is_ai_generated:
+        payload["is_ai_generated"] = "true"
     if cover_url:
         ig_cover = cover_url
         if "/api/covers/" in ig_cover and ig_cover.lower().endswith(".png"):

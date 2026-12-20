@@ -53,6 +53,12 @@ def main() -> None:
     p.add_argument("--scheduled-at", default="", help="Özel ISO tarih/saat (örn. 2026-11-26T06:04:00+03:00). Boşsa 06:01-06:07 TR otomatik seçilir.")
     p.add_argument("--no-yt-sync", action="store_true", help="YouTube Studio ön-yüklemesini atla")
     p.add_argument("--youtube-only", action="store_true", help="Sadece YouTube kanalına planla (16:9 uzun videolar için Instagram'ı hariç tut)")
+    p.add_argument(
+        "--ai-label",
+        action=argparse.BooleanOptionalAction,
+        default=None,
+        help="Instagram Reels 'AI Etiketi Ekle' (is_ai_generated) anahtarı. Verilmezse kadimanadolu için açık, diğer markalar için kapalıdır (--no-ai-label ile kapatılabilir).",
+    )
     p.add_argument("--api-key", default="", help="X-API-Key (opsiyonel, LIKYA_API_KEY env'den okunur)")
     args = p.parse_args()
 
@@ -133,6 +139,7 @@ def main() -> None:
         account_ids = [int(a["id"]) for a in yt_accs]
         print(f"  ✓ Yalnızca YouTube seçildi (IG hariç): {[a.get('account_name') for a in yt_accs]} (ids={account_ids})")
 
+    is_ai = args.ai_label if args.ai_label is not None else (args.brand == "kadimanadolu")
     print(f"[3/3] {args.brand} yayın kuyruğuna planlanıyor...")
     payload = {
         "brand": args.brand,
@@ -142,6 +149,7 @@ def main() -> None:
         "description": args.desc or args.title,
         "ig_caption": "" if args.youtube_only else (args.ig or args.desc or args.title),
         "cover_url": cover_url,
+        "is_ai_generated": False if args.youtube_only else bool(is_ai),
         "auto_next_slot": not bool(args.scheduled_at),
         "scheduled_at": args.scheduled_at or None,
         "sync_youtube_now": not args.no_yt_sync,
@@ -158,6 +166,8 @@ def main() -> None:
     res_json = r_sch.json()
     post = res_json["post"]
     print(f"  ✓ Planlandı! Marka: {post['brand']} | Saat: {post['label_tr']} | Kayıt #{post['id']}")
+    if not args.youtube_only:
+        print(f"  ✓ AI Etiketi: {'Açık' if post.get('is_ai_generated') else 'Kapalı'}")
     print(f"  ✓ yt_uploaded={res_json.get('yt_uploaded')} | yt_sync={res_json.get('yt_sync')}")
 
 

@@ -81,24 +81,25 @@ export const ThoughtBubble: React.FC<{ spec: ThoughtSpec; localFrame: number; fp
   fps,
 }) => {
   const sc = spring({ frame: localFrame, fps, config: { damping: 12, stiffness: 120 } });
+  const fontSize = spec.text.length > 14 ? 23 : 28;
   return (
     <g transform={`translate(${spec.x}, ${spec.y}) scale(${sc})`}>
-      <circle cx={-95} cy={108} r={14} fill="#f7efda" stroke={INK} strokeWidth={5} />
-      <circle cx={-66} cy={78} r={22} fill="#f7efda" stroke={INK} strokeWidth={5} />
-      <rect x={-148} y={-78} width={296} height={138} rx={62} fill="#f7efda" stroke={INK} strokeWidth={7} />
+      <circle cx={-105} cy={108} r={14} fill="#f7efda" stroke={INK} strokeWidth={5} />
+      <circle cx={-74} cy={78} r={22} fill="#f7efda" stroke={INK} strokeWidth={5} />
+      <rect x={-172} y={-78} width={344} height={138} rx={62} fill="#f7efda" stroke={INK} strokeWidth={7} />
       <text
         x={0}
         y={spec.emoji ? -18 : 6}
         textAnchor="middle"
         fontFamily="DejaVu Sans"
         fontWeight="bold"
-        fontSize={34}
+        fontSize={fontSize}
         fill={INK}
       >
         {spec.text}
       </text>
       {spec.emoji && (
-        <text x={0} y={36} textAnchor="middle" fontSize={44}>
+        <text x={0} y={36} textAnchor="middle" fontSize={42}>
           {spec.emoji}
         </text>
       )}
@@ -113,18 +114,19 @@ export const PhonePopup: React.FC<{ spec: PhonePopupSpec; localFrame: number; fp
 }) => {
   const sc = spring({ frame: localFrame, fps, config: { damping: 13, stiffness: 110 } });
   const ySlide = interpolate(sc, [0, 1], [320, 0]);
+  const hdrSize = spec.header.length > 15 ? 24 : 30;
   return (
     <g transform={`translate(540, ${760 + ySlide}) scale(${0.88 + 0.12 * sc})`}>
       {/* Dark teal retro smartphone bezel */}
-      <rect x={-230} y={-380} width={460} height={760} rx={48} fill="#2b555a" stroke={INK} strokeWidth={10} />
-      <rect x={-204} y={-338} width={408} height={666} rx={26} fill="#f4ebd4" stroke={INK} strokeWidth={6} />
+      <rect x={-246} y={-380} width={492} height={760} rx={48} fill="#2b555a" stroke={INK} strokeWidth={10} />
+      <rect x={-218} y={-338} width={436} height={666} rx={26} fill="#f4ebd4" stroke={INK} strokeWidth={6} />
       {/* Top notch */}
       <rect x={-64} y={-362} width={128} height={14} rx={7} fill="#183438" />
       {/* Notification Header */}
       <rect
-        x={-180}
+        x={-194}
         y={-292}
-        width={360}
+        width={388}
         height={84}
         rx={18}
         fill={spec.accent || '#c83e2b'}
@@ -133,26 +135,26 @@ export const PhonePopup: React.FC<{ spec: PhonePopupSpec; localFrame: number; fp
       />
       <text
         x={0}
-        y={-238}
+        y={-241}
         textAnchor="middle"
         fontFamily="DejaVu Sans"
         fontWeight="bold"
-        fontSize={34}
+        fontSize={hdrSize}
         fill="#ffffff"
       >
         {spec.header}
       </text>
       {/* Message Card */}
-      <rect x={-180} y={-172} width={360} height={330} rx={22} fill="#fffaf0" stroke={INK} strokeWidth={5} />
+      <rect x={-194} y={-172} width={388} height={330} rx={22} fill="#fffaf0" stroke={INK} strokeWidth={5} />
       {spec.message.split('\n').map((line, i) => (
         <text
           key={i}
           x={0}
-          y={-72 + i * 54}
+          y={-68 + i * 52}
           textAnchor="middle"
           fontFamily="DejaVu Sans"
           fontWeight="bold"
-          fontSize={34}
+          fontSize={line.length > 18 ? 24 : 28}
           fill={INK}
         >
           {line}
@@ -161,11 +163,11 @@ export const PhonePopup: React.FC<{ spec: PhonePopupSpec; localFrame: number; fp
       {spec.sub && (
         <text
           x={0}
-          y={220}
+          y={224}
           textAnchor="middle"
           fontFamily="DejaVu Sans"
           fontWeight="bold"
-          fontSize={28}
+          fontSize={25}
           fill="#8a332a"
         >
           {spec.sub}

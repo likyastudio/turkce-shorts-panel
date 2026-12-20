@@ -1,0 +1,70 @@
+name: AKILALMAZ 2D Retro Hikâye Bulut Render (Remotion + Faster-Whisper)
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: '2D Episode JSON yolu (örn: remotion-2d/episodes/s01_b1.json)'
+        required: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: 'remotion-2d/package-lock.json'
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install FFmpeg, fonts, Faster-Whisper & Remotion deps
+        run: |
+          set -euxo pipefail
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install --no-cache-dir requests numpy pillow faster-whisper
+          cd remotion-2d && npm ci
+
+      - name: Render 2D Retro Episode via Remotion
+        id: build
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: 'jdpQqF5lMnLWcXlPOnAU'
+          ELEVENLABS_MODEL: 'eleven_v4'
+        run: |
+          set -euxo pipefail
+          SLUG=$(python3 -c "import json; print(json.load(open('${{ inputs.episode }}'))['slug'])")
+          echo "slug=${SLUG}" >> "$GITHUB_OUTPUT"
+          CHROME_BIN=$(which google-chrome || which chromium-browser || which chromium)
+          export CHROME_BIN
+          REUSE_FLAG=""
+          mkdir -p "/tmp/akil_2d/${SLUG}/work"
+          if [ -f "files/${SLUG}/work/voice.mp3" ] && [ -f "files/${SLUG}/work/timestamps.json" ]; then
+            cp "files/${SLUG}/work/voice.mp3" "/tmp/akil_2d/${SLUG}/work/voice.mp3"
+            cp "files/${SLUG}/work/timestamps.json" "/tmp/akil_2d/${SLUG}/work/timestamps.json"
+            REUSE_FLAG="--reuse-voice"
+          fi
+          python3 remotion-2d/scripts/build_2d.py \
+            --episode "${{ inputs.episode }}" \
+            --concurrency 4 \
+            ${REUSE_FLAG}
+
+      - name: Upload 2D Output Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: retro2d-output-${{ steps.build.outputs.slug }}
+          path: |
+            /tmp/akil_2d/${{ steps.build.outputs.slug }}/out/*.mp4
+            /tmp/akil_2d/${{ steps.build.outputs.slug }}/out/qa_sheet.jpg
+            /tmp/akil_2d/${{ steps.build.outputs.slug }}/work/voice.mp3
+            /tmp/akil_2d/${{ steps.build.outputs.slug }}/work/timestamps.json
+          retention-days: 7

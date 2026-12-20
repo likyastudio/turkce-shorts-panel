@@ -1,0 +1,904 @@
+{
+  "voice_id": "jdpQqF5lMnLWcXlPOnAU",
+  "model": "eleven_v4",
+  "duration": 52.344,
+  "words": [
+    {
+      "word": "Dün",
+      "start": 0.16,
+      "end": 0.32
+    },
+    {
+      "word": "Arda,",
+      "start": 0.48,
+      "end": 0.96
+    },
+    {
+      "word": "halasının",
+      "start": 1.12,
+      "end": 1.6
+    },
+    {
+      "word": "böreğini",
+      "start": 1.68,
+      "end": 2.0
+    },
+    {
+      "word": "köpeğe",
+      "start": 2.08,
+      "end": 2.4
+    },
+    {
+      "word": "verdiğini",
+      "start": 2.48,
+      "end": 2.8
+    },
+    {
+      "word": "anlattığı",
+      "start": 2.88,
+      "end": 3.28
+    },
+    {
+      "word": "ses",
+      "start": 3.4,
+      "end": 3.52
+    },
+    {
+      "word": "kaydını",
+      "start": 3.56,
+      "end": 4.16
+    },
+    {
+      "word": "yanlışlıkla",
+      "start": 4.24,
+      "end": 4.88
+    },
+    {
+      "word": "yirmi",
+      "start": 4.933,
+      "end": 5.12
+    },
+    {
+      "word": "sekiz",
+      "start": 5.2,
+      "end": 5.44
+    },
+    {
+      "word": "kişilik",
+      "start": 5.52,
+      "end": 5.84
+    },
+    {
+      "word": "aile",
+      "start": 5.92,
+      "end": 6.16
+    },
+    {
+      "word": "grubuna",
+      "start": 6.2,
+      "end": 6.48
+    },
+    {
+      "word": "atmış",
+      "start": 6.56,
+      "end": 7.04
+    },
+    {
+      "word": "ve",
+      "start": 7.12,
+      "end": 7.2
+    },
+    {
+      "word": "kapı",
+      "start": 7.28,
+      "end": 7.48
+    },
+    {
+      "word": "zili",
+      "start": 7.52,
+      "end": 7.68
+    },
+    {
+      "word": "çalmıştı!",
+      "start": 7.76,
+      "end": 8.733
+    },
+    {
+      "word": "Arda",
+      "start": 8.8,
+      "end": 9.12
+    },
+    {
+      "word": "titreyen",
+      "start": 9.2,
+      "end": 9.52
+    },
+    {
+      "word": "ellerle",
+      "start": 9.64,
+      "end": 9.92
+    },
+    {
+      "word": "kapıyı",
+      "start": 10.0,
+      "end": 10.24
+    },
+    {
+      "word": "açtı:",
+      "start": 10.32,
+      "end": 11.04
+    },
+    {
+      "word": "Karşısında",
+      "start": 11.12,
+      "end": 11.6
+    },
+    {
+      "word": "Gülten",
+      "start": 11.653,
+      "end": 11.92
+    },
+    {
+      "word": "Hala",
+      "start": 12.0,
+      "end": 12.16
+    },
+    {
+      "word": "dimdik",
+      "start": 12.24,
+      "end": 12.56
+    },
+    {
+      "word": "duruyordu!",
+      "start": 12.64,
+      "end": 13.451
+    },
+    {
+      "word": "Arda",
+      "start": 13.52,
+      "end": 13.84
+    },
+    {
+      "word": "hemen",
+      "start": 13.88,
+      "end": 14.16
+    },
+    {
+      "word": "sıvamaya",
+      "start": 14.2,
+      "end": 14.56
+    },
+    {
+      "word": "başladı:",
+      "start": 14.64,
+      "end": 15.3
+    },
+    {
+      "word": "“Hala",
+      "start": 15.32,
+      "end": 15.52
+    },
+    {
+      "word": "vallahi",
+      "start": 15.6,
+      "end": 16.0
+    },
+    {
+      "word": "telefonum",
+      "start": 16.08,
+      "end": 16.4
+    },
+    {
+      "word": "hacklendi,",
+      "start": 16.48,
+      "end": 17.08
+    },
+    {
+      "word": "o",
+      "start": 17.12,
+      "end": 17.2
+    },
+    {
+      "word": "ses",
+      "start": 17.2,
+      "end": 17.36
+    },
+    {
+      "word": "yapay",
+      "start": 17.4,
+      "end": 17.68
+    },
+    {
+      "word": "zekâ!”",
+      "start": 17.76,
+      "end": 18.413
+    },
+    {
+      "word": "Gülten",
+      "start": 18.48,
+      "end": 18.8
+    },
+    {
+      "word": "Hala",
+      "start": 18.88,
+      "end": 19.04
+    },
+    {
+      "word": "tek",
+      "start": 19.12,
+      "end": 19.2
+    },
+    {
+      "word": "kelime",
+      "start": 19.28,
+      "end": 19.52
+    },
+    {
+      "word": "etmeden",
+      "start": 19.6,
+      "end": 19.92
+    },
+    {
+      "word": "mutfağa",
+      "start": 20.04,
+      "end": 20.32
+    },
+    {
+      "word": "geçti,",
+      "start": 20.4,
+      "end": 21.0
+    },
+    {
+      "word": "çayını",
+      "start": 21.04,
+      "end": 21.36
+    },
+    {
+      "word": "koydu",
+      "start": 21.4,
+      "end": 21.92
+    },
+    {
+      "word": "ve",
+      "start": 22.0,
+      "end": 22.16
+    },
+    {
+      "word": "Arda'nın",
+      "start": 22.24,
+      "end": 22.64
+    },
+    {
+      "word": "gözünün",
+      "start": 22.68,
+      "end": 23.04
+    },
+    {
+      "word": "içine",
+      "start": 23.12,
+      "end": 23.36
+    },
+    {
+      "word": "baktı!",
+      "start": 23.44,
+      "end": 24.12
+    },
+    {
+      "word": "Sinir",
+      "start": 24.297,
+      "end": 24.48
+    },
+    {
+      "word": "skalası",
+      "start": 24.56,
+      "end": 24.96
+    },
+    {
+      "word": "tam",
+      "start": 25.04,
+      "end": 25.12
+    },
+    {
+      "word": "patlayacakken",
+      "start": 25.2,
+      "end": 25.92
+    },
+    {
+      "word": "Gülten",
+      "start": 25.96,
+      "end": 26.24
+    },
+    {
+      "word": "Hala",
+      "start": 26.293,
+      "end": 26.4
+    },
+    {
+      "word": "kahkaha",
+      "start": 26.48,
+      "end": 26.8
+    },
+    {
+      "word": "atmaya",
+      "start": 26.88,
+      "end": 27.12
+    },
+    {
+      "word": "başladı:",
+      "start": 27.2,
+      "end": 27.893
+    },
+    {
+      "word": "“Oğlum",
+      "start": 27.947,
+      "end": 28.32
+    },
+    {
+      "word": "sakin",
+      "start": 28.36,
+      "end": 28.72
+    },
+    {
+      "word": "ol,",
+      "start": 28.8,
+      "end": 29.147
+    },
+    {
+      "word": "o",
+      "start": 29.173,
+      "end": 29.252999999999997
+    },
+    {
+      "word": "böreği",
+      "start": 29.28,
+      "end": 29.52
+    },
+    {
+      "word": "ben",
+      "start": 29.6,
+      "end": 29.68
+    },
+    {
+      "word": "yapmadım",
+      "start": 29.76,
+      "end": 30.16
+    },
+    {
+      "word": "ki!”",
+      "start": 30.24,
+      "end": 30.651
+    },
+    {
+      "word": "Arda",
+      "start": 30.72,
+      "end": 31.04
+    },
+    {
+      "word": "şok",
+      "start": 31.12,
+      "end": 31.28
+    },
+    {
+      "word": "oldu:",
+      "start": 31.36,
+      "end": 31.86
+    },
+    {
+      "word": "“Nasıl",
+      "start": 31.88,
+      "end": 32.16
+    },
+    {
+      "word": "yani",
+      "start": 32.24,
+      "end": 32.48
+    },
+    {
+      "word": "hala?!”",
+      "start": 32.52,
+      "end": 33.058
+    },
+    {
+      "word": "Gülten",
+      "start": 33.111,
+      "end": 33.36
+    },
+    {
+      "word": "Hala",
+      "start": 33.44,
+      "end": 33.52
+    },
+    {
+      "word": "telefonunu",
+      "start": 33.6,
+      "end": 34.08
+    },
+    {
+      "word": "çevirdi:",
+      "start": 34.12,
+      "end": 34.747
+    },
+    {
+      "word": "“Böreği",
+      "start": 34.773,
+      "end": 35.04
+    },
+    {
+      "word": "geçen",
+      "start": 35.12,
+      "end": 35.36
+    },
+    {
+      "word": "hafta",
+      "start": 35.44,
+      "end": 35.6
+    },
+    {
+      "word": "annen",
+      "start": 35.72,
+      "end": 35.92
+    },
+    {
+      "word": "yapmıştı,",
+      "start": 35.96,
+      "end": 36.693
+    },
+    {
+      "word": "benimkini",
+      "start": 36.747,
+      "end": 37.12
+    },
+    {
+      "word": "fırında",
+      "start": 37.16,
+      "end": 37.44
+    },
+    {
+      "word": "yakınca",
+      "start": 37.48,
+      "end": 37.84
+    },
+    {
+      "word": "tepsileri",
+      "start": 37.92,
+      "end": 38.32
+    },
+    {
+      "word": "değiştirip",
+      "start": 38.36,
+      "end": 38.72
+    },
+    {
+      "word": "sana",
+      "start": 38.8,
+      "end": 38.96
+    },
+    {
+      "word": "gönderdim!",
+      "start": 39.04,
+      "end": 39.8
+    },
+    {
+      "word": "Üstelik",
+      "start": 39.84,
+      "end": 40.24
+    },
+    {
+      "word": "aile",
+      "start": 40.32,
+      "end": 40.48
+    },
+    {
+      "word": "grubundaki",
+      "start": 40.52,
+      "end": 41.04
+    },
+    {
+      "word": "herkes",
+      "start": 41.16,
+      "end": 41.44
+    },
+    {
+      "word": "şu",
+      "start": 41.52,
+      "end": 41.6
+    },
+    {
+      "word": "an",
+      "start": 41.68,
+      "end": 41.76
+    },
+    {
+      "word": "annene",
+      "start": 41.88,
+      "end": 42.16
+    },
+    {
+      "word": "gülüyor!”",
+      "start": 42.2,
+      "end": 42.823
+    },
+    {
+      "word": "Arda",
+      "start": 42.96,
+      "end": 43.28
+    },
+    {
+      "word": "derin",
+      "start": 43.36,
+      "end": 43.6
+    },
+    {
+      "word": "bir",
+      "start": 43.64,
+      "end": 43.72
+    },
+    {
+      "word": "oh",
+      "start": 43.76,
+      "end": 43.92
+    },
+    {
+      "word": "çekti",
+      "start": 44.04,
+      "end": 44.56
+    },
+    {
+      "word": "ama",
+      "start": 44.64,
+      "end": 44.88
+    },
+    {
+      "word": "tam",
+      "start": 44.96,
+      "end": 45.04
+    },
+    {
+      "word": "o",
+      "start": 45.12,
+      "end": 45.199999999999996
+    },
+    {
+      "word": "saniye",
+      "start": 45.2,
+      "end": 45.52
+    },
+    {
+      "word": "telefon",
+      "start": 45.6,
+      "end": 45.92
+    },
+    {
+      "word": "yeniden",
+      "start": 46.0,
+      "end": 46.4
+    },
+    {
+      "word": "çaldı:",
+      "start": 46.44,
+      "end": 47.093
+    },
+    {
+      "word": "Ekranda",
+      "start": 47.12,
+      "end": 47.92
+    },
+    {
+      "word": "“Annem",
+      "start": 47.96,
+      "end": 48.24
+    },
+    {
+      "word": "Arıyor”",
+      "start": 48.32,
+      "end": 48.84
+    },
+    {
+      "word": "yazıyordu!",
+      "start": 48.88,
+      "end": 49.691
+    },
+    {
+      "word": "Yeni",
+      "start": 49.76,
+      "end": 50.0
+    },
+    {
+      "word": "iki",
+      "start": 50.08,
+      "end": 50.16
+    },
+    {
+      "word": "bölümlük",
+      "start": 50.24,
+      "end": 50.64
+    },
+    {
+      "word": "gizem",
+      "start": 50.68,
+      "end": 51.12
+    },
+    {
+      "word": "yarın",
+      "start": 51.2,
+      "end": 51.44
+    },
+    {
+      "word": "başlıyor!",
+      "start": 51.52,
+      "end": 52.4
+    }
+  ],
+  "chunks": [
+    {
+      "text": "Dün Arda, halasının",
+      "start": 0.16,
+      "end": 1.68
+    },
+    {
+      "text": "böreğini köpeğe",
+      "start": 1.68,
+      "end": 2.48
+    },
+    {
+      "text": "verdiğini anlattığı",
+      "start": 2.48,
+      "end": 3.4
+    },
+    {
+      "text": "ses kaydını",
+      "start": 3.4,
+      "end": 4.24
+    },
+    {
+      "text": "yanlışlıkla yirmi",
+      "start": 4.24,
+      "end": 5.2
+    },
+    {
+      "text": "sekiz kişilik aile",
+      "start": 5.2,
+      "end": 6.2
+    },
+    {
+      "text": "grubuna atmış ve",
+      "start": 6.2,
+      "end": 7.28
+    },
+    {
+      "text": "kapı zili çalmıştı!",
+      "start": 7.28,
+      "end": 8.8
+    },
+    {
+      "text": "Arda titreyen",
+      "start": 8.8,
+      "end": 9.64
+    },
+    {
+      "text": "ellerle kapıyı açtı:",
+      "start": 9.64,
+      "end": 11.12
+    },
+    {
+      "text": "Karşısında Gülten",
+      "start": 11.12,
+      "end": 12.0
+    },
+    {
+      "text": "Hala dimdik",
+      "start": 12.0,
+      "end": 12.64
+    },
+    {
+      "text": "duruyordu!",
+      "start": 12.64,
+      "end": 13.52
+    },
+    {
+      "text": "Arda hemen sıvamaya",
+      "start": 13.52,
+      "end": 14.64
+    },
+    {
+      "text": "başladı:",
+      "start": 14.64,
+      "end": 15.32
+    },
+    {
+      "text": "“Hala vallahi",
+      "start": 15.32,
+      "end": 16.08
+    },
+    {
+      "text": "telefonum hacklendi,",
+      "start": 16.08,
+      "end": 17.12
+    },
+    {
+      "text": "o ses yapay",
+      "start": 17.12,
+      "end": 17.76
+    },
+    {
+      "text": "zekâ!” Gülten Hala",
+      "start": 17.76,
+      "end": 19.12
+    },
+    {
+      "text": "tek kelime etmeden",
+      "start": 19.12,
+      "end": 20.04
+    },
+    {
+      "text": "mutfağa geçti,",
+      "start": 20.04,
+      "end": 21.04
+    },
+    {
+      "text": "çayını koydu ve",
+      "start": 21.04,
+      "end": 22.24
+    },
+    {
+      "text": "Arda'nın gözünün",
+      "start": 22.24,
+      "end": 23.12
+    },
+    {
+      "text": "içine baktı!",
+      "start": 23.12,
+      "end": 24.12
+    },
+    {
+      "text": "Sinir skalası tam",
+      "start": 24.297,
+      "end": 25.2
+    },
+    {
+      "text": "patlayacakken Gülten",
+      "start": 25.2,
+      "end": 26.293
+    },
+    {
+      "text": "Hala kahkaha atmaya",
+      "start": 26.293,
+      "end": 27.2
+    },
+    {
+      "text": "başladı:",
+      "start": 27.2,
+      "end": 27.947
+    },
+    {
+      "text": "“Oğlum sakin ol,",
+      "start": 27.947,
+      "end": 29.173
+    },
+    {
+      "text": "o böreği ben",
+      "start": 29.173,
+      "end": 29.76
+    },
+    {
+      "text": "yapmadım ki!” Arda",
+      "start": 29.76,
+      "end": 31.12
+    },
+    {
+      "text": "şok oldu:",
+      "start": 31.12,
+      "end": 31.88
+    },
+    {
+      "text": "“Nasıl yani hala?!”",
+      "start": 31.88,
+      "end": 33.111
+    },
+    {
+      "text": "Gülten Hala",
+      "start": 33.111,
+      "end": 33.6
+    },
+    {
+      "text": "telefonunu çevirdi:",
+      "start": 33.6,
+      "end": 34.773
+    },
+    {
+      "text": "“Böreği geçen hafta",
+      "start": 34.773,
+      "end": 35.72
+    },
+    {
+      "text": "annen yapmıştı,",
+      "start": 35.72,
+      "end": 36.747
+    },
+    {
+      "text": "benimkini fırında",
+      "start": 36.747,
+      "end": 37.48
+    },
+    {
+      "text": "yakınca tepsileri",
+      "start": 37.48,
+      "end": 38.36
+    },
+    {
+      "text": "değiştirip sana",
+      "start": 38.36,
+      "end": 39.04
+    },
+    {
+      "text": "gönderdim!",
+      "start": 39.04,
+      "end": 39.84
+    },
+    {
+      "text": "Üstelik aile",
+      "start": 39.84,
+      "end": 40.52
+    },
+    {
+      "text": "grubundaki herkes şu",
+      "start": 40.52,
+      "end": 41.68
+    },
+    {
+      "text": "an annene gülüyor!”",
+      "start": 41.68,
+      "end": 42.96
+    },
+    {
+      "text": "Arda derin bir",
+      "start": 42.96,
+      "end": 43.76
+    },
+    {
+      "text": "oh çekti ama",
+      "start": 43.76,
+      "end": 44.96
+    },
+    {
+      "text": "tam o saniye",
+      "start": 44.96,
+      "end": 45.6
+    },
+    {
+      "text": "telefon yeniden",
+      "start": 45.6,
+      "end": 46.44
+    },
+    {
+      "text": "çaldı:",
+      "start": 46.44,
+      "end": 47.12
+    },
+    {
+      "text": "Ekranda “Annem",
+      "start": 47.12,
+      "end": 48.32
+    },
+    {
+      "text": "Arıyor” yazıyordu!",
+      "start": 48.32,
+      "end": 49.76
+    },
+    {
+      "text": "Yeni iki bölümlük",
+      "start": 49.76,
+      "end": 50.68
+    },
+    {
+      "text": "gizem yarın",
+      "start": 50.68,
+      "end": 51.52
+    },
+    {
+      "text": "başlıyor!",
+      "start": 51.52,
+      "end": 52.4
+    }
+  ]
+}

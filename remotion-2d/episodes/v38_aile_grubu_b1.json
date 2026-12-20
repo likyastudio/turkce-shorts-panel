@@ -1,0 +1,154 @@
+{
+  "slug": "v38_aile_grubu_b1",
+  "series_tag": "BÖLÜM 1 / 2",
+  "title": "Aile WhatsApp Grubuna Yanlışlıkla Giden Ses Kaydı: 'Benden Sil' Faciası! (Bölüm 1)",
+  "mp4_name": "AKILALMAZ_v38_Aile_Grubu_Ses_Kaydi_Bolum1.mp4",
+  "stability": 0.48,
+  "mood": "mystery_comedy",
+  "music_seed": 38,
+  "tail_pad": 1.2,
+  "youtube_title": "Aile Grubuna Yanlış Ses Kaydı Attı, 'Benden Sil'e Bastı! 😱📱 (Bölüm 1) #shorts",
+  "youtube_desc": "Üniversiteli Arda, arkadaşına atacağı 'Gülten Hala'nın böreğini gizlice köpeğe verdim' ses kaydını yanlışlıkla 28 kişilik Aile Grubuna attı! Panikle 'Herkesten Sil' yerine 'Benden Sil'e basınca kapı zili çaldı...\n\nDevamı yarın Bölüm 2'de!\n\n#Shorts #hikaye #komedi #aile #animasyon",
+  "ig_caption": "Aile grubuna yanlış mesaj atıp ter döken o arkadaşına gönder 👇\n\nArda, halasının taş gibi böreği hakkında attığı ses kaydını yanlışlıkla 28 kişilik Aile Grubuna yolladı. Panikle 'Herkesten Sil' yerine 'Benden Sil'e basınca işler tamamen koptu! Yarın Bölüm 2'de Gülten Hala kapıdan girince neler olduğunu kaçırma.\n\n#hikaye #animasyon #komedi #aile",
+  "cover_title": "YANLIŞ GRUBA ATTI! BENDEN SİL'E BASTI!",
+  "flow_prompt": "Warm retro 2D Turkish storybook cartoon illustration in 9:16 vertical, thick dark-brown outlines, sweating curly-haired young man at a Turkish kitchen table staring in horror at his smartphone while a stern aunt with headscarf and teacup looms behind a steaming red enamel teapot, clean warm mustard upper 35% area, zero text.",
+  "script_v4": "[excited] Aile grubuna yanlışlıkla ses kaydı atıp panikle “Benden Sil” tuşuna bastığın o anı düşün! [amused] Üniversiteli Arda akşam mutfakta çayını içerken halasının getirdiği taş gibi böreği arkadaşına anlatıyordu: “Oğlum Gülten Hala'nın böreğini gizlice sokağa indirdim, köpek bile koklayıp bıraktı!” [shocked] Gönder tuşuna bastı ama bir saniye sonra dondu kaldı! Mesaj arkadaşına değil, yirmi sekiz kişilik Aile Grubuna gitmişti! [dramatic] Panik içinde mesaja bastı ama eli titreyince “Herkesten Sil” yerine yanlışlıkla “Benden Sil” tuşuna bastı! Artık mesaj sadece kendi ekranından silinmişti, grupta hâlâ duruyordu! [serious] Telefon titredi: “Gülten Hala görüldü... yazıyor...” [surprised] Tam o saniye apartman kapısının zili uzun uzun çaldı! Arda kapı deliğinden baktığında yüzü bembeyaz oldu! [dramatic] Kapıda kimin olduğunu ve Gülten Hala'nın efsane hamlesini yarın ikinci bölümde göreceksin!",
+  "characters": [
+    {
+      "id": "arda",
+      "name": "Arda",
+      "skin": "#ecc0a0",
+      "hairStyle": "curly",
+      "hairColor": "#3e2718",
+      "outfitColor": "#426a8c",
+      "outfitAccent": "#e8dcc0",
+      "outfitPattern": "plaid",
+      "collarColor": "#f4ebd4",
+      "glasses": true
+    },
+    {
+      "id": "gulten",
+      "name": "Gülten Hala",
+      "skin": "#f0c6a8",
+      "hairStyle": "scarf",
+      "hairColor": "#8a332a",
+      "outfitColor": "#4f7558",
+      "outfitAccent": "#f2d492",
+      "outfitPattern": "polka",
+      "collarColor": "#f4ebd4",
+      "earrings": true
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "note": "Hook: Arda mutfakta panik",
+      "backdrop": "mutfak",
+      "camZoomA": 1.0,
+      "camZoomB": 1.06,
+      "gauge": { "label": "PANİK SKALASI", "from": 0.2, "to": 0.92, "x": 540, "y": 265, "scale": 0.96 },
+      "actors": [
+        { "id": "arda", "x": 540, "y": 1095, "scale": 1.12, "expression": "shock", "look": "down", "talking": true, "prop": "phone", "sweat": true }
+      ]
+    },
+    {
+      "id": "s1",
+      "note": "Arda arkadaşına ses kaydı atıyor",
+      "anchor": "Üniversiteli Arda",
+      "fallback_frac": 0.14,
+      "backdrop": "mutfak",
+      "camZoomA": 1.02,
+      "camZoomB": 1.07,
+      "flash": true,
+      "thought": { "x": 760, "y": 640, "text": "TAŞ GİBİ BÖREK", "emoji": "🥧" },
+      "actors": [
+        { "id": "arda", "x": 360, "y": 1095, "scale": 1.08, "expression": "smug", "look": "right", "talking": true, "prop": "phone" }
+      ]
+    },
+    {
+      "id": "s2",
+      "note": "Yanlış gruba gitti!",
+      "anchor": "Gönder tuşuna",
+      "fallback_frac": 0.34,
+      "backdrop": "mutfak",
+      "camZoomA": 1.0,
+      "camZoomB": 1.05,
+      "flash": true,
+      "phonePopup": {
+        "header": "AİLE GRUBU (28 KİŞİ)",
+        "message": "🎤 Ses Kaydı (0:14)\n\nGönderildi ✓✓",
+        "sub": "YANLIŞ GRUP!!",
+        "accent": "#c83e2b"
+      },
+      "actors": [
+        { "id": "arda", "x": 220, "y": 1110, "scale": 0.95, "expression": "shock", "look": "right", "sweat": true }
+      ]
+    },
+    {
+      "id": "s3",
+      "note": "Benden Sil faciası!",
+      "anchor": "Panik içinde",
+      "fallback_frac": 0.50,
+      "backdrop": "mutfak",
+      "camZoomA": 1.06,
+      "camZoomB": 1.12,
+      "flash": true,
+      "gauge": { "label": "FELAKET SKALASI", "from": 0.6, "to": 1.0, "x": 540, "y": 265, "scale": 0.98 },
+      "actors": [
+        { "id": "arda", "x": 540, "y": 1095, "scale": 1.15, "expression": "sad", "look": "down", "talking": true, "prop": "phone", "sweat": true, "angerVein": true }
+      ]
+    },
+    {
+      "id": "s4",
+      "note": "Gülten Hala görüldü... yazıyor...",
+      "anchor": "Telefon titredi",
+      "fallback_frac": 0.68,
+      "backdrop": "salon",
+      "camZoomA": 1.0,
+      "camZoomB": 1.06,
+      "flash": true,
+      "phonePopup": {
+        "header": "GÜLTEN HALA",
+        "message": "Görüldü ✓✓\n\nYazıyor...",
+        "sub": "Çevrimiçi · Az önce",
+        "accent": "#2b6b70"
+      },
+      "actors": [
+        { "id": "gulten", "x": 850, "y": 1120, "scale": 0.95, "expression": "angry", "look": "left", "angerVein": true }
+      ]
+    },
+    {
+      "id": "s5",
+      "note": "Kapı zili çaldı! Koridor",
+      "anchor": "Tam o saniye",
+      "fallback_frac": 0.78,
+      "backdrop": "apartman",
+      "camZoomA": 1.0,
+      "camZoomB": 1.09,
+      "flash": true,
+      "actors": [
+        { "id": "arda", "x": 280, "y": 1190, "scale": 1.02, "expression": "shock", "look": "right", "sweat": true, "talking": true },
+        { "id": "gulten", "x": 810, "y": 1190, "scale": 1.04, "expression": "suspicious", "look": "left", "prop": "note" }
+      ]
+    },
+    {
+      "id": "s6",
+      "note": "Cliffhanger — Devamı Yarın Bölüm 2!",
+      "anchor": "Kapıda kimin",
+      "fallback_frac": 0.89,
+      "backdrop": "apartman",
+      "camZoomA": 1.06,
+      "camZoomB": 1.12,
+      "flash": true,
+      "actors": [
+        { "id": "arda", "x": 280, "y": 1190, "scale": 1.02, "expression": "shock", "look": "right", "sweat": true },
+        { "id": "gulten", "x": 810, "y": 1190, "scale": 1.04, "expression": "smug", "look": "left" }
+      ],
+      "cliffhanger": {
+        "badge": "DEVAMI YARIN · BÖLÜM 2",
+        "title": "GÜLTEN HALA NE YAPACAK?!",
+        "sub": "Yarınki bölümde dev ters köşe!"
+      }
+    }
+  ]
+}

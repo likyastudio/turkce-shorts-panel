@@ -1,0 +1,120 @@
+{
+  "slug": "v39_aile_grubu_b2",
+  "series_tag": "BÖLÜM 2 / 2",
+  "title": "Aile Grubuna Giden Ses Kaydı: Gülten Hala Kapıdan Girince Olanlar! (Bölüm 2 · Final)",
+  "mp4_name": "AKILALMAZ_v39_Aile_Grubu_Ses_Kaydi_Bolum2.mp4",
+  "stability": 0.48,
+  "mood": "mystery_comedy",
+  "music_seed": 39,
+  "tail_pad": 1.0,
+  "youtube_title": "Gülten Hala Kapıdan Girdi — Arda'nın Hiç Beklemediği Ters Köşe! 😂🥧 (Bölüm 2) #shorts",
+  "youtube_desc": "Dünkü bölümde Arda, halasının böreği hakkındaki ses kaydını yanlışlıkla 28 kişilik Aile Grubuna atıp 'Benden Sil'e basmıştı! Kapı zili çaldı, Gülten Hala içeri girdi... ama Arda'yı bekleyen ters köşe bambaşkaydı!\n\n#Shorts #hikaye #komedi #tersköşe #animasyon",
+  "ig_caption": "Dünkü 1. bölümü gönderdiğin o arkadaşına finali de gönder 😂👇\n\nArda 'Benden Sil' faciasından sonra kapıyı açtığında karşısında Gülten Hala'yı gördü. Tam özür dileyecekken Hala'nın tek cümlesi bütün olayı tersine çevirdi! Sence Gülten Hala haklı mıydı?\n\n#hikaye #animasyon #komedi #tersköşe",
+  "cover_title": "GÜLTEN HALA GELDİ! DEV TERS KÖŞE!",
+  "flow_prompt": "Warm retro 2D Turkish storybook cartoon illustration in 9:16 vertical, thick dark-brown outlines, grinning clever Turkish aunt in headscarf holding a phone and teacup at a cozy Turkish kitchen table while a stunned blushing curly-haired nephew sits across in total disbelief, warm mustard wall and teal tiles, clean upper 35% area, zero text.",
+  "script_v4": "[dramatic] Dün Arda, halasının böreğini köpeğe verdiğini anlattığı ses kaydını yanlışlıkla yirmi sekiz kişilik aile grubuna atmış ve kapı zili çalmıştı! [curious] Arda titreyen ellerle kapıyı açtı: Karşısında Gülten Hala dimdik duruyordu! [amused] Arda hemen sıvamaya başladı: “Hala vallahi telefonum hacklendi, o ses yapay zekâ!” [serious] Gülten Hala tek kelime etmeden mutfağa geçti, çayını koydu ve Arda'nın gözünün içine baktı! [surprised] Sinir skalası tam patlayacakken Gülten Hala kahkaha atmaya başladı: “Oğlum sakin ol, o böreği ben yapmadım ki!” [shocked] Arda şok oldu: “Nasıl yani hala?!” [excited] Gülten Hala telefonunu çevirdi: “Böreği geçen hafta annen yapmıştı, benimkini fırında yakınca tepsileri değiştirip sana gönderdim! Üstelik aile grubundaki herkes şu an annene gülüyor!” [amused] Arda derin bir oh çekti ama tam o saniye telefon yeniden çaldı: Ekranda “Annem Arıyor” yazıyordu! [confident] Yeni iki bölümlük gizem yarın başlıyor!",
+  "characters": [
+    {
+      "id": "arda",
+      "name": "Arda",
+      "skin": "#ecc0a0",
+      "hairStyle": "curly",
+      "hairColor": "#3e2718",
+      "outfitColor": "#426a8c",
+      "outfitAccent": "#e8dcc0",
+      "outfitPattern": "plaid",
+      "collarColor": "#f4ebd4",
+      "glasses": true
+    },
+    {
+      "id": "gulten",
+      "name": "Gülten Hala",
+      "skin": "#f0c6a8",
+      "hairStyle": "scarf",
+      "hairColor": "#8a332a",
+      "outfitColor": "#4f7558",
+      "outfitAccent": "#f2d492",
+      "outfitPattern": "polka",
+      "collarColor": "#f4ebd4",
+      "earrings": true
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "note": "Recap + Kapı açılıyor",
+      "backdrop": "apartman",
+      "camZoomA": 1.0,
+      "camZoomB": 1.06,
+      "actors": [
+        { "id": "arda", "x": 280, "y": 1190, "scale": 1.04, "expression": "shock", "look": "right", "sweat": true, "talking": true },
+        { "id": "gulten", "x": 800, "y": 1190, "scale": 1.05, "expression": "angry", "look": "left", "prop": "phone" }
+      ]
+    },
+    {
+      "id": "s1",
+      "note": "Arda bahane üretiyor: Yapay zekâ!",
+      "anchor": "Arda hemen sıvamaya",
+      "fallback_frac": 0.19,
+      "backdrop": "mutfak",
+      "camZoomA": 1.0,
+      "camZoomB": 1.05,
+      "flash": true,
+      "gauge": { "label": "SİNİR SKALASI", "from": 0.55, "to": 0.96, "x": 540, "y": 265, "scale": 0.96 },
+      "actors": [
+        { "id": "arda", "x": 280, "y": 1095, "scale": 1.05, "expression": "sad", "look": "right", "talking": true, "sweat": true },
+        { "id": "gulten", "x": 800, "y": 1095, "scale": 1.05, "expression": "suspicious", "look": "left", "prop": "tea" }
+      ]
+    },
+    {
+      "id": "s2",
+      "note": "Hala kahkaha atıyor! Ters köşe!",
+      "anchor": "Sinir skalası tam",
+      "fallback_frac": 0.42,
+      "backdrop": "mutfak",
+      "camZoomA": 1.02,
+      "camZoomB": 1.08,
+      "flash": true,
+      "gauge": { "label": "SİNİR SKALASI", "from": 0.96, "to": 0.08, "x": 540, "y": 265, "scale": 0.96 },
+      "actors": [
+        { "id": "arda", "x": 280, "y": 1095, "scale": 1.05, "expression": "shock", "look": "right" },
+        { "id": "gulten", "x": 800, "y": 1095, "scale": 1.08, "expression": "happy", "look": "left", "talking": true, "prop": "tea" }
+      ]
+    },
+    {
+      "id": "s3",
+      "note": "Böreği annen yapmıştı!",
+      "anchor": "Gülten Hala telefonunu",
+      "fallback_frac": 0.59,
+      "backdrop": "mutfak",
+      "camZoomA": 1.0,
+      "camZoomB": 1.06,
+      "flash": true,
+      "thought": { "x": 290, "y": 640, "text": "TEPSİLER DEĞİŞMİŞ!", "emoji": "🤯" },
+      "actors": [
+        { "id": "arda", "x": 280, "y": 1095, "scale": 1.05, "expression": "shock", "look": "right", "sweat": true },
+        { "id": "gulten", "x": 800, "y": 1095, "scale": 1.06, "expression": "smug", "look": "left", "talking": true, "prop": "phone" }
+      ]
+    },
+    {
+      "id": "s4",
+      "note": "Final şakası: Annem Arıyor!",
+      "anchor": "Arda derin bir",
+      "fallback_frac": 0.80,
+      "backdrop": "mutfak",
+      "camZoomA": 1.02,
+      "camZoomB": 1.08,
+      "flash": true,
+      "phonePopup": {
+        "header": "GELEN ARAMA",
+        "message": "📞 ANNEM ARIYOR\n\n(4 Cevapsız Arama)",
+        "sub": "Şimdi yandın Arda...",
+        "accent": "#c83e2b"
+      },
+      "actors": [
+        { "id": "arda", "x": 220, "y": 1105, "scale": 0.95, "expression": "shock", "look": "right", "sweat": true },
+        { "id": "gulten", "x": 860, "y": 1105, "scale": 0.95, "expression": "happy", "look": "left" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "slug": "v40_bos_daire_0300_b1",
+  "series_tag": "BÖLÜM 1 / 2",
+  "title": "4 Yıldır Boş Olan Üst Kattan Her Gece 03:00'te Gelen Ayak Sesleri! (Bölüm 1)",
+  "mp4_name": "AKILALMAZ_v40_Bos_Daire_Gece_0300_Bolum1.mp4",
+  "stability": 0.48,
+  "mood": "mystery_comedy",
+  "music_seed": 40,
+  "tail_pad": 1.2,
+  "youtube_title": "Üst Kattan Her Gece 03:00'te Ses Geliyordu — Yönetici '4 Yıldır Boş' Dedi! 👀🚪 (Bölüm 1) #shorts",
+  "youtube_desc": "Yeni taşınan Mert, her gece tam 03:00'te üst kattan gelen ağır sandalye sürükleme seslerinden uyuyamıyordu. Ertesi gün yönetici Hakkı Bey'e inince kanı dondu: 'Oğlum o daire 4 yıldır boş, anahtarı sadece bende!' Gece koridorda bir gölge belirdi...\n\nDevamı yarın Bölüm 2'de!\n\n#Shorts #gizem #hikaye #apartman #animasyon",
+  "ig_caption": "Üst komşusunun gece 03:00'te mobilya çekmesinden bıkan o arkadaşına gönder 👇\n\nMert yeni taşındığı dairede her gece tam 03:00'te üst kattan ağır ayak sesleri duyuyordu. Şikâyet için yönetici Hakkı Bey'in kapısını çaldığında duyduğu tek cümle kanını dondurdu: 'O daire 4 yıldır boş!' Yarın Bölüm 2'de üst kata çıkınca karşısına ne çıktı?\n\n#gizem #hikaye #animasyon #apartman",
+  "cover_title": "4 YILDIR BOŞ DAİREDEN GECE 03:00 SESİ!",
+  "flow_prompt": "Warm retro 2D Turkish storybook cartoon illustration in 9:16 vertical, thick dark-brown outlines, sleepy bearded young tenant holding a coffee mug looking shocked at a calm mustachioed Turkish apartment manager in a vest holding a brass key under a warm apartment hallway lamp, mysterious shadow on stairwell door behind them, clean warm upper 35% area, zero text.",
+  "script_v4": "[dramatic] Yeni taşındığın evde her gece tam sıfır üçte üst kattan sandalye sürükleme sesi duysan ne yaparsın? [serious] Kiracı Mert üç gece üst üste tavandan gelen ağır ayak sesleri yüzünden gözünü bile kırpamadı! [amused] Dördüncü sabah elinde kahvesiyle apartman yöneticisi Hakkı Bey'in kapısına indi: “Abi üst komşu her gece üçte evi taşıyor, rica etsen uyarsan!” [dramatic] Hakkı Bey çayından sakin bir yudum aldı, gözlüğünün üstünden baktı ve tek cümle söyledi: “Oğlum beş numaralı daire dört yıldır boş, tek anahtarı da benim cebimde!” [shocked] Mert'in kanı dondu! O gece saat yine tam sıfır üçü gösterdiğinde tavan gıcırdadı — ama bu kez ses merdiven koridoruna indi! [dramatic] Mert kapı deliğinden baktığında beş numaranın kapısının usulca açıldığını ve tanıdık birinin dışarı çıktığını gördü! [excited] Boş dairede her gece kimin ne yaptığını yarın ikinci bölümde öğreneceksin!",
+  "characters": [
+    {
+      "id": "mert",
+      "name": "Mert",
+      "skin": "#e8ba98",
+      "hairStyle": "short",
+      "hairColor": "#2e1f14",
+      "outfitColor": "#47695c",
+      "outfitAccent": "#d9c698",
+      "outfitPattern": "stripes",
+      "collarColor": "#f4ebd4",
+      "beard": true
+    },
+    {
+      "id": "hakki",
+      "name": "Yönetici Hakkı",
+      "skin": "#e5b592",
+      "hairStyle": "bald",
+      "hairColor": "#6c625b",
+      "outfitColor": "#e6dab7",
+      "outfitAccent": "#7a4b2a",
+      "outfitPattern": "vest",
+      "collarColor": "#f4ebd4",
+      "mustache": true,
+      "glasses": true
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "note": "Hook: Gece 03:00 yatakta tavandan sesler!",
+      "backdrop": "yatak_odasi",
+      "camZoomA": 1.0,
+      "camZoomB": 1.06,
+      "thought": { "x": 760, "y": 540, "text": "SAAT 03:00!", "emoji": "⏰" },
+      "actors": [
+        { "id": "mert", "x": 300, "y": 870, "scale": 1.08, "expression": "shock", "look": "up", "talking": true, "sweat": true }
+      ]
+    },
+    {
+      "id": "s1",
+      "note": "Mert 3 gece uyuyamadı",
+      "anchor": "Kiracı Mert",
+      "fallback_frac": 0.14,
+      "backdrop": "yatak_odasi",
+      "camZoomA": 1.04,
+      "camZoomB": 1.10,
+      "flash": true,
+      "gauge": { "label": "GERİLİM SKALASI", "from": 0.3, "to": 0.85, "x": 780, "y": 580, "scale": 0.88 },
+      "actors": [
+        { "id": "mert", "x": 300, "y": 870, "scale": 1.08, "expression": "angry", "look": "up", "angerVein": true, "talking": true }
+      ]
+    },
+    {
+      "id": "s2",
+      "note": "Sabah Yönetici Hakkı Bey ile mutfakta konuşma",
+      "anchor": "Dördüncü sabah",
+      "fallback_frac": 0.27,
+      "backdrop": "mutfak",
+      "camZoomA": 1.0,
+      "camZoomB": 1.05,
+      "flash": true,
+      "actors": [
+        { "id": "mert", "x": 280, "y": 1095, "scale": 1.05, "expression": "angry", "look": "right", "talking": true, "prop": "mug" },
+        { "id": "hakki", "x": 800, "y": 1095, "scale": 1.05, "expression": "neutral", "look": "left", "prop": "tea" }
+      ]
+    },
+    {
+      "id": "s3",
+      "note": "Şok cümle: 5 numara 4 yıldır boş!",
+      "anchor": "Hakkı Bey çayından",
+      "fallback_frac": 0.44,
+      "backdrop": "mutfak",
+      "camZoomA": 1.04,
+      "camZoomB": 1.10,
+      "flash": true,
+      "gauge": { "label": "ŞÜPHE SKALASI", "from": 0.45, "to": 1.0, "x": 540, "y": 265, "scale": 0.98 },
+      "actors": [
+        { "id": "mert", "x": 280, "y": 1095, "scale": 1.05, "expression": "shock", "look": "right", "sweat": true },
+        { "id": "hakki", "x": 800, "y": 1095, "scale": 1.08, "expression": "suspicious", "look": "left", "talking": true, "prop": "key" }
+      ]
+    },
+    {
+      "id": "s4",
+      "note": "Gece 03:00 ses koridora indi!",
+      "anchor": "Mert'in kanı dondu",
+      "fallback_frac": 0.65,
+      "backdrop": "koridor",
+      "camZoomA": 1.0,
+      "camZoomB": 1.08,
+      "flash": true,
+      "actors": [
+        { "id": "mert", "x": 380, "y": 1190, "scale": 1.05, "expression": "shock", "look": "right", "sweat": true, "talking": true, "prop": "magnifying" }
+      ]
+    },
+    {
+      "id": "s5",
+      "note": "5 numaranın kapısı usulca açıldı!",
+      "anchor": "Mert kapı deliğinden",
+      "fallback_frac": 0.78,
+      "backdrop": "apartman",
+      "camZoomA": 1.0,
+      "camZoomB": 1.08,
+      "flash": true,
+      "actors": [
+        { "id": "mert", "x": 260, "y": 1190, "scale": 1.02, "expression": "shock", "look": "right", "sweat": true },
+        { "id": "hakki", "x": 820, "y": 1190, "scale": 1.02, "expression": "smug", "look": "left", "prop": "key" }
+      ]
+    },
+    {
+      "id": "s6",
+      "note": "Cliffhanger — Devamı Yarın Bölüm 2!",
+      "anchor": "Boş dairede",
+      "fallback_frac": 0.90,
+      "backdrop": "apartman",
+      "camZoomA": 1.06,
+      "camZoomB": 1.12,
+      "flash": true,
+      "actors": [
+        { "id": "mert", "x": 260, "y": 1190, "scale": 1.02, "expression": "shock", "look": "right", "sweat": true },
+        { "id": "hakki", "x": 820, "y": 1190, "scale": 1.02, "expression": "suspicious", "look": "left", "prop": "key" }
+      ],
+      "cliffhanger": {
+        "badge": "DEVAMI YARIN · BÖLÜM 2",
+        "title": "BOŞ DAİREDE KİM VARDI?!",
+        "sub": "Yarınki bölümde şoke eden gerçek!"
+      }
+    }
+  ]
+}

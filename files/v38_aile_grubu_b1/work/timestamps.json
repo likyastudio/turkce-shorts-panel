@@ -1,0 +1,839 @@
+{
+  "voice_id": "jdpQqF5lMnLWcXlPOnAU",
+  "model": "eleven_v4",
+  "duration": 49.8,
+  "words": [
+    {
+      "word": "Aile",
+      "start": 0.137,
+      "end": 0.32
+    },
+    {
+      "word": "grubuna",
+      "start": 0.4,
+      "end": 0.72
+    },
+    {
+      "word": "yanlışlıkla",
+      "start": 0.8,
+      "end": 1.36
+    },
+    {
+      "word": "ses",
+      "start": 1.48,
+      "end": 1.6
+    },
+    {
+      "word": "kaydı",
+      "start": 1.64,
+      "end": 1.84
+    },
+    {
+      "word": "atıp",
+      "start": 1.92,
+      "end": 2.16
+    },
+    {
+      "word": "panikle",
+      "start": 2.24,
+      "end": 2.56
+    },
+    {
+      "word": "“Benden",
+      "start": 2.96,
+      "end": 3.36
+    },
+    {
+      "word": "Sil”",
+      "start": 3.44,
+      "end": 3.64
+    },
+    {
+      "word": "tuşuna",
+      "start": 3.68,
+      "end": 3.92
+    },
+    {
+      "word": "bastığın",
+      "start": 4.0,
+      "end": 4.32
+    },
+    {
+      "word": "o",
+      "start": 4.4,
+      "end": 4.48
+    },
+    {
+      "word": "anı",
+      "start": 4.56,
+      "end": 4.76
+    },
+    {
+      "word": "düşün!",
+      "start": 4.8,
+      "end": 5.32
+    },
+    {
+      "word": "Üniversiteli",
+      "start": 5.6,
+      "end": 6.16
+    },
+    {
+      "word": "Arda",
+      "start": 6.24,
+      "end": 6.4
+    },
+    {
+      "word": "akşam",
+      "start": 6.48,
+      "end": 6.8
+    },
+    {
+      "word": "mutfakta",
+      "start": 6.88,
+      "end": 7.2
+    },
+    {
+      "word": "çayını",
+      "start": 7.28,
+      "end": 7.52
+    },
+    {
+      "word": "içerken",
+      "start": 7.56,
+      "end": 8.08
+    },
+    {
+      "word": "halasının",
+      "start": 8.16,
+      "end": 8.56
+    },
+    {
+      "word": "getirdiği",
+      "start": 8.64,
+      "end": 9.12
+    },
+    {
+      "word": "taş",
+      "start": 9.2,
+      "end": 9.44
+    },
+    {
+      "word": "gibi",
+      "start": 9.493,
+      "end": 9.6
+    },
+    {
+      "word": "böreği",
+      "start": 9.68,
+      "end": 9.92
+    },
+    {
+      "word": "arkadaşına",
+      "start": 10.0,
+      "end": 10.48
+    },
+    {
+      "word": "anlatıyordu:",
+      "start": 10.52,
+      "end": 11.52
+    },
+    {
+      "word": "“Oğlum",
+      "start": 11.547,
+      "end": 11.84
+    },
+    {
+      "word": "Gülten",
+      "start": 12.16,
+      "end": 12.4
+    },
+    {
+      "word": "Hala'nın",
+      "start": 12.48,
+      "end": 12.72
+    },
+    {
+      "word": "böreğini",
+      "start": 12.76,
+      "end": 13.12
+    },
+    {
+      "word": "gizlice",
+      "start": 13.173,
+      "end": 13.52
+    },
+    {
+      "word": "sokağa",
+      "start": 13.56,
+      "end": 13.84
+    },
+    {
+      "word": "indirdim,",
+      "start": 13.92,
+      "end": 14.48
+    },
+    {
+      "word": "köpek",
+      "start": 14.56,
+      "end": 14.88
+    },
+    {
+      "word": "bile",
+      "start": 14.933,
+      "end": 15.04
+    },
+    {
+      "word": "koklayıp",
+      "start": 15.16,
+      "end": 15.44
+    },
+    {
+      "word": "bıraktı!”",
+      "start": 15.52,
+      "end": 16.0
+    },
+    {
+      "word": "Gönder",
+      "start": 16.467,
+      "end": 16.72
+    },
+    {
+      "word": "tuşuna",
+      "start": 16.8,
+      "end": 17.04
+    },
+    {
+      "word": "bastı",
+      "start": 17.12,
+      "end": 17.44
+    },
+    {
+      "word": "ama",
+      "start": 17.6,
+      "end": 17.76
+    },
+    {
+      "word": "bir",
+      "start": 17.84,
+      "end": 18.0
+    },
+    {
+      "word": "saniye",
+      "start": 18.04,
+      "end": 18.32
+    },
+    {
+      "word": "sonra",
+      "start": 18.4,
+      "end": 18.56
+    },
+    {
+      "word": "dondu",
+      "start": 18.64,
+      "end": 18.96
+    },
+    {
+      "word": "kaldı!",
+      "start": 19.0,
+      "end": 19.36
+    },
+    {
+      "word": "Mesaj",
+      "start": 19.76,
+      "end": 20.0
+    },
+    {
+      "word": "arkadaşına",
+      "start": 20.08,
+      "end": 20.56
+    },
+    {
+      "word": "değil,",
+      "start": 20.6,
+      "end": 21.04
+    },
+    {
+      "word": "yirmi",
+      "start": 21.12,
+      "end": 21.32
+    },
+    {
+      "word": "sekiz",
+      "start": 21.36,
+      "end": 21.6
+    },
+    {
+      "word": "kişilik",
+      "start": 21.68,
+      "end": 22.0
+    },
+    {
+      "word": "Aile",
+      "start": 22.04,
+      "end": 22.24
+    },
+    {
+      "word": "Grubuna",
+      "start": 22.32,
+      "end": 22.64
+    },
+    {
+      "word": "gitmişti!",
+      "start": 22.72,
+      "end": 23.32
+    },
+    {
+      "word": "Panik",
+      "start": 23.653,
+      "end": 23.76
+    },
+    {
+      "word": "içinde",
+      "start": 23.8,
+      "end": 24.08
+    },
+    {
+      "word": "mesaja",
+      "start": 24.16,
+      "end": 24.4
+    },
+    {
+      "word": "bastı",
+      "start": 24.48,
+      "end": 24.8
+    },
+    {
+      "word": "ama",
+      "start": 25.04,
+      "end": 25.2
+    },
+    {
+      "word": "eli",
+      "start": 25.28,
+      "end": 25.36
+    },
+    {
+      "word": "titreyince",
+      "start": 25.44,
+      "end": 26.0
+    },
+    {
+      "word": "“Herkesten",
+      "start": 26.32,
+      "end": 26.88
+    },
+    {
+      "word": "Sil”",
+      "start": 26.96,
+      "end": 27.2
+    },
+    {
+      "word": "yerine",
+      "start": 27.28,
+      "end": 27.52
+    },
+    {
+      "word": "yanlışlıkla",
+      "start": 27.68,
+      "end": 28.32
+    },
+    {
+      "word": "“Benden",
+      "start": 28.48,
+      "end": 28.88
+    },
+    {
+      "word": "Sil”",
+      "start": 28.96,
+      "end": 29.08
+    },
+    {
+      "word": "tuşuna",
+      "start": 29.12,
+      "end": 29.36
+    },
+    {
+      "word": "bastı!",
+      "start": 29.44,
+      "end": 29.84
+    },
+    {
+      "word": "Artık",
+      "start": 30.24,
+      "end": 30.56
+    },
+    {
+      "word": "mesaj",
+      "start": 30.64,
+      "end": 30.88
+    },
+    {
+      "word": "sadece",
+      "start": 30.92,
+      "end": 31.28
+    },
+    {
+      "word": "kendi",
+      "start": 31.36,
+      "end": 31.6
+    },
+    {
+      "word": "ekranından",
+      "start": 31.68,
+      "end": 32.08
+    },
+    {
+      "word": "silinmişti,",
+      "start": 32.16,
+      "end": 32.96
+    },
+    {
+      "word": "grupta",
+      "start": 33.04,
+      "end": 33.44
+    },
+    {
+      "word": "hâlâ",
+      "start": 33.48,
+      "end": 33.84
+    },
+    {
+      "word": "duruyordu!",
+      "start": 33.92,
+      "end": 34.4
+    },
+    {
+      "word": "Telefon",
+      "start": 34.912,
+      "end": 35.04
+    },
+    {
+      "word": "titredi:",
+      "start": 35.12,
+      "end": 35.6
+    },
+    {
+      "word": "“Gülten",
+      "start": 36.0,
+      "end": 36.32
+    },
+    {
+      "word": "Hala",
+      "start": 36.4,
+      "end": 36.56
+    },
+    {
+      "word": "görüldü...",
+      "start": 36.6,
+      "end": 37.36
+    },
+    {
+      "word": "yazıyor...”",
+      "start": 37.413,
+      "end": 38.187
+    },
+    {
+      "word": "Tam",
+      "start": 38.373,
+      "end": 38.452999999999996
+    },
+    {
+      "word": "o",
+      "start": 38.44,
+      "end": 38.519999999999996
+    },
+    {
+      "word": "saniye",
+      "start": 38.52,
+      "end": 38.88
+    },
+    {
+      "word": "apartman",
+      "start": 38.96,
+      "end": 39.36
+    },
+    {
+      "word": "kapısının",
+      "start": 39.44,
+      "end": 39.84
+    },
+    {
+      "word": "zili",
+      "start": 39.88,
+      "end": 40.08
+    },
+    {
+      "word": "uzun",
+      "start": 40.16,
+      "end": 40.4
+    },
+    {
+      "word": "uzun",
+      "start": 40.48,
+      "end": 40.64
+    },
+    {
+      "word": "çaldı!",
+      "start": 40.72,
+      "end": 41.52
+    },
+    {
+      "word": "Arda",
+      "start": 41.6,
+      "end": 41.76
+    },
+    {
+      "word": "kapı",
+      "start": 41.84,
+      "end": 42.0
+    },
+    {
+      "word": "deliğinden",
+      "start": 42.08,
+      "end": 42.4
+    },
+    {
+      "word": "baktığında",
+      "start": 42.48,
+      "end": 43.04
+    },
+    {
+      "word": "yüzü",
+      "start": 43.12,
+      "end": 43.36
+    },
+    {
+      "word": "bembeyaz",
+      "start": 43.44,
+      "end": 43.92
+    },
+    {
+      "word": "oldu!",
+      "start": 44.0,
+      "end": 44.56
+    },
+    {
+      "word": "Kapıda",
+      "start": 44.629,
+      "end": 44.88
+    },
+    {
+      "word": "kimin",
+      "start": 44.96,
+      "end": 45.2
+    },
+    {
+      "word": "olduğunu",
+      "start": 45.28,
+      "end": 45.68
+    },
+    {
+      "word": "ve",
+      "start": 45.92,
+      "end": 46.0
+    },
+    {
+      "word": "Gülten",
+      "start": 46.08,
+      "end": 46.4
+    },
+    {
+      "word": "Hala'nın",
+      "start": 46.453,
+      "end": 46.72
+    },
+    {
+      "word": "efsane",
+      "start": 46.8,
+      "end": 47.28
+    },
+    {
+      "word": "hamlesini",
+      "start": 47.36,
+      "end": 47.84
+    },
+    {
+      "word": "yarın",
+      "start": 48.0,
+      "end": 48.32
+    },
+    {
+      "word": "ikinci",
+      "start": 48.36,
+      "end": 48.64
+    },
+    {
+      "word": "bölümde",
+      "start": 48.72,
+      "end": 48.96
+    },
+    {
+      "word": "göreceksin!",
+      "start": 49.04,
+      "end": 49.84
+    }
+  ],
+  "chunks": [
+    {
+      "text": "Aile grubuna",
+      "start": 0.137,
+      "end": 0.8
+    },
+    {
+      "text": "yanlışlıkla ses",
+      "start": 0.8,
+      "end": 1.64
+    },
+    {
+      "text": "kaydı atıp panikle",
+      "start": 1.64,
+      "end": 2.56
+    },
+    {
+      "text": "“Benden Sil” tuşuna",
+      "start": 2.96,
+      "end": 4.0
+    },
+    {
+      "text": "bastığın o anı",
+      "start": 4.0,
+      "end": 4.8
+    },
+    {
+      "text": "düşün!",
+      "start": 4.8,
+      "end": 5.32
+    },
+    {
+      "text": "Üniversiteli Arda",
+      "start": 5.6,
+      "end": 6.48
+    },
+    {
+      "text": "akşam mutfakta",
+      "start": 6.48,
+      "end": 7.28
+    },
+    {
+      "text": "çayını içerken",
+      "start": 7.28,
+      "end": 8.16
+    },
+    {
+      "text": "halasının getirdiği",
+      "start": 8.16,
+      "end": 9.2
+    },
+    {
+      "text": "taş gibi böreği",
+      "start": 9.2,
+      "end": 10.0
+    },
+    {
+      "text": "arkadaşına anlatıyordu:",
+      "start": 10.0,
+      "end": 11.547
+    },
+    {
+      "text": "“Oğlum",
+      "start": 11.547,
+      "end": 11.84
+    },
+    {
+      "text": "Gülten Hala'nın",
+      "start": 12.16,
+      "end": 12.76
+    },
+    {
+      "text": "böreğini gizlice",
+      "start": 12.76,
+      "end": 13.56
+    },
+    {
+      "text": "sokağa indirdim,",
+      "start": 13.56,
+      "end": 14.56
+    },
+    {
+      "text": "köpek bile koklayıp",
+      "start": 14.56,
+      "end": 15.52
+    },
+    {
+      "text": "bıraktı!”",
+      "start": 15.52,
+      "end": 16.0
+    },
+    {
+      "text": "Gönder tuşuna bastı",
+      "start": 16.467,
+      "end": 17.44
+    },
+    {
+      "text": "ama bir saniye",
+      "start": 17.6,
+      "end": 18.4
+    },
+    {
+      "text": "sonra dondu kaldı!",
+      "start": 18.4,
+      "end": 19.36
+    },
+    {
+      "text": "Mesaj arkadaşına",
+      "start": 19.76,
+      "end": 20.6
+    },
+    {
+      "text": "değil, yirmi sekiz",
+      "start": 20.6,
+      "end": 21.68
+    },
+    {
+      "text": "kişilik Aile Grubuna",
+      "start": 21.68,
+      "end": 22.72
+    },
+    {
+      "text": "gitmişti!",
+      "start": 22.72,
+      "end": 23.32
+    },
+    {
+      "text": "Panik içinde mesaja",
+      "start": 23.653,
+      "end": 24.48
+    },
+    {
+      "text": "bastı ama eli",
+      "start": 24.48,
+      "end": 25.44
+    },
+    {
+      "text": "titreyince",
+      "start": 25.44,
+      "end": 26.0
+    },
+    {
+      "text": "“Herkesten Sil”",
+      "start": 26.32,
+      "end": 27.28
+    },
+    {
+      "text": "yerine yanlışlıkla",
+      "start": 27.28,
+      "end": 28.32
+    },
+    {
+      "text": "“Benden Sil” tuşuna",
+      "start": 28.48,
+      "end": 29.44
+    },
+    {
+      "text": "bastı!",
+      "start": 29.44,
+      "end": 29.84
+    },
+    {
+      "text": "Artık mesaj sadece",
+      "start": 30.24,
+      "end": 31.36
+    },
+    {
+      "text": "kendi ekranından",
+      "start": 31.36,
+      "end": 32.16
+    },
+    {
+      "text": "silinmişti, grupta",
+      "start": 32.16,
+      "end": 33.48
+    },
+    {
+      "text": "hâlâ duruyordu!",
+      "start": 33.48,
+      "end": 34.4
+    },
+    {
+      "text": "Telefon titredi:",
+      "start": 34.912,
+      "end": 35.6
+    },
+    {
+      "text": "“Gülten Hala",
+      "start": 36.0,
+      "end": 36.6
+    },
+    {
+      "text": "görüldü...",
+      "start": 36.6,
+      "end": 37.413
+    },
+    {
+      "text": "yazıyor...” Tam o",
+      "start": 37.413,
+      "end": 38.52
+    },
+    {
+      "text": "saniye apartman",
+      "start": 38.52,
+      "end": 39.44
+    },
+    {
+      "text": "kapısının zili uzun",
+      "start": 39.44,
+      "end": 40.48
+    },
+    {
+      "text": "uzun çaldı!",
+      "start": 40.48,
+      "end": 41.6
+    },
+    {
+      "text": "Arda kapı deliğinden",
+      "start": 41.6,
+      "end": 42.48
+    },
+    {
+      "text": "baktığında yüzü",
+      "start": 42.48,
+      "end": 43.44
+    },
+    {
+      "text": "bembeyaz oldu!",
+      "start": 43.44,
+      "end": 44.629
+    },
+    {
+      "text": "Kapıda kimin",
+      "start": 44.629,
+      "end": 45.28
+    },
+    {
+      "text": "olduğunu ve Gülten",
+      "start": 45.28,
+      "end": 46.453
+    },
+    {
+      "text": "Hala'nın efsane",
+      "start": 46.453,
+      "end": 47.36
+    },
+    {
+      "text": "hamlesini yarın",
+      "start": 47.36,
+      "end": 48.36
+    },
+    {
+      "text": "ikinci bölümde",
+      "start": 48.36,
+      "end": 49.04
+    },
+    {
+      "text": "göreceksin!",
+      "start": 49.04,
+      "end": 49.84
+    }
+  ]
+}

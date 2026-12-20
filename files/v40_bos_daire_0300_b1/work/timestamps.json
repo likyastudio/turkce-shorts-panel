@@ -1,0 +1,884 @@
+{
+  "voice_id": "jdpQqF5lMnLWcXlPOnAU",
+  "model": "eleven_v4",
+  "duration": 50.664,
+  "words": [
+    {
+      "word": "Yeni",
+      "start": 0.16,
+      "end": 0.32
+    },
+    {
+      "word": "taşındığın",
+      "start": 0.4,
+      "end": 0.88
+    },
+    {
+      "word": "evde",
+      "start": 0.96,
+      "end": 1.2
+    },
+    {
+      "word": "her",
+      "start": 1.44,
+      "end": 1.6
+    },
+    {
+      "word": "gece",
+      "start": 1.68,
+      "end": 1.92
+    },
+    {
+      "word": "tam",
+      "start": 2.0,
+      "end": 2.24
+    },
+    {
+      "word": "sıfır",
+      "start": 2.32,
+      "end": 2.52
+    },
+    {
+      "word": "üçte",
+      "start": 2.56,
+      "end": 2.88
+    },
+    {
+      "word": "üst",
+      "start": 3.2,
+      "end": 3.36
+    },
+    {
+      "word": "kattan",
+      "start": 3.44,
+      "end": 3.76
+    },
+    {
+      "word": "sandalye",
+      "start": 3.84,
+      "end": 4.28
+    },
+    {
+      "word": "sürükleme",
+      "start": 4.32,
+      "end": 4.72
+    },
+    {
+      "word": "sesi",
+      "start": 4.8,
+      "end": 5.0
+    },
+    {
+      "word": "duysan",
+      "start": 5.04,
+      "end": 5.36
+    },
+    {
+      "word": "ne",
+      "start": 5.44,
+      "end": 5.5200000000000005
+    },
+    {
+      "word": "yaparsın?",
+      "start": 5.56,
+      "end": 6.32
+    },
+    {
+      "word": "Kiracı",
+      "start": 6.688,
+      "end": 6.96
+    },
+    {
+      "word": "Mert",
+      "start": 7.04,
+      "end": 7.36
+    },
+    {
+      "word": "üç",
+      "start": 7.44,
+      "end": 7.56
+    },
+    {
+      "word": "gece",
+      "start": 7.6,
+      "end": 7.84
+    },
+    {
+      "word": "üst",
+      "start": 7.92,
+      "end": 8.08
+    },
+    {
+      "word": "üste",
+      "start": 8.16,
+      "end": 8.32
+    },
+    {
+      "word": "tavandan",
+      "start": 8.4,
+      "end": 8.88
+    },
+    {
+      "word": "gelen",
+      "start": 8.92,
+      "end": 9.2
+    },
+    {
+      "word": "ağır",
+      "start": 9.28,
+      "end": 9.44
+    },
+    {
+      "word": "ayak",
+      "start": 9.52,
+      "end": 9.68
+    },
+    {
+      "word": "sesleri",
+      "start": 9.76,
+      "end": 10.08
+    },
+    {
+      "word": "yüzünden",
+      "start": 10.16,
+      "end": 10.64
+    },
+    {
+      "word": "gözünü",
+      "start": 10.72,
+      "end": 11.04
+    },
+    {
+      "word": "bile",
+      "start": 11.093,
+      "end": 11.2
+    },
+    {
+      "word": "kırpamadı!",
+      "start": 11.28,
+      "end": 12.2
+    },
+    {
+      "word": "Dördüncü",
+      "start": 12.307,
+      "end": 12.72
+    },
+    {
+      "word": "sabah",
+      "start": 12.8,
+      "end": 13.12
+    },
+    {
+      "word": "elinde",
+      "start": 13.2,
+      "end": 13.52
+    },
+    {
+      "word": "kahvesiyle",
+      "start": 13.6,
+      "end": 14.24
+    },
+    {
+      "word": "apartman",
+      "start": 14.32,
+      "end": 14.72
+    },
+    {
+      "word": "yöneticisi",
+      "start": 14.76,
+      "end": 15.28
+    },
+    {
+      "word": "Hakkı",
+      "start": 15.32,
+      "end": 15.56
+    },
+    {
+      "word": "Bey'in",
+      "start": 15.6,
+      "end": 15.76
+    },
+    {
+      "word": "kapısına",
+      "start": 15.84,
+      "end": 16.24
+    },
+    {
+      "word": "indi:",
+      "start": 16.36,
+      "end": 17.04
+    },
+    {
+      "word": "“Abi",
+      "start": 17.12,
+      "end": 17.36
+    },
+    {
+      "word": "üst",
+      "start": 17.44,
+      "end": 17.6
+    },
+    {
+      "word": "komşu",
+      "start": 17.68,
+      "end": 18.0
+    },
+    {
+      "word": "her",
+      "start": 18.08,
+      "end": 18.16
+    },
+    {
+      "word": "gece",
+      "start": 18.24,
+      "end": 18.48
+    },
+    {
+      "word": "üçte",
+      "start": 18.52,
+      "end": 18.72
+    },
+    {
+      "word": "evi",
+      "start": 18.8,
+      "end": 18.96
+    },
+    {
+      "word": "taşıyor,",
+      "start": 19.04,
+      "end": 19.6
+    },
+    {
+      "word": "rica",
+      "start": 19.76,
+      "end": 19.92
+    },
+    {
+      "word": "etsen",
+      "start": 20.0,
+      "end": 20.16
+    },
+    {
+      "word": "uyarsan!”",
+      "start": 20.24,
+      "end": 21.12
+    },
+    {
+      "word": "Hakkı",
+      "start": 21.189,
+      "end": 21.4
+    },
+    {
+      "word": "Bey",
+      "start": 21.44,
+      "end": 21.6
+    },
+    {
+      "word": "çayından",
+      "start": 21.68,
+      "end": 22.16
+    },
+    {
+      "word": "sakin",
+      "start": 22.24,
+      "end": 22.64
+    },
+    {
+      "word": "bir",
+      "start": 22.68,
+      "end": 22.759999999999998
+    },
+    {
+      "word": "yudum",
+      "start": 22.76,
+      "end": 22.96
+    },
+    {
+      "word": "aldı,",
+      "start": 23.04,
+      "end": 23.68
+    },
+    {
+      "word": "gözlüğünün",
+      "start": 23.72,
+      "end": 24.16
+    },
+    {
+      "word": "üstünden",
+      "start": 24.24,
+      "end": 24.64
+    },
+    {
+      "word": "baktı",
+      "start": 24.72,
+      "end": 25.28
+    },
+    {
+      "word": "ve",
+      "start": 25.32,
+      "end": 25.4
+    },
+    {
+      "word": "tek",
+      "start": 25.6,
+      "end": 25.76
+    },
+    {
+      "word": "cümle",
+      "start": 25.84,
+      "end": 26.08
+    },
+    {
+      "word": "söyledi:",
+      "start": 26.12,
+      "end": 26.96
+    },
+    {
+      "word": "“Oğlum",
+      "start": 26.987,
+      "end": 27.28
+    },
+    {
+      "word": "beş",
+      "start": 27.52,
+      "end": 27.68
+    },
+    {
+      "word": "numaralı",
+      "start": 27.76,
+      "end": 28.12
+    },
+    {
+      "word": "daire",
+      "start": 28.16,
+      "end": 28.48
+    },
+    {
+      "word": "dört",
+      "start": 28.56,
+      "end": 28.72
+    },
+    {
+      "word": "yıldır",
+      "start": 28.8,
+      "end": 29.04
+    },
+    {
+      "word": "boş,",
+      "start": 29.12,
+      "end": 29.68
+    },
+    {
+      "word": "tek",
+      "start": 29.76,
+      "end": 29.84
+    },
+    {
+      "word": "anahtarı",
+      "start": 29.92,
+      "end": 30.24
+    },
+    {
+      "word": "da",
+      "start": 30.32,
+      "end": 30.4
+    },
+    {
+      "word": "benim",
+      "start": 30.48,
+      "end": 30.64
+    },
+    {
+      "word": "cebimde!”",
+      "start": 30.72,
+      "end": 31.44
+    },
+    {
+      "word": "Mert'in",
+      "start": 31.52,
+      "end": 31.92
+    },
+    {
+      "word": "kanı",
+      "start": 32.0,
+      "end": 32.2
+    },
+    {
+      "word": "dondu!",
+      "start": 32.24,
+      "end": 32.96
+    },
+    {
+      "word": "O",
+      "start": 33.0,
+      "end": 33.08
+    },
+    {
+      "word": "gece",
+      "start": 33.12,
+      "end": 33.36
+    },
+    {
+      "word": "saat",
+      "start": 33.44,
+      "end": 33.76
+    },
+    {
+      "word": "yine",
+      "start": 33.84,
+      "end": 34.0
+    },
+    {
+      "word": "tam",
+      "start": 34.08,
+      "end": 34.24
+    },
+    {
+      "word": "sıfır",
+      "start": 34.32,
+      "end": 34.52
+    },
+    {
+      "word": "üçü",
+      "start": 34.56,
+      "end": 34.693
+    },
+    {
+      "word": "gösterdiğinde",
+      "start": 34.72,
+      "end": 35.52
+    },
+    {
+      "word": "tavan",
+      "start": 35.6,
+      "end": 35.84
+    },
+    {
+      "word": "gıcırdadı",
+      "start": 35.92,
+      "end": 36.4
+    },
+    {
+      "word": "—",
+      "start": 36.8,
+      "end": 36.88
+    },
+    {
+      "word": "ama",
+      "start": 36.96,
+      "end": 37.04
+    },
+    {
+      "word": "bu",
+      "start": 37.08,
+      "end": 37.16
+    },
+    {
+      "word": "kez",
+      "start": 37.2,
+      "end": 37.36
+    },
+    {
+      "word": "ses",
+      "start": 37.44,
+      "end": 37.68
+    },
+    {
+      "word": "merdiven",
+      "start": 37.76,
+      "end": 38.16
+    },
+    {
+      "word": "koridoruna",
+      "start": 38.24,
+      "end": 38.72
+    },
+    {
+      "word": "indi!",
+      "start": 38.88,
+      "end": 39.36
+    },
+    {
+      "word": "Mert",
+      "start": 39.44,
+      "end": 39.68
+    },
+    {
+      "word": "kapı",
+      "start": 39.76,
+      "end": 39.96
+    },
+    {
+      "word": "deliğinden",
+      "start": 40.0,
+      "end": 40.4
+    },
+    {
+      "word": "baktığında",
+      "start": 40.48,
+      "end": 41.12
+    },
+    {
+      "word": "beş",
+      "start": 41.28,
+      "end": 41.44
+    },
+    {
+      "word": "numaranın",
+      "start": 41.52,
+      "end": 41.84
+    },
+    {
+      "word": "kapısının",
+      "start": 41.92,
+      "end": 42.48
+    },
+    {
+      "word": "usulca",
+      "start": 42.56,
+      "end": 42.88
+    },
+    {
+      "word": "açıldığını",
+      "start": 42.96,
+      "end": 43.52
+    },
+    {
+      "word": "ve",
+      "start": 43.84,
+      "end": 43.92
+    },
+    {
+      "word": "tanıdık",
+      "start": 44.0,
+      "end": 44.4
+    },
+    {
+      "word": "birinin",
+      "start": 44.44,
+      "end": 44.72
+    },
+    {
+      "word": "dışarı",
+      "start": 44.773,
+      "end": 45.04
+    },
+    {
+      "word": "çıktığını",
+      "start": 45.08,
+      "end": 45.44
+    },
+    {
+      "word": "gördü!",
+      "start": 45.52,
+      "end": 46.16
+    },
+    {
+      "word": "Boş",
+      "start": 46.24,
+      "end": 46.48
+    },
+    {
+      "word": "dairede",
+      "start": 46.56,
+      "end": 46.96
+    },
+    {
+      "word": "her",
+      "start": 47.04,
+      "end": 47.2
+    },
+    {
+      "word": "gece",
+      "start": 47.28,
+      "end": 47.52
+    },
+    {
+      "word": "kimin",
+      "start": 47.6,
+      "end": 47.92
+    },
+    {
+      "word": "ne",
+      "start": 47.96,
+      "end": 48.04
+    },
+    {
+      "word": "yaptığını",
+      "start": 48.08,
+      "end": 48.64
+    },
+    {
+      "word": "yarın",
+      "start": 48.8,
+      "end": 49.04
+    },
+    {
+      "word": "ikinci",
+      "start": 49.12,
+      "end": 49.36
+    },
+    {
+      "word": "bölümde",
+      "start": 49.44,
+      "end": 49.76
+    },
+    {
+      "word": "öğreneceksin!",
+      "start": 49.84,
+      "end": 50.72
+    }
+  ],
+  "chunks": [
+    {
+      "text": "Yeni taşındığın evde",
+      "start": 0.16,
+      "end": 1.2
+    },
+    {
+      "text": "her gece tam",
+      "start": 1.44,
+      "end": 2.32
+    },
+    {
+      "text": "sıfır üçte",
+      "start": 2.32,
+      "end": 2.88
+    },
+    {
+      "text": "üst kattan sandalye",
+      "start": 3.2,
+      "end": 4.32
+    },
+    {
+      "text": "sürükleme sesi",
+      "start": 4.32,
+      "end": 5.04
+    },
+    {
+      "text": "duysan ne yaparsın?",
+      "start": 5.04,
+      "end": 6.32
+    },
+    {
+      "text": "Kiracı Mert üç",
+      "start": 6.688,
+      "end": 7.6
+    },
+    {
+      "text": "gece üst üste",
+      "start": 7.6,
+      "end": 8.4
+    },
+    {
+      "text": "tavandan gelen ağır",
+      "start": 8.4,
+      "end": 9.52
+    },
+    {
+      "text": "ayak sesleri",
+      "start": 9.52,
+      "end": 10.16
+    },
+    {
+      "text": "yüzünden gözünü bile",
+      "start": 10.16,
+      "end": 11.28
+    },
+    {
+      "text": "kırpamadı!",
+      "start": 11.28,
+      "end": 12.307
+    },
+    {
+      "text": "Dördüncü sabah",
+      "start": 12.307,
+      "end": 13.2
+    },
+    {
+      "text": "elinde kahvesiyle",
+      "start": 13.2,
+      "end": 14.32
+    },
+    {
+      "text": "apartman yöneticisi",
+      "start": 14.32,
+      "end": 15.32
+    },
+    {
+      "text": "Hakkı Bey'in",
+      "start": 15.32,
+      "end": 15.84
+    },
+    {
+      "text": "kapısına indi:",
+      "start": 15.84,
+      "end": 17.12
+    },
+    {
+      "text": "“Abi üst komşu",
+      "start": 17.12,
+      "end": 18.08
+    },
+    {
+      "text": "her gece üçte",
+      "start": 18.08,
+      "end": 18.8
+    },
+    {
+      "text": "evi taşıyor, rica",
+      "start": 18.8,
+      "end": 20.0
+    },
+    {
+      "text": "etsen uyarsan!”",
+      "start": 20.0,
+      "end": 21.189
+    },
+    {
+      "text": "Hakkı Bey çayından",
+      "start": 21.189,
+      "end": 22.24
+    },
+    {
+      "text": "sakin bir yudum",
+      "start": 22.24,
+      "end": 23.04
+    },
+    {
+      "text": "aldı, gözlüğünün",
+      "start": 23.04,
+      "end": 24.24
+    },
+    {
+      "text": "üstünden baktı ve",
+      "start": 24.24,
+      "end": 25.4
+    },
+    {
+      "text": "tek cümle söyledi:",
+      "start": 25.6,
+      "end": 26.987
+    },
+    {
+      "text": "“Oğlum beş numaralı",
+      "start": 26.987,
+      "end": 28.16
+    },
+    {
+      "text": "daire dört yıldır",
+      "start": 28.16,
+      "end": 29.12
+    },
+    {
+      "text": "boş, tek anahtarı",
+      "start": 29.12,
+      "end": 30.32
+    },
+    {
+      "text": "da benim cebimde!”",
+      "start": 30.32,
+      "end": 31.52
+    },
+    {
+      "text": "Mert'in kanı dondu!",
+      "start": 31.52,
+      "end": 33.0
+    },
+    {
+      "text": "O gece saat",
+      "start": 33.0,
+      "end": 33.84
+    },
+    {
+      "text": "yine tam sıfır",
+      "start": 33.84,
+      "end": 34.56
+    },
+    {
+      "text": "üçü gösterdiğinde",
+      "start": 34.56,
+      "end": 35.6
+    },
+    {
+      "text": "tavan gıcırdadı",
+      "start": 35.6,
+      "end": 36.4
+    },
+    {
+      "text": "— ama bu",
+      "start": 36.8,
+      "end": 37.2
+    },
+    {
+      "text": "kez ses merdiven",
+      "start": 37.2,
+      "end": 38.24
+    },
+    {
+      "text": "koridoruna indi!",
+      "start": 38.24,
+      "end": 39.44
+    },
+    {
+      "text": "Mert kapı deliğinden",
+      "start": 39.44,
+      "end": 40.48
+    },
+    {
+      "text": "baktığında beş",
+      "start": 40.48,
+      "end": 41.52
+    },
+    {
+      "text": "numaranın kapısının",
+      "start": 41.52,
+      "end": 42.56
+    },
+    {
+      "text": "usulca açıldığını",
+      "start": 42.56,
+      "end": 43.52
+    },
+    {
+      "text": "ve tanıdık birinin",
+      "start": 43.84,
+      "end": 44.773
+    },
+    {
+      "text": "dışarı çıktığını",
+      "start": 44.773,
+      "end": 45.52
+    },
+    {
+      "text": "gördü!",
+      "start": 45.52,
+      "end": 46.24
+    },
+    {
+      "text": "Boş dairede her",
+      "start": 46.24,
+      "end": 47.28
+    },
+    {
+      "text": "gece kimin ne",
+      "start": 47.28,
+      "end": 48.08
+    },
+    {
+      "text": "yaptığını yarın",
+      "start": 48.08,
+      "end": 49.12
+    },
+    {
+      "text": "ikinci bölümde",
+      "start": 49.12,
+      "end": 49.84
+    },
+    {
+      "text": "öğreneceksin!",
+      "start": 49.84,
+      "end": 50.72
+    }
+  ]
+}

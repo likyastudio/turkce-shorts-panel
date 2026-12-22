@@ -196,8 +196,8 @@
       "camZoomB": 1.09,
       "flash": true,
       "cliffhanger": {
-        "top": "DEVAMI YARIN · BÖLÜM 2",
-        "main": "ASANSÖRÜ KİM ÇAĞIRDI?!",
+        "badge": "DEVAMI YARIN · BÖLÜM 2",
+        "title": "ASANSÖRÜ KİM ÇAĞIRDI?!",
         "sub": "Şoke eden sürpriz yarın!"
       },
       "actors": [

@@ -1,0 +1,183 @@
+{
+  "slug": "v49_mandal_not_b2",
+  "series_tag": "BÖLÜM 2 / 2",
+  "title": "5 Günlük Mandal Şifresi Çözüldü — Kapıyı Açınca Gözleri Doldu! (Bölüm 2 Final)",
+  "mp4_name": "AKILALMAZ_v49_Sifreli_Mandal_Bolum2.mp4",
+  "tts_provider": "gemini",
+  "gemini_voice": "tr-tr-tutor-1",
+  "gemini_style": "warm, joyful, heartwarming Turkish storyteller, brisk YouTube Shorts pacing, smiling emotional twist",
+  "stability": 0.48,
+  "mood": "mystery_comedy",
+  "music_seed": 49,
+  "tail_pad": 1.1,
+  "youtube_title": "5 Günlük Mandal Şifresi Çözüldü — Kapıda Bekleyen Sürpriz! 🥯☕ (Bölüm 2) #shorts",
+  "youtube_desc": "Dünkü bölümde emekli öğretmen Aysel Hanım, 5. sabah 'Kapıyı aç!' yazan mandalı alıp kapıya yürümüştü! Karşısında duran genç komşunun sırrı hem gülümsetti hem gözleri doldurdu!\n\nYarın yepyeni 2 bölümlük gizem başlıyor!\n\n#Shorts #hikaye #komşu #duygusal #animasyon",
+  "ig_caption": "Komşuluğun hâlâ ölmediğini hatırlatmak istediğin o arkadaşına gönder ☕👇\n\nAysel Hanım kapıyı açtığında karşısında elinde sıcacık susamlı simitlerle yeni taşınan üniversiteli Arda duruyordu! İlk gün balkondan düşen mandalı geri istemeye utanınca kahvaltı davetini 5 günlük bulmacaya çevirmiş.\n\n#hikaye #komşu #animasyon #duygusal",
+  "cover_title": "MANDAL ŞİFRESİNİN TATLI SIRRI!",
+  "flow_prompt": "Warm retro 2D Turkish storybook cartoon illustration in 9:16 vertical, thick dark-brown outlines, sunlit Turkish kitchen where a beaming retired lady teacher with glasses and a happy young university student laugh over warm simit and tea glasses holding a wooden clothespin. Clean upper 35%, zero text.",
+  "script_v4": "Dün Aysel Hanım, beşinci mandaldaki “Kapıyı aç!” notunu okuyup heyecanla kapıya yürümüştü! Kapıyı açtığında karşısında elinde dumanı tüten susamlı simitlerle üst komşusu üniversiteli Arda duruyordu! Arda utanarak gülümsedi: “Hocam, ilk gün sizden mandal istemeye çekindim; eski öğrenciniz annem de ‘Aysel Hoca bulmacaları çok sever’ deyince <short pause> kahvaltı davetini şifreye çevirdim!” Aysel Hanım'ın gözleri doldu: “Sıcak, susam, çay, saat dokuz! <chuckle> Demek o yüzden!” O sabah çaydanlık hiç soğumadı, apartmanda yepyeni bir dostluk başladı! Yeni iki bölümlük gizem yarın başlıyor!",
+  "characters": [
+    {
+      "id": "aysel",
+      "name": "Aysel Hanım",
+      "skin": "#f0c6a8",
+      "hairStyle": "bun",
+      "hairColor": "#9a948c",
+      "outfitColor": "#4c8a86",
+      "outfitAccent": "#f4ebd4",
+      "outfitPattern": "plaid",
+      "collarColor": "#f4ebd4",
+      "glasses": true,
+      "earrings": true
+    },
+    {
+      "id": "arda",
+      "name": "Arda",
+      "skin": "#ecc0a0",
+      "hairStyle": "short",
+      "hairColor": "#3e2616",
+      "outfitColor": "#b84f3d",
+      "outfitAccent": "#f2d492",
+      "outfitPattern": "solid",
+      "collarColor": "#f4ebd4"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "note": "Kapı açılıyor: Arda ve sıcak simitler!",
+      "backdrop": "apartman",
+      "camZoomA": 1.0,
+      "camZoomB": 1.06,
+      "actors": [
+        {
+          "id": "aysel",
+          "x": 310,
+          "y": 1190,
+          "scale": 1.04,
+          "expression": "shock",
+          "look": "right",
+          "talking": true
+        },
+        {
+          "id": "arda",
+          "x": 770,
+          "y": 1190,
+          "scale": 1.04,
+          "expression": "happy",
+          "look": "left",
+          "prop": "note"
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "note": "Arda şifreyi açıklıyor",
+      "anchor": "Arda utanarak gülümsedi",
+      "fallback_frac": 0.28,
+      "backdrop": "mutfak",
+      "camZoomA": 1.0,
+      "camZoomB": 1.05,
+      "flash": true,
+      "thought": {
+        "x": 540,
+        "y": 490,
+        "text": "SICACIK SİMİT & ÇAY!",
+        "emoji": "🥯"
+      },
+      "actors": [
+        {
+          "id": "aysel",
+          "x": 300,
+          "y": 1095,
+          "scale": 1.05,
+          "expression": "happy",
+          "look": "right",
+          "prop": "tea"
+        },
+        {
+          "id": "arda",
+          "x": 780,
+          "y": 1095,
+          "scale": 1.05,
+          "expression": "happy",
+          "look": "left",
+          "talking": true
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "note": "Merak skalası mutluluğa döndü",
+      "anchor": "Aysel Hanım'ın gözleri",
+      "fallback_frac": 0.56,
+      "backdrop": "mutfak",
+      "camZoomA": 1.0,
+      "camZoomB": 1.06,
+      "flash": true,
+      "gauge": {
+        "label": "MUTLULUK SKALASI",
+        "from": 0.25,
+        "to": 1.0,
+        "x": 540,
+        "y": 265,
+        "scale": 0.98
+      },
+      "actors": [
+        {
+          "id": "aysel",
+          "x": 300,
+          "y": 1095,
+          "scale": 1.06,
+          "expression": "happy",
+          "look": "right",
+          "talking": true,
+          "prop": "tea"
+        },
+        {
+          "id": "arda",
+          "x": 780,
+          "y": 1095,
+          "scale": 1.05,
+          "expression": "happy",
+          "look": "left",
+          "prop": "tea"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "note": "Yarın yeni gizem!",
+      "anchor": "Yeni iki bölümlük",
+      "fallback_frac": 0.82,
+      "backdrop": "salon",
+      "camZoomA": 1.0,
+      "camZoomB": 1.07,
+      "flash": true,
+      "phonePopup": {
+        "header": "YENİ GİZEM YARIN",
+        "message": "Mutfaktan Çıkan\n1989 Anahtarı\nBölüm 1 / 2",
+        "sub": "Sakın kaçırma!",
+        "accent": "#2d6a6a"
+      },
+      "actors": [
+        {
+          "id": "aysel",
+          "x": 220,
+          "y": 1110,
+          "scale": 0.92,
+          "expression": "happy",
+          "look": "right"
+        },
+        {
+          "id": "arda",
+          "x": 860,
+          "y": 1110,
+          "scale": 0.92,
+          "expression": "happy",
+          "look": "left"
+        }
+      ]
+    }
+  ]
+}

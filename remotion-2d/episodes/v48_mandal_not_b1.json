@@ -1,0 +1,177 @@
+{
+  "slug": "v48_mandal_not_b1",
+  "series_tag": "BÖLÜM 1 / 2",
+  "title": "Üst Balkondan Her Sabah 08:15'te Düşen Şifreli Mandalların Sırrı! (Bölüm 1)",
+  "mp4_name": "AKILALMAZ_v48_Sifreli_Mandal_Bolum1.mp4",
+  "tts_provider": "gemini",
+  "gemini_voice": "tr-tr-tutor-1",
+  "gemini_style": "warm, energetic, expressive Turkish storyteller, brisk YouTube Shorts pacing, cozy neighborhood curiosity",
+  "stability": 0.48,
+  "mood": "mystery_comedy",
+  "music_seed": 48,
+  "tail_pad": 1.1,
+  "youtube_title": "Üst Balkondan Her Sabah 08:15'te Notlu Mandal Düşüyordu! 🧺✉️ (Bölüm 1) #shorts",
+  "youtube_desc": "Emekli öğretmen Aysel Hanım'ın balkonuna tam 4 sabah üst üste saat 08:15'te üst kattan bir tahta mandal düştü! Her mandalın ucunda sadece tek bir kelime yazıyordu: 'Sıcak', 'Susam', 'Çay', 'Saat Dokuz'! 5. sabah yukarı çıkmaya karar verdi...\n\nDevamı yarın Bölüm 2'de!\n\n#Shorts #gizem #hikaye #komşu #animasyon",
+  "ig_caption": "Üst komşusuyla sürekli balkon muhabbeti yapan o arkadaşına gönder 👇\n\nEmekli öğretmen Aysel Hanım'ın balkonuna 4 gün üst üste tam 08:15'te notlu mandallar düştü! Her birinde tek bir şifreli kelime yazıyordu. 5. sabah üst katın kapısını çalınca neyle karşılaştı? Final yarın Bölüm 2'de!\n\n#gizem #hikaye #animasyon #komşu",
+  "cover_title": "HER SABAH DÜŞEN ŞİFRELİ MANDAL!",
+  "flow_prompt": "Warm retro 2D Turkish storybook cartoon illustration in 9:16 vertical, thick dark-brown outlines, retired Turkish lady teacher with glasses on a sunny balcony holding a wooden clothespin with a tiny paper note looking up at the balcony above. Clean upper 35%, zero text.",
+  "script_v4": "Üst balkondan her sabah tam sekiz on beşte önüne notlu bir mandal düşse ne düşünürdün? Emekli öğretmen Aysel Hanım, dört gün üst üste aynı garip olayı yaşadı! İlk günkü mandalda sadece “Sıcak”, <short pause> ikinci gün “Susam”, üçüncü gün “Çay”, dördüncü günse “Dokuz” yazıyordu! Aysel Hanım gözlüğünü düzeltip dedektif moduna geçti: “Üst kata yeni taşınan üniversiteli çocuk bana şifre mi yolluyor?” Beşinci sabah saat sekiz on beşte mandal yine düştü! Bu kez notta “Kapıyı aç!” yazıyordu! Aysel Hanım heyecanla kapıya yürüdü — o şifrenin kalpleri ısıtan sırrı yarın ikinci bölümde!",
+  "characters": [
+    {
+      "id": "aysel",
+      "name": "Aysel Hanım",
+      "skin": "#f0c6a8",
+      "hairStyle": "bun",
+      "hairColor": "#9a948c",
+      "outfitColor": "#c98b4e",
+      "outfitAccent": "#f4ebd4",
+      "outfitPattern": "plaid",
+      "collarColor": "#f4ebd4",
+      "glasses": true,
+      "earrings": true
+    },
+    {
+      "id": "arda",
+      "name": "Arda",
+      "skin": "#ecc0a0",
+      "hairStyle": "short",
+      "hairColor": "#3e2616",
+      "outfitColor": "#b84f3d",
+      "outfitAccent": "#f2d492",
+      "outfitPattern": "solid",
+      "collarColor": "#f4ebd4"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "note": "Hook: Balkondan düşen mandal",
+      "backdrop": "salon",
+      "camZoomA": 1.0,
+      "camZoomB": 1.07,
+      "actors": [
+        {
+          "id": "aysel",
+          "x": 540,
+          "y": 1110,
+          "scale": 1.08,
+          "expression": "shock",
+          "look": "up",
+          "talking": true,
+          "prop": "note",
+          "sweat": true
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "note": "4 günlük şifreli kelimeler",
+      "anchor": "İlk günkü mandalda",
+      "fallback_frac": 0.23,
+      "backdrop": "mutfak",
+      "camZoomA": 1.0,
+      "camZoomB": 1.05,
+      "flash": true,
+      "phonePopup": {
+        "header": "4 GÜNLÜK ŞİFRE",
+        "message": "1. Gün: Sıcak\n2. Gün: Susam\n3. Gün: Çay · 4. Gün: 09:00",
+        "sub": "Üst Balkondan · Saat 08:15",
+        "accent": "#c86d2b"
+      },
+      "actors": [
+        {
+          "id": "aysel",
+          "x": 220,
+          "y": 1105,
+          "scale": 0.94,
+          "expression": "suspicious",
+          "look": "right"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "note": "Dedektif Aysel Hanım",
+      "anchor": "Aysel Hanım gözlüğünü",
+      "fallback_frac": 0.47,
+      "backdrop": "mutfak",
+      "camZoomA": 1.0,
+      "camZoomB": 1.06,
+      "flash": true,
+      "gauge": {
+        "label": "MERAK SKALASI",
+        "from": 0.3,
+        "to": 0.96,
+        "x": 540,
+        "y": 265,
+        "scale": 0.98
+      },
+      "actors": [
+        {
+          "id": "aysel",
+          "x": 540,
+          "y": 1095,
+          "scale": 1.08,
+          "expression": "suspicious",
+          "look": "up",
+          "talking": true,
+          "prop": "magnifying"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "note": "5. sabah: Kapıyı aç!",
+      "anchor": "Beşinci sabah saat",
+      "fallback_frac": 0.68,
+      "backdrop": "koridor",
+      "camZoomA": 1.02,
+      "camZoomB": 1.08,
+      "flash": true,
+      "thought": {
+        "x": 540,
+        "y": 490,
+        "text": "KAPIYI AÇ!",
+        "emoji": "🚪"
+      },
+      "actors": [
+        {
+          "id": "aysel",
+          "x": 540,
+          "y": 1190,
+          "scale": 1.06,
+          "expression": "shock",
+          "look": "right",
+          "prop": "note",
+          "sweat": true
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "note": "Cliffhanger — Bölüm 2 yarın!",
+      "anchor": "o şifrenin kalpleri",
+      "fallback_frac": 0.85,
+      "backdrop": "apartman",
+      "camZoomA": 1.0,
+      "camZoomB": 1.09,
+      "flash": true,
+      "cliffhanger": {
+        "top": "DEVAMI YARIN · BÖLÜM 2",
+        "main": "ŞİFRENİN SIRRI NEYDİ?!",
+        "sub": "Kalpleri ısıtan final yarın!"
+      },
+      "actors": [
+        {
+          "id": "aysel",
+          "x": 340,
+          "y": 1190,
+          "scale": 1.04,
+          "expression": "shock",
+          "look": "center",
+          "sweat": true
+        }
+      ]
+    }
+  ]
+}

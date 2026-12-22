@@ -1,0 +1,192 @@
+{
+  "slug": "v47_asansor_kat3_b2",
+  "series_tag": "BÖLÜM 2 / 2",
+  "title": "Gece 01:00'de Asansörü Çağıran Gölgenin Kim Olduğu Ortaya Çıktı! (Bölüm 2 Final)",
+  "mp4_name": "AKILALMAZ_v47_Asansor_Kat3_Bolum2.mp4",
+  "tts_provider": "gemini",
+  "gemini_voice": "tr-tr-storyteller-1",
+  "gemini_style": "warm, lively Istanbul Turkish storyteller, brisk YouTube Shorts pacing, amused and heartwarming finale",
+  "stability": 0.48,
+  "mood": "mystery_comedy",
+  "music_seed": 47,
+  "tail_pad": 1.1,
+  "youtube_title": "Boş 3. Katta Asansörü Her Gece Çağıran Meğer Oymuş! 🐱😂 (Bölüm 2) #shorts",
+  "youtube_desc": "Dünkü bölümde Kerem ve Seda, gece 01:00'de boş 3. katta açılan asansörden fırlayan küçük gölgeyi görmüştü! Feneri tuttuklarında tüm apartmanı kahkahaya boğan gerçek ortaya çıktı!\n\nYarın yepyeni 2 bölümlük gizem başlıyor!\n\n#Shorts #hikaye #komedi #kedi #animasyon",
+  "ig_caption": "Dünkü 1. bölümü gönderdiğin arkadaşına finali de gönder 😂👇\n\nGece 01:00'de iki yıldır boş olan 3. katta asansör düğmesine basıp kapıyı açtıran gizemli misafir meğer apartmanın turuncu tekir kedisiymiş! Kalorifer borusunun sıcaklığını keşfedince kendine özel gece servisi kurmuş.\n\n#hikaye #komedi #animasyon #kedi",
+  "cover_title": "ASANSÖRÜ ÇAĞIRAN DEV SÜRPRİZ!",
+  "flow_prompt": "Warm retro 2D Turkish storybook cartoon illustration in 9:16 vertical, thick dark-brown outlines, cheeky orange tabby cat reaching up to press an elevator button while a laughing young Turkish couple in pajamas and a chuckling elderly janitor watch in delight. Clean upper 35%, zero text.",
+  "script_v4": "Dün Kerem ve Seda, gece sıfır birde boş üçüncü katta açılan asansörden fırlayan küçük gölgeyi görmüştü! Kerem feneri koridora tuttuğu an <short pause> ikisi de kahkahaya boğuldu! Karşılarında arka ayakları üstüne kalkmış, patisiyle asansör düğmesine basan apartmanın tombul turuncu kedisi duruyordu! Meğer kapıcı Cemal Amca her gece sıfır birde kazan dairesini kontrol ederken kedi de sıcak kalorifer borusunun yanına çıkmak için asansöre binmeyi öğrenmiş! Cemal Amca gülerek ekledi: “Adı Asansör Paşa, üçüncü kat sıcak diye hep orada iner!” Şüphe skalası sıfıra indi, kediye hemen mama kondu! Yeni iki bölümlük gizem yarın başlıyor!",
+  "characters": [
+    {
+      "id": "kerem",
+      "name": "Kerem",
+      "skin": "#e8bc9a",
+      "hairStyle": "short",
+      "hairColor": "#3b2314",
+      "outfitColor": "#6a7b63",
+      "outfitAccent": "#e8d8b0",
+      "outfitPattern": "stripes",
+      "collarColor": "#f4ebd4",
+      "beard": true
+    },
+    {
+      "id": "seda",
+      "name": "Seda",
+      "skin": "#f2cab0",
+      "hairStyle": "bun",
+      "hairColor": "#4a2a18",
+      "outfitColor": "#c96e59",
+      "outfitAccent": "#f4d7a1",
+      "outfitPattern": "polka",
+      "collarColor": "#f4ebd4",
+      "glasses": true
+    },
+    {
+      "id": "cemal",
+      "name": "Cemal Amca",
+      "skin": "#e5b896",
+      "hairStyle": "bald",
+      "hairColor": "#9a9087",
+      "outfitColor": "#e3d6b4",
+      "outfitAccent": "#7a5b3e",
+      "outfitPattern": "vest",
+      "collarColor": "#f4ebd4",
+      "mustache": true
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "note": "Recap: Boş 3. katta açılan kapı",
+      "backdrop": "apartman",
+      "camZoomA": 1.0,
+      "camZoomB": 1.06,
+      "actors": [
+        {
+          "id": "kerem",
+          "x": 310,
+          "y": 1190,
+          "scale": 1.04,
+          "expression": "shock",
+          "look": "right",
+          "talking": true
+        },
+        {
+          "id": "seda",
+          "x": 770,
+          "y": 1190,
+          "scale": 1.03,
+          "expression": "shock",
+          "look": "left"
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "note": "Reveal: Tombul turuncu kedi!",
+      "anchor": "Karşılarında arka ayakları",
+      "fallback_frac": 0.24,
+      "backdrop": "koridor",
+      "camZoomA": 1.0,
+      "camZoomB": 1.07,
+      "flash": true,
+      "thought": {
+        "x": 540,
+        "y": 490,
+        "text": "ASANSÖR PAŞA!",
+        "emoji": "🐱"
+      },
+      "actors": [
+        {
+          "id": "kerem",
+          "x": 300,
+          "y": 1190,
+          "scale": 1.05,
+          "expression": "happy",
+          "look": "right",
+          "talking": true
+        },
+        {
+          "id": "seda",
+          "x": 780,
+          "y": 1190,
+          "scale": 1.04,
+          "expression": "happy",
+          "look": "left"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "note": "Cemal Amca açıklıyor",
+      "anchor": "Meğer kapıcı Cemal",
+      "fallback_frac": 0.48,
+      "backdrop": "mutfak",
+      "camZoomA": 1.0,
+      "camZoomB": 1.05,
+      "flash": true,
+      "gauge": {
+        "label": "ŞÜPHE SKALASI",
+        "from": 0.92,
+        "to": 0.05,
+        "x": 540,
+        "y": 265,
+        "scale": 0.98
+      },
+      "actors": [
+        {
+          "id": "cemal",
+          "x": 300,
+          "y": 1095,
+          "scale": 1.05,
+          "expression": "happy",
+          "look": "right",
+          "talking": true,
+          "prop": "tea"
+        },
+        {
+          "id": "seda",
+          "x": 780,
+          "y": 1095,
+          "scale": 1.04,
+          "expression": "happy",
+          "look": "left"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "note": "Yarın yeni gizem!",
+      "anchor": "Yeni iki bölümlük",
+      "fallback_frac": 0.8,
+      "backdrop": "apartman",
+      "camZoomA": 1.0,
+      "camZoomB": 1.07,
+      "flash": true,
+      "phonePopup": {
+        "header": "YENİ GİZEM YARIN",
+        "message": "Balkondan Düşen\nŞifreli Mandal\nBölüm 1 / 2",
+        "sub": "Sakın kaçırma!",
+        "accent": "#2d6a6a"
+      },
+      "actors": [
+        {
+          "id": "kerem",
+          "x": 220,
+          "y": 1170,
+          "scale": 0.92,
+          "expression": "happy",
+          "look": "right"
+        },
+        {
+          "id": "cemal",
+          "x": 860,
+          "y": 1170,
+          "scale": 0.92,
+          "expression": "happy",
+          "look": "left"
+        }
+      ]
+    }
+  ]
+}

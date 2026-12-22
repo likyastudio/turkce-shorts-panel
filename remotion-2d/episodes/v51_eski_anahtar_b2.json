@@ -1,0 +1,189 @@
+{
+  "slug": "v51_eski_anahtar_b2",
+  "series_tag": "BÖLÜM 2 / 2",
+  "title": "37 Yıllık Teneke Kutudan Çıkan Zaman Kapsülü Herkesi Ağlattı! (Bölüm 2 Final)",
+  "mp4_name": "AKILALMAZ_v51_Eski_Anahtar_1989_Bolum2.mp4",
+  "tts_provider": "gemini",
+  "gemini_voice": "tr-tr-storyteller-1",
+  "gemini_style": "warm, heartfelt nostalgic Istanbul Turkish storyteller, brisk YouTube Shorts pacing, deeply touching finale",
+  "stability": 0.48,
+  "mood": "mystery_comedy",
+  "music_seed": 51,
+  "tail_pad": 1.1,
+  "youtube_title": "1989'dan Kalma Teneke Kutuyu Açtılar — İçinden Çıkan Kaset Herkesi Ağlattı! 📼🥹 (Bölüm 2) #shorts",
+  "youtube_desc": "Dünkü bölümde Emre ve Defne, 1989 tarihli anahtarla bodrumdaki numarasız kapıyı açıp tozlu bir teneke kutu bulmuştu! Kapağı açtıklarında dedelerinin 37 yıl önce onlar için hazırladığı zaman kapsülü ortaya çıktı!\n\nBöyle 2 bölümlük hikâyelerin devamı için takip etmeyi unutma!\n\n#Shorts #hikaye #nostalji #duygusal #animasyon",
+  "ig_caption": "Dedesini ya da babaannesini çok özleyen o arkadaşına gönder 🥹👇\n\nEmre ve Defne 1989'dan kalma teneke kutuyu açtığında içinden altın değil; dedelerinin sesini kaydettiği bir teyp kaseti, eski fotoğraflar ve 'Torunlarım bu evi yenilerken açsın' yazan bir not çıktı!\n\n#hikaye #nostalji #duygusal #animasyon",
+  "cover_title": "37 YILLIK ZAMAN KAPSÜLÜ!",
+  "flow_prompt": "Warm retro 2D Turkish storybook cartoon illustration in 9:16 vertical, thick dark-brown outlines, excited young Turkish man and his sister opening a dusty vintage tin box glowing with sepia photos, cassette tapes, and a pocket watch while their smiling gray-haired grandfather beams in the doorway. Clean upper 35%, zero text.",
+  "script_v4": "Dün Emre ve Defne, seksen dokuz tarihli anahtarla bodrumdaki numarasız kapıyı açıp tozlu bir teneke kutu bulmuştu! Kapağı kaldırdıklarında altın değil; <short pause> eski aile fotoğrafları, bir cep saati ve üstünde “Torunlarıma” yazan bir teyp kaseti çıktı! Tam o an kapıda dedeleri gülümseyerek belirdi: “O anahtarı otuz yedi yıl önce dolabın arkasına ben sakladım! Bir gün bu mutfağı yenilerken bulun diye!” Kaseti taktıklarında dedelerinin gençlik sesi odayı doldurdu: “İyi ki varsınız çocuklar!” İki kardeş dedelerine sarıldı, gözler doldu! Yeni iki bölümlük gizem yarın başlıyor!",
+  "characters": [
+    {
+      "id": "emre",
+      "name": "Emre",
+      "skin": "#e8bc9a",
+      "hairStyle": "short",
+      "hairColor": "#3b2314",
+      "outfitColor": "#c9973b",
+      "outfitAccent": "#f4ebd4",
+      "outfitPattern": "stripes",
+      "collarColor": "#f4ebd4"
+    },
+    {
+      "id": "defne",
+      "name": "Defne",
+      "skin": "#f2cab0",
+      "hairStyle": "bob",
+      "hairColor": "#4a2a18",
+      "outfitColor": "#b85642",
+      "outfitAccent": "#f2d492",
+      "outfitPattern": "plaid",
+      "collarColor": "#f4ebd4"
+    },
+    {
+      "id": "dede",
+      "name": "Dede",
+      "skin": "#e5b896",
+      "hairStyle": "bald",
+      "hairColor": "#b8b0a6",
+      "outfitColor": "#e3d6b4",
+      "outfitAccent": "#7a5b3e",
+      "outfitPattern": "vest",
+      "collarColor": "#f4ebd4",
+      "mustache": true
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "note": "Teneke kutu açılıyor!",
+      "backdrop": "koridor",
+      "camZoomA": 1.0,
+      "camZoomB": 1.06,
+      "actors": [
+        {
+          "id": "emre",
+          "x": 310,
+          "y": 1190,
+          "scale": 1.05,
+          "expression": "shock",
+          "look": "right",
+          "talking": true
+        },
+        {
+          "id": "defne",
+          "x": 770,
+          "y": 1190,
+          "scale": 1.04,
+          "expression": "shock",
+          "look": "left"
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "note": "Kaset ve fotoğraflar!",
+      "anchor": "eski aile fotoğrafları",
+      "fallback_frac": 0.24,
+      "backdrop": "salon",
+      "camZoomA": 1.0,
+      "camZoomB": 1.06,
+      "flash": true,
+      "thought": {
+        "x": 540,
+        "y": 490,
+        "text": "1989 KASETİ!",
+        "emoji": "📼"
+      },
+      "actors": [
+        {
+          "id": "emre",
+          "x": 310,
+          "y": 1110,
+          "scale": 1.05,
+          "expression": "happy",
+          "look": "right",
+          "prop": "note"
+        },
+        {
+          "id": "defne",
+          "x": 770,
+          "y": 1110,
+          "scale": 1.04,
+          "expression": "happy",
+          "look": "left"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "note": "Dede kapıda gülümsüyor!",
+      "anchor": "Tam o an kapıda",
+      "fallback_frac": 0.48,
+      "backdrop": "salon",
+      "camZoomA": 1.0,
+      "camZoomB": 1.05,
+      "flash": true,
+      "gauge": {
+        "label": "DUYGU SKALASI",
+        "from": 0.3,
+        "to": 1.0,
+        "x": 540,
+        "y": 265,
+        "scale": 0.98
+      },
+      "actors": [
+        {
+          "id": "dede",
+          "x": 300,
+          "y": 1110,
+          "scale": 1.05,
+          "expression": "happy",
+          "look": "right",
+          "talking": true
+        },
+        {
+          "id": "defne",
+          "x": 780,
+          "y": 1110,
+          "scale": 1.05,
+          "expression": "happy",
+          "look": "left"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "note": "Kaset çalıyor ve sarılma!",
+      "anchor": "Kaseti taktıklarında",
+      "fallback_frac": 0.74,
+      "backdrop": "mutfak",
+      "camZoomA": 1.0,
+      "camZoomB": 1.07,
+      "flash": true,
+      "phonePopup": {
+        "header": "1989 ZAMAN KAPSÜLÜ",
+        "message": "“İyi ki varsınız\nçocuklar!”\n— Dede (1989)",
+        "sub": "37 Yıllık Hatıra",
+        "accent": "#2d6a6a"
+      },
+      "actors": [
+        {
+          "id": "emre",
+          "x": 220,
+          "y": 1105,
+          "scale": 0.93,
+          "expression": "happy",
+          "look": "right"
+        },
+        {
+          "id": "dede",
+          "x": 860,
+          "y": 1105,
+          "scale": 0.93,
+          "expression": "happy",
+          "look": "left"
+        }
+      ]
+    }
+  ]
+}

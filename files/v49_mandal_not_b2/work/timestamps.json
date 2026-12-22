@@ -1,0 +1,394 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "tr-tr-tutor-1",
+  "duration": 35.904,
+  "language": "tr",
+  "words": [
+    {
+      "word": "Dün",
+      "start": 0.0,
+      "end": 0.26
+    },
+    {
+      "word": "Aysel",
+      "start": 0.26,
+      "end": 0.72
+    },
+    {
+      "word": "Hanım,",
+      "start": 0.72,
+      "end": 0.92
+    },
+    {
+      "word": "beşinci",
+      "start": 1.1,
+      "end": 1.58
+    },
+    {
+      "word": "mandaldaki",
+      "start": 1.58,
+      "end": 2.18
+    },
+    {
+      "word": "“Kapıyı",
+      "start": 2.18,
+      "end": 2.58
+    },
+    {
+      "word": "aç!”",
+      "start": 2.58,
+      "end": 2.9
+    },
+    {
+      "word": "notunu",
+      "start": 2.9,
+      "end": 3.24
+    },
+    {
+      "word": "okuyup",
+      "start": 3.24,
+      "end": 3.58
+    },
+    {
+      "word": "heyecanla",
+      "start": 3.58,
+      "end": 4.16
+    },
+    {
+      "word": "kapıya",
+      "start": 4.16,
+      "end": 4.5
+    },
+    {
+      "word": "yürümüştü!",
+      "start": 4.5,
+      "end": 4.96
+    },
+    {
+      "word": "Kapıyı",
+      "start": 5.3,
+      "end": 5.68
+    },
+    {
+      "word": "açtığında",
+      "start": 5.68,
+      "end": 6.12
+    },
+    {
+      "word": "karşısında",
+      "start": 6.12,
+      "end": 6.74
+    },
+    {
+      "word": "elinde",
+      "start": 6.74,
+      "end": 7.12
+    },
+    {
+      "word": "dumanı",
+      "start": 7.12,
+      "end": 7.54
+    },
+    {
+      "word": "tüten",
+      "start": 7.54,
+      "end": 7.84
+    },
+    {
+      "word": "susamlı",
+      "start": 7.84,
+      "end": 8.36
+    },
+    {
+      "word": "simitlerle",
+      "start": 8.36,
+      "end": 9.0
+    },
+    {
+      "word": "üst",
+      "start": 9.0,
+      "end": 9.32
+    },
+    {
+      "word": "komşusu",
+      "start": 9.32,
+      "end": 9.78
+    },
+    {
+      "word": "üniversiteli",
+      "start": 9.78,
+      "end": 10.46
+    },
+    {
+      "word": "Arda",
+      "start": 10.46,
+      "end": 10.72
+    },
+    {
+      "word": "duruyordu!",
+      "start": 10.72,
+      "end": 11.1
+    },
+    {
+      "word": "Arda",
+      "start": 11.62,
+      "end": 11.9
+    },
+    {
+      "word": "utanarak",
+      "start": 11.9,
+      "end": 12.36
+    },
+    {
+      "word": "gülümsedi:",
+      "start": 12.36,
+      "end": 12.94
+    },
+    {
+      "word": "“Hocam,",
+      "start": 13.5,
+      "end": 13.86
+    },
+    {
+      "word": "ilk",
+      "start": 13.86,
+      "end": 14.06
+    },
+    {
+      "word": "gün",
+      "start": 14.06,
+      "end": 14.24
+    },
+    {
+      "word": "sizden",
+      "start": 14.24,
+      "end": 14.54
+    },
+    {
+      "word": "mandal",
+      "start": 14.54,
+      "end": 14.9
+    },
+    {
+      "word": "istemeye",
+      "start": 14.9,
+      "end": 15.34
+    },
+    {
+      "word": "çekindim;",
+      "start": 15.34,
+      "end": 15.74
+    },
+    {
+      "word": "eski",
+      "start": 16.18,
+      "end": 16.46
+    },
+    {
+      "word": "öğrenciniz",
+      "start": 16.46,
+      "end": 16.9
+    },
+    {
+      "word": "annem",
+      "start": 16.9,
+      "end": 17.34
+    },
+    {
+      "word": "de",
+      "start": 17.34,
+      "end": 17.44
+    },
+    {
+      "word": "‘Aysel",
+      "start": 17.44,
+      "end": 18.08
+    },
+    {
+      "word": "Hoca",
+      "start": 18.08,
+      "end": 18.22
+    },
+    {
+      "word": "bulmacaları",
+      "start": 18.22,
+      "end": 18.8
+    },
+    {
+      "word": "çok",
+      "start": 18.8,
+      "end": 19.08
+    },
+    {
+      "word": "sever’",
+      "start": 19.08,
+      "end": 19.49
+    },
+    {
+      "word": "deyince",
+      "start": 19.49,
+      "end": 19.9
+    },
+    {
+      "word": "kahvaltı",
+      "start": 19.9,
+      "end": 20.64
+    },
+    {
+      "word": "davetini",
+      "start": 20.64,
+      "end": 21.08
+    },
+    {
+      "word": "şifreye",
+      "start": 21.08,
+      "end": 21.58
+    },
+    {
+      "word": "çevirdim!”",
+      "start": 21.58,
+      "end": 21.94
+    },
+    {
+      "word": "Aysel",
+      "start": 22.5,
+      "end": 22.92
+    },
+    {
+      "word": "Hanım'ın",
+      "start": 22.92,
+      "end": 23.22
+    },
+    {
+      "word": "gözleri",
+      "start": 23.22,
+      "end": 23.7
+    },
+    {
+      "word": "doldu:",
+      "start": 23.7,
+      "end": 23.98
+    },
+    {
+      "word": "“Sıcak,",
+      "start": 24.6,
+      "end": 25.02
+    },
+    {
+      "word": "susam,",
+      "start": 25.22,
+      "end": 25.62
+    },
+    {
+      "word": "çay,",
+      "start": 26.06,
+      "end": 26.3
+    },
+    {
+      "word": "saat",
+      "start": 26.56,
+      "end": 26.7
+    },
+    {
+      "word": "dokuz!",
+      "start": 26.7,
+      "end": 27.16
+    },
+    {
+      "word": "Demek",
+      "start": 27.16,
+      "end": 28.08
+    },
+    {
+      "word": "o",
+      "start": 28.08,
+      "end": 28.32
+    },
+    {
+      "word": "yüzden!”",
+      "start": 28.32,
+      "end": 28.56
+    },
+    {
+      "word": "O",
+      "start": 33.44,
+      "end": 33.582
+    },
+    {
+      "word": "sabah",
+      "start": 33.582,
+      "end": 33.725
+    },
+    {
+      "word": "çaydanlık",
+      "start": 33.725,
+      "end": 33.867
+    },
+    {
+      "word": "hiç",
+      "start": 33.867,
+      "end": 34.01
+    },
+    {
+      "word": "soğumadı,",
+      "start": 34.01,
+      "end": 34.152
+    },
+    {
+      "word": "apartmanda",
+      "start": 34.152,
+      "end": 34.295
+    },
+    {
+      "word": "yepyeni",
+      "start": 34.295,
+      "end": 34.438
+    },
+    {
+      "word": "bir",
+      "start": 34.438,
+      "end": 34.58
+    },
+    {
+      "word": "dostluk",
+      "start": 34.58,
+      "end": 34.722
+    },
+    {
+      "word": "başladı!",
+      "start": 34.722,
+      "end": 34.865
+    },
+    {
+      "word": "Yeni",
+      "start": 34.865,
+      "end": 35.007
+    },
+    {
+      "word": "iki",
+      "start": 35.008,
+      "end": 35.15
+    },
+    {
+      "word": "bölümlük",
+      "start": 35.15,
+      "end": 35.292
+    },
+    {
+      "word": "gizem",
+      "start": 35.292,
+      "end": 35.435
+    },
+    {
+      "word": "yarın",
+      "start": 35.435,
+      "end": 35.578
+    },
+    {
+      "word": "başlıyor!",
+      "start": 35.578,
+      "end": 35.72
+    }
+  ]
+}

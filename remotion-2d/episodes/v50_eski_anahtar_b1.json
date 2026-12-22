@@ -1,0 +1,209 @@
+{
+  "slug": "v50_eski_anahtar_b1",
+  "series_tag": "BÖLÜM 1 / 2",
+  "title": "Mutfak Tadilatında Çıkan 1989 Tarihli Anahtar ve Numarasız Kömürlük Kapısı! (Bölüm 1)",
+  "mp4_name": "AKILALMAZ_v50_Eski_Anahtar_1989_Bolum1.mp4",
+  "tts_provider": "gemini",
+  "gemini_voice": "tr-tr-storyteller-1",
+  "gemini_style": "warm, intriguing Istanbul Turkish storyteller, brisk YouTube Shorts pacing, nostalgic mystery",
+  "stability": 0.48,
+  "mood": "mystery_comedy",
+  "music_seed": 50,
+  "tail_pad": 1.1,
+  "youtube_title": "Mutfak Dolabının Arkasından 1989 Tarihli Kırmızı Kurdeleli Anahtar Çıktı! 🗝️👀 (Bölüm 1) #shorts",
+  "youtube_desc": "Eski evlerinin mutfağını yenileyen Emre ve kardeşi Defne, alt dolabın arkasında kırmızı kurdeleli 1989 tarihli bir pirinç anahtar buldu! Üstünde tek bir kelime kazılıydı: 'KÖMÜRLÜK'. Bodruma indiklerinde numarasız eski bir kapıya uydu...\n\nDevamı yarın Bölüm 2'de!\n\n#Shorts #gizem #hikaye #nostalji #animasyon",
+  "ig_caption": "Eski evlerde gizli hazine aramayı seven o arkadaşına gönder 👇\n\nEmre ve Defne mutfak dolabının arkasında kırmızı kurdeleli, 1989 tarihli bir pirinç anahtar buldu! Bodrumdaki numarasız kapıya tam uyunca nefeslerini tutup içeri girdiler. İçeriden ne çıktı? Final yarın Bölüm 2'de!\n\n#gizem #hikaye #animasyon #nostalji",
+  "cover_title": "1989 TARİHLİ GİZEMLİ ANAHTAR!",
+  "flow_prompt": "Warm retro 2D Turkish storybook cartoon illustration in 9:16 vertical, thick dark-brown outlines, young Turkish man in striped sweater and his sister kneeling by an open kitchen cabinet holding a glowing vintage brass key tied with red ribbon. Clean upper 35%, zero text.",
+  "script_v4": "Mutfak dolabını sökerken arkasından kırmızı kurdeleli, bin dokuz yüz seksen dokuz tarihli bir anahtar çıksa ne yapardın? Emre ve kardeşi Defne, dedelerinin eski evinde tam bunu yaşadı! Pirinç anahtarın sapına incecik harflerle “Kömürlük” kazınmıştı. İki kardeş dedelerine haber vermeden feneri alıp bodrum kata indi! <short pause> En dip köşede, otuz yedi yıldır kimsenin açmadığı numarasız ahşap bir kapı vardı. Emre anahtarı kilide soktu, tık diye döndü! Kapı gıcırdayarak açıldığında içeride tozlu bir teneke bisküvi kutusu parlıyordu! O kutudan çıkan büyük sürpriz yarın ikinci bölümde!",
+  "characters": [
+    {
+      "id": "emre",
+      "name": "Emre",
+      "skin": "#e8bc9a",
+      "hairStyle": "short",
+      "hairColor": "#3b2314",
+      "outfitColor": "#c9973b",
+      "outfitAccent": "#f4ebd4",
+      "outfitPattern": "stripes",
+      "collarColor": "#f4ebd4"
+    },
+    {
+      "id": "defne",
+      "name": "Defne",
+      "skin": "#f2cab0",
+      "hairStyle": "bob",
+      "hairColor": "#4a2a18",
+      "outfitColor": "#b85642",
+      "outfitAccent": "#f2d492",
+      "outfitPattern": "plaid",
+      "collarColor": "#f4ebd4"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "note": "Hook: Mutfakta bulunan 1989 anahtarı",
+      "backdrop": "mutfak",
+      "camZoomA": 1.0,
+      "camZoomB": 1.07,
+      "actors": [
+        {
+          "id": "emre",
+          "x": 310,
+          "y": 1095,
+          "scale": 1.05,
+          "expression": "shock",
+          "look": "right",
+          "talking": true,
+          "prop": "key"
+        },
+        {
+          "id": "defne",
+          "x": 770,
+          "y": 1095,
+          "scale": 1.04,
+          "expression": "shock",
+          "look": "left"
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "note": "Anahtarın üstündeki yazı",
+      "anchor": "Pirinç anahtarın sapına",
+      "fallback_frac": 0.25,
+      "backdrop": "mutfak",
+      "camZoomA": 1.0,
+      "camZoomB": 1.05,
+      "flash": true,
+      "phonePopup": {
+        "header": "1989 ANAHTARI",
+        "message": "Kırmızı Kurdeleli\nPirinç Anahtar:\n“KÖMÜRLÜK”",
+        "sub": "37 Yıldır Saklı!",
+        "accent": "#b84f3d"
+      },
+      "actors": [
+        {
+          "id": "emre",
+          "x": 220,
+          "y": 1105,
+          "scale": 0.94,
+          "expression": "suspicious",
+          "look": "right",
+          "prop": "key"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "note": "Bodrumda numarasız kapı",
+      "anchor": "İki kardeş dedelerine",
+      "fallback_frac": 0.48,
+      "backdrop": "koridor",
+      "camZoomA": 1.0,
+      "camZoomB": 1.07,
+      "flash": true,
+      "gauge": {
+        "label": "HEYECAN SKALASI",
+        "from": 0.3,
+        "to": 0.97,
+        "x": 540,
+        "y": 265,
+        "scale": 0.98
+      },
+      "actors": [
+        {
+          "id": "emre",
+          "x": 310,
+          "y": 1190,
+          "scale": 1.05,
+          "expression": "suspicious",
+          "look": "right",
+          "prop": "key",
+          "sweat": true
+        },
+        {
+          "id": "defne",
+          "x": 770,
+          "y": 1190,
+          "scale": 1.04,
+          "expression": "shock",
+          "look": "right",
+          "prop": "magnifying",
+          "sweat": true
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "note": "Kapı açılıyor: Teneke kutu!",
+      "anchor": "Emre anahtarı kilide",
+      "fallback_frac": 0.7,
+      "backdrop": "apartman",
+      "camZoomA": 1.02,
+      "camZoomB": 1.08,
+      "flash": true,
+      "thought": {
+        "x": 540,
+        "y": 490,
+        "text": "TENEKE KUTU!",
+        "emoji": "📦"
+      },
+      "actors": [
+        {
+          "id": "emre",
+          "x": 310,
+          "y": 1190,
+          "scale": 1.05,
+          "expression": "shock",
+          "look": "right",
+          "talking": true
+        },
+        {
+          "id": "defne",
+          "x": 770,
+          "y": 1190,
+          "scale": 1.04,
+          "expression": "shock",
+          "look": "left"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "note": "Cliffhanger — Bölüm 2 yarın!",
+      "anchor": "O kutudan çıkan",
+      "fallback_frac": 0.86,
+      "backdrop": "apartman",
+      "camZoomA": 1.0,
+      "camZoomB": 1.09,
+      "flash": true,
+      "cliffhanger": {
+        "top": "DEVAMI YARIN · BÖLÜM 2",
+        "main": "KUTUDAN NE ÇIKTI?!",
+        "sub": "37 yıllık zaman kapsülü yarın!"
+      },
+      "actors": [
+        {
+          "id": "emre",
+          "x": 320,
+          "y": 1190,
+          "scale": 1.04,
+          "expression": "shock",
+          "look": "center",
+          "sweat": true
+        },
+        {
+          "id": "defne",
+          "x": 760,
+          "y": 1190,
+          "scale": 1.03,
+          "expression": "shock",
+          "look": "center",
+          "sweat": true
+        }
+      ]
+    }
+  ]
+}

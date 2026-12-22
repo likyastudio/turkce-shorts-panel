@@ -1,0 +1,479 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "tr-tr-storyteller-1",
+  "duration": 41.016,
+  "language": "tr",
+  "words": [
+    {
+      "word": "Her",
+      "start": 0.0,
+      "end": 0.22
+    },
+    {
+      "word": "gece",
+      "start": 0.22,
+      "end": 0.44
+    },
+    {
+      "word": "tam",
+      "start": 0.44,
+      "end": 0.8
+    },
+    {
+      "word": "sıfır",
+      "start": 0.8,
+      "end": 1.23
+    },
+    {
+      "word": "birde",
+      "start": 1.23,
+      "end": 1.66
+    },
+    {
+      "word": "asansör",
+      "start": 1.66,
+      "end": 2.28
+    },
+    {
+      "word": "boş",
+      "start": 2.28,
+      "end": 2.62
+    },
+    {
+      "word": "bir",
+      "start": 2.62,
+      "end": 2.86
+    },
+    {
+      "word": "katta",
+      "start": 2.86,
+      "end": 3.2
+    },
+    {
+      "word": "durup",
+      "start": 3.2,
+      "end": 3.44
+    },
+    {
+      "word": "kapıyı",
+      "start": 3.44,
+      "end": 3.78
+    },
+    {
+      "word": "açsa",
+      "start": 3.78,
+      "end": 4.24
+    },
+    {
+      "word": "ne",
+      "start": 4.24,
+      "end": 4.6
+    },
+    {
+      "word": "yapardın?",
+      "start": 4.6,
+      "end": 5.04
+    },
+    {
+      "word": "Yeni",
+      "start": 5.72,
+      "end": 5.96
+    },
+    {
+      "word": "taşınan",
+      "start": 5.96,
+      "end": 6.36
+    },
+    {
+      "word": "Kerem",
+      "start": 6.36,
+      "end": 6.62
+    },
+    {
+      "word": "ve",
+      "start": 6.62,
+      "end": 6.82
+    },
+    {
+      "word": "Seda,",
+      "start": 6.82,
+      "end": 7.04
+    },
+    {
+      "word": "üç",
+      "start": 7.04,
+      "end": 7.56
+    },
+    {
+      "word": "gece",
+      "start": 7.56,
+      "end": 7.74
+    },
+    {
+      "word": "üst",
+      "start": 7.74,
+      "end": 8.1
+    },
+    {
+      "word": "üste",
+      "start": 8.1,
+      "end": 8.4
+    },
+    {
+      "word": "aynı",
+      "start": 8.4,
+      "end": 8.8
+    },
+    {
+      "word": "tıkırtıyla",
+      "start": 8.8,
+      "end": 9.32
+    },
+    {
+      "word": "uyandı!",
+      "start": 9.32,
+      "end": 9.78
+    },
+    {
+      "word": "Asansör",
+      "start": 10.16,
+      "end": 10.7
+    },
+    {
+      "word": "iki",
+      "start": 10.7,
+      "end": 10.98
+    },
+    {
+      "word": "yıldır",
+      "start": 10.98,
+      "end": 11.26
+    },
+    {
+      "word": "boş",
+      "start": 11.26,
+      "end": 11.52
+    },
+    {
+      "word": "olan",
+      "start": 11.52,
+      "end": 11.74
+    },
+    {
+      "word": "üçüncü",
+      "start": 11.74,
+      "end": 12.32
+    },
+    {
+      "word": "katta",
+      "start": 12.32,
+      "end": 12.66
+    },
+    {
+      "word": "duruyor,",
+      "start": 12.66,
+      "end": 12.96
+    },
+    {
+      "word": "kapısı",
+      "start": 13.32,
+      "end": 13.68
+    },
+    {
+      "word": "usulca",
+      "start": 13.68,
+      "end": 14.48
+    },
+    {
+      "word": "açılıyor",
+      "start": 14.48,
+      "end": 15.08
+    },
+    {
+      "word": "ama",
+      "start": 15.08,
+      "end": 15.46
+    },
+    {
+      "word": "içeriden",
+      "start": 15.46,
+      "end": 15.98
+    },
+    {
+      "word": "kimse",
+      "start": 15.98,
+      "end": 16.32
+    },
+    {
+      "word": "inmiyordu!",
+      "start": 16.32,
+      "end": 16.88
+    },
+    {
+      "word": "Sabah",
+      "start": 17.5,
+      "end": 17.8
+    },
+    {
+      "word": "kapıcı",
+      "start": 17.8,
+      "end": 18.16
+    },
+    {
+      "word": "Cemal",
+      "start": 18.16,
+      "end": 18.42
+    },
+    {
+      "word": "Amca",
+      "start": 18.42,
+      "end": 18.62
+    },
+    {
+      "word": "güldü:",
+      "start": 18.62,
+      "end": 18.98
+    },
+    {
+      "word": "“Evladım",
+      "start": 19.38,
+      "end": 19.76
+    },
+    {
+      "word": "o",
+      "start": 19.76,
+      "end": 20.02
+    },
+    {
+      "word": "katta",
+      "start": 20.02,
+      "end": 20.38
+    },
+    {
+      "word": "kedi",
+      "start": 20.38,
+      "end": 20.64
+    },
+    {
+      "word": "bile",
+      "start": 20.64,
+      "end": 20.84
+    },
+    {
+      "word": "yaşamıyor,",
+      "start": 20.84,
+      "end": 21.32
+    },
+    {
+      "word": "elektrik",
+      "start": 21.62,
+      "end": 21.96
+    },
+    {
+      "word": "tesisatı",
+      "start": 21.96,
+      "end": 22.62
+    },
+    {
+      "word": "sağlam!”",
+      "start": 22.62,
+      "end": 23.12
+    },
+    {
+      "word": "Kerem",
+      "start": 23.76,
+      "end": 24.1
+    },
+    {
+      "word": "ikna",
+      "start": 24.1,
+      "end": 24.34
+    },
+    {
+      "word": "olmadı!",
+      "start": 24.34,
+      "end": 24.72
+    },
+    {
+      "word": "Dördüncü",
+      "start": 24.72,
+      "end": 25.74
+    },
+    {
+      "word": "gece",
+      "start": 25.74,
+      "end": 25.9
+    },
+    {
+      "word": "saat",
+      "start": 25.9,
+      "end": 26.38
+    },
+    {
+      "word": "sıfır",
+      "start": 26.38,
+      "end": 26.68
+    },
+    {
+      "word": "sıfır",
+      "start": 26.68,
+      "end": 26.98
+    },
+    {
+      "word": "elli",
+      "start": 26.98,
+      "end": 27.28
+    },
+    {
+      "word": "dokuzda",
+      "start": 27.28,
+      "end": 27.58
+    },
+    {
+      "word": "feneri",
+      "start": 27.58,
+      "end": 27.94
+    },
+    {
+      "word": "alıp",
+      "start": 27.94,
+      "end": 28.18
+    },
+    {
+      "word": "kapı",
+      "start": 28.18,
+      "end": 28.62
+    },
+    {
+      "word": "aralığından",
+      "start": 28.62,
+      "end": 29.02
+    },
+    {
+      "word": "nöbete",
+      "start": 29.02,
+      "end": 29.4
+    },
+    {
+      "word": "yattılar.",
+      "start": 29.4,
+      "end": 29.84
+    },
+    {
+      "word": "Tam",
+      "start": 30.4,
+      "end": 30.58
+    },
+    {
+      "word": "sıfır",
+      "start": 30.58,
+      "end": 31.01
+    },
+    {
+      "word": "birde",
+      "start": 31.01,
+      "end": 31.44
+    },
+    {
+      "word": "asansör",
+      "start": 31.44,
+      "end": 32.16
+    },
+    {
+      "word": "yine",
+      "start": 32.16,
+      "end": 32.34
+    },
+    {
+      "word": "durdu!",
+      "start": 32.34,
+      "end": 32.82
+    },
+    {
+      "word": "Kapı",
+      "start": 33.32,
+      "end": 34.08
+    },
+    {
+      "word": "açıldı",
+      "start": 34.08,
+      "end": 34.38
+    },
+    {
+      "word": "ve",
+      "start": 34.38,
+      "end": 34.98
+    },
+    {
+      "word": "içeriden",
+      "start": 34.98,
+      "end": 35.42
+    },
+    {
+      "word": "karanlığa",
+      "start": 35.42,
+      "end": 35.94
+    },
+    {
+      "word": "küçük",
+      "start": 35.94,
+      "end": 36.2
+    },
+    {
+      "word": "bir",
+      "start": 36.2,
+      "end": 36.44
+    },
+    {
+      "word": "gölge",
+      "start": 36.44,
+      "end": 36.8
+    },
+    {
+      "word": "fırladı!",
+      "start": 36.8,
+      "end": 37.18
+    },
+    {
+      "word": "O",
+      "start": 38.06,
+      "end": 38.16
+    },
+    {
+      "word": "gölgenin",
+      "start": 38.16,
+      "end": 38.66
+    },
+    {
+      "word": "kim",
+      "start": 38.66,
+      "end": 38.88
+    },
+    {
+      "word": "olduğunu",
+      "start": 38.88,
+      "end": 39.28
+    },
+    {
+      "word": "yarın",
+      "start": 39.28,
+      "end": 39.88
+    },
+    {
+      "word": "ikinci",
+      "start": 39.88,
+      "end": 40.14
+    },
+    {
+      "word": "bölümde",
+      "start": 40.14,
+      "end": 40.5
+    },
+    {
+      "word": "göreceksin!",
+      "start": 40.5,
+      "end": 40.84
+    }
+  ]
+}

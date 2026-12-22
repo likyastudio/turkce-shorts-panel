@@ -1,0 +1,225 @@
+{
+  "slug": "v46_asansor_kat3_b1",
+  "series_tag": "BÖLÜM 1 / 2",
+  "title": "Gece 01:00'de Kimsenin Yaşamadığı 3. Katta Kendiliğinden Açılan Asansör! (Bölüm 1)",
+  "mp4_name": "AKILALMAZ_v46_Asansor_Kat3_Bolum1.mp4",
+  "tts_provider": "gemini",
+  "gemini_voice": "tr-tr-storyteller-1",
+  "gemini_style": "warm, lively Istanbul Turkish storyteller, brisk YouTube Shorts pacing, playful suspense",
+  "stability": 0.48,
+  "mood": "mystery_comedy",
+  "music_seed": 46,
+  "tail_pad": 1.1,
+  "youtube_title": "Asansör Her Gece 01:00'de Boş 3. Katta Durup Kapıyı Açıyordu! 🛗👀 (Bölüm 1) #shorts",
+  "youtube_desc": "Yeni taşınan Kerem ve Seda, her gece tam 01:00'de apartman asansörünün kimsenin yaşamadığı 3. katta durup kapısını açtığını fark etti! Yönetici 'Düğme sağlam, o kat iki yıldır boş' deyince ikili feneri alıp nöbete yattı...\n\nDevamı yarın Bölüm 2'de!\n\n#Shorts #gizem #hikaye #apartman #animasyon",
+  "ig_caption": "Apartmandaki en ufak sese anında kapı deliğine koşan o arkadaşına gönder 👇\n\nKerem ve Seda'nın apartmanında asansör her gece tam 01:00'de iki yıldır boş olan 3. katta durup kapısını açıyordu! Fenerle dışarı çıktıklarında gördükleri şey kanlarını dondurdu. Final yarın Bölüm 2'de!\n\n#gizem #hikaye #animasyon #apartman",
+  "cover_title": "BOŞ 3. KATTA DURAN ASANSÖR!",
+  "flow_prompt": "Warm retro 2D Turkish storybook cartoon illustration in 9:16 vertical, thick dark-brown outlines, vintage hallway with open wooden-and-brass elevator glowing softly while a startled young Turkish couple in pajamas peek out with a flashlight. Clean upper 35%, zero text.",
+  "script_v4": "Her gece tam sıfır birde asansör boş bir katta durup kapıyı açsa ne yapardın? Yeni taşınan Kerem ve Seda, üç gece üst üste aynı tıkırtıyla uyandı! Asansör iki yıldır boş olan üçüncü katta duruyor, <short pause> kapısı usulca açılıyor ama içeriden kimse inmiyordu! Sabah kapıcı Cemal Amca güldü: “Evladım o katta kedi bile yaşamıyor, elektrik tesisatı sağlam!” Kerem ikna olmadı! Dördüncü gece saat sıfır sıfır elli dokuzda feneri alıp kapı aralığından nöbete yattılar. Tam sıfır birde asansör yine durdu! <gasp> Kapı açıldı ve içeriden karanlığa küçük bir gölge fırladı! O gölgenin kim olduğunu yarın ikinci bölümde göreceksin!",
+  "characters": [
+    {
+      "id": "kerem",
+      "name": "Kerem",
+      "skin": "#e8bc9a",
+      "hairStyle": "short",
+      "hairColor": "#3b2314",
+      "outfitColor": "#6a7b63",
+      "outfitAccent": "#e8d8b0",
+      "outfitPattern": "stripes",
+      "collarColor": "#f4ebd4",
+      "beard": true
+    },
+    {
+      "id": "seda",
+      "name": "Seda",
+      "skin": "#f2cab0",
+      "hairStyle": "bun",
+      "hairColor": "#4a2a18",
+      "outfitColor": "#c96e59",
+      "outfitAccent": "#f4d7a1",
+      "outfitPattern": "polka",
+      "collarColor": "#f4ebd4",
+      "glasses": true
+    },
+    {
+      "id": "cemal",
+      "name": "Cemal Amca",
+      "skin": "#e5b896",
+      "hairStyle": "bald",
+      "hairColor": "#9a9087",
+      "outfitColor": "#e3d6b4",
+      "outfitAccent": "#7a5b3e",
+      "outfitPattern": "vest",
+      "collarColor": "#f4ebd4",
+      "mustache": true
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "note": "Hook: Gece 01:00 asansör",
+      "backdrop": "apartman",
+      "camZoomA": 1.0,
+      "camZoomB": 1.07,
+      "actors": [
+        {
+          "id": "kerem",
+          "x": 310,
+          "y": 1190,
+          "scale": 1.04,
+          "expression": "shock",
+          "look": "right",
+          "talking": true,
+          "sweat": true
+        },
+        {
+          "id": "seda",
+          "x": 770,
+          "y": 1190,
+          "scale": 1.03,
+          "expression": "shock",
+          "look": "left",
+          "sweat": true
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "note": "3. kat uyarısı",
+      "anchor": "Asansör iki yıldır",
+      "fallback_frac": 0.22,
+      "backdrop": "koridor",
+      "camZoomA": 1.0,
+      "camZoomB": 1.06,
+      "flash": true,
+      "phonePopup": {
+        "header": "3. KAT · BOŞ",
+        "message": "Saat 01:00\nAsansör kapısı\nkendiliğinden açıldı!",
+        "sub": "2 Yıldır Kimse Yaşamıyor",
+        "accent": "#c83e2b"
+      },
+      "actors": [
+        {
+          "id": "kerem",
+          "x": 210,
+          "y": 1170,
+          "scale": 0.94,
+          "expression": "shock",
+          "look": "right",
+          "sweat": true
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "note": "Kapıcı Cemal Amca ile sohbet",
+      "anchor": "Sabah kapıcı Cemal",
+      "fallback_frac": 0.42,
+      "backdrop": "mutfak",
+      "camZoomA": 1.0,
+      "camZoomB": 1.05,
+      "flash": true,
+      "gauge": {
+        "label": "ŞÜPHE SKALASI",
+        "from": 0.25,
+        "to": 0.94,
+        "x": 540,
+        "y": 265,
+        "scale": 0.98
+      },
+      "actors": [
+        {
+          "id": "kerem",
+          "x": 290,
+          "y": 1095,
+          "scale": 1.04,
+          "expression": "suspicious",
+          "look": "right",
+          "prop": "mug"
+        },
+        {
+          "id": "cemal",
+          "x": 790,
+          "y": 1095,
+          "scale": 1.04,
+          "expression": "smug",
+          "look": "left",
+          "talking": true,
+          "prop": "tea"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "note": "Saat 00:59 nöbet",
+      "anchor": "Dördüncü gece saat",
+      "fallback_frac": 0.64,
+      "backdrop": "koridor",
+      "camZoomA": 1.02,
+      "camZoomB": 1.08,
+      "flash": true,
+      "thought": {
+        "x": 540,
+        "y": 500,
+        "text": "SAAT 00:59!",
+        "emoji": "🔦"
+      },
+      "actors": [
+        {
+          "id": "kerem",
+          "x": 310,
+          "y": 1190,
+          "scale": 1.05,
+          "expression": "suspicious",
+          "look": "right",
+          "prop": "magnifying",
+          "sweat": true
+        },
+        {
+          "id": "seda",
+          "x": 770,
+          "y": 1190,
+          "scale": 1.03,
+          "expression": "shock",
+          "look": "right",
+          "sweat": true
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "note": "Cliffhanger — gölge fırladı!",
+      "anchor": "O gölgenin kim",
+      "fallback_frac": 0.84,
+      "backdrop": "apartman",
+      "camZoomA": 1.0,
+      "camZoomB": 1.09,
+      "flash": true,
+      "cliffhanger": {
+        "top": "DEVAMI YARIN · BÖLÜM 2",
+        "main": "ASANSÖRÜ KİM ÇAĞIRDI?!",
+        "sub": "Şoke eden sürpriz yarın!"
+      },
+      "actors": [
+        {
+          "id": "kerem",
+          "x": 320,
+          "y": 1190,
+          "scale": 1.04,
+          "expression": "shock",
+          "look": "center",
+          "sweat": true
+        },
+        {
+          "id": "seda",
+          "x": 760,
+          "y": 1190,
+          "scale": 1.03,
+          "expression": "shock",
+          "look": "center",
+          "sweat": true
+        }
+      ]
+    }
+  ]
+}

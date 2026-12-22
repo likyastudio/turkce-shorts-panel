@@ -1,0 +1,449 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "tr-tr-tutor-1",
+  "duration": 34.776,
+  "language": "tr",
+  "words": [
+    {
+      "word": "Üst",
+      "start": 0.0,
+      "end": 0.2
+    },
+    {
+      "word": "balkondan",
+      "start": 0.2,
+      "end": 0.84
+    },
+    {
+      "word": "her",
+      "start": 0.84,
+      "end": 1.2
+    },
+    {
+      "word": "sabah",
+      "start": 1.2,
+      "end": 1.62
+    },
+    {
+      "word": "tam",
+      "start": 1.78,
+      "end": 1.94
+    },
+    {
+      "word": "sekiz",
+      "start": 1.94,
+      "end": 2.253
+    },
+    {
+      "word": "on",
+      "start": 2.253,
+      "end": 2.567
+    },
+    {
+      "word": "beşte",
+      "start": 2.567,
+      "end": 2.88
+    },
+    {
+      "word": "önüne",
+      "start": 2.88,
+      "end": 3.26
+    },
+    {
+      "word": "notlu",
+      "start": 3.26,
+      "end": 3.6
+    },
+    {
+      "word": "bir",
+      "start": 3.6,
+      "end": 3.7
+    },
+    {
+      "word": "mandal",
+      "start": 3.7,
+      "end": 4.06
+    },
+    {
+      "word": "düşse",
+      "start": 4.06,
+      "end": 4.4
+    },
+    {
+      "word": "ne",
+      "start": 4.4,
+      "end": 4.52
+    },
+    {
+      "word": "düşünürdün?",
+      "start": 4.52,
+      "end": 5.04
+    },
+    {
+      "word": "Emekli",
+      "start": 5.82,
+      "end": 6.22
+    },
+    {
+      "word": "öğretmen",
+      "start": 6.22,
+      "end": 6.56
+    },
+    {
+      "word": "Aysel",
+      "start": 6.56,
+      "end": 6.98
+    },
+    {
+      "word": "Hanım,",
+      "start": 6.98,
+      "end": 7.14
+    },
+    {
+      "word": "dört",
+      "start": 7.14,
+      "end": 7.56
+    },
+    {
+      "word": "gün",
+      "start": 7.56,
+      "end": 7.76
+    },
+    {
+      "word": "üst",
+      "start": 7.76,
+      "end": 8.06
+    },
+    {
+      "word": "üste",
+      "start": 8.06,
+      "end": 8.34
+    },
+    {
+      "word": "aynı",
+      "start": 8.34,
+      "end": 8.74
+    },
+    {
+      "word": "garip",
+      "start": 8.74,
+      "end": 9.08
+    },
+    {
+      "word": "olayı",
+      "start": 9.08,
+      "end": 9.34
+    },
+    {
+      "word": "yaşadı!",
+      "start": 9.34,
+      "end": 9.7
+    },
+    {
+      "word": "İlk",
+      "start": 10.4,
+      "end": 10.6
+    },
+    {
+      "word": "günkü",
+      "start": 10.6,
+      "end": 10.84
+    },
+    {
+      "word": "mandalda",
+      "start": 10.84,
+      "end": 11.28
+    },
+    {
+      "word": "sadece",
+      "start": 11.28,
+      "end": 11.52
+    },
+    {
+      "word": "“Sıcak”,",
+      "start": 11.52,
+      "end": 12.26
+    },
+    {
+      "word": "ikinci",
+      "start": 12.68,
+      "end": 13.0
+    },
+    {
+      "word": "gün",
+      "start": 13.0,
+      "end": 13.18
+    },
+    {
+      "word": "“Susam”,",
+      "start": 13.18,
+      "end": 13.7
+    },
+    {
+      "word": "üçüncü",
+      "start": 13.98,
+      "end": 14.36
+    },
+    {
+      "word": "gün",
+      "start": 14.36,
+      "end": 14.48
+    },
+    {
+      "word": "“Çay”,",
+      "start": 14.48,
+      "end": 14.86
+    },
+    {
+      "word": "dördüncü",
+      "start": 15.28,
+      "end": 15.7
+    },
+    {
+      "word": "günse",
+      "start": 15.7,
+      "end": 15.98
+    },
+    {
+      "word": "“Dokuz”",
+      "start": 15.98,
+      "end": 16.34
+    },
+    {
+      "word": "yazıyordu!",
+      "start": 16.34,
+      "end": 16.76
+    },
+    {
+      "word": "Aysel",
+      "start": 17.4,
+      "end": 17.72
+    },
+    {
+      "word": "Hanım",
+      "start": 17.72,
+      "end": 17.88
+    },
+    {
+      "word": "gözlüğünü",
+      "start": 17.88,
+      "end": 18.36
+    },
+    {
+      "word": "düzeltip",
+      "start": 18.36,
+      "end": 18.72
+    },
+    {
+      "word": "dedektif",
+      "start": 18.82,
+      "end": 19.2
+    },
+    {
+      "word": "moduna",
+      "start": 19.2,
+      "end": 19.46
+    },
+    {
+      "word": "geçti:",
+      "start": 19.46,
+      "end": 19.84
+    },
+    {
+      "word": "“Üst",
+      "start": 20.26,
+      "end": 20.4
+    },
+    {
+      "word": "kata",
+      "start": 20.4,
+      "end": 20.58
+    },
+    {
+      "word": "yeni",
+      "start": 20.58,
+      "end": 20.76
+    },
+    {
+      "word": "taşınan",
+      "start": 20.76,
+      "end": 21.12
+    },
+    {
+      "word": "üniversiteli",
+      "start": 21.12,
+      "end": 21.64
+    },
+    {
+      "word": "çocuk",
+      "start": 21.64,
+      "end": 21.8
+    },
+    {
+      "word": "bana",
+      "start": 21.8,
+      "end": 22.16
+    },
+    {
+      "word": "şifre",
+      "start": 22.16,
+      "end": 22.52
+    },
+    {
+      "word": "mi",
+      "start": 22.52,
+      "end": 22.66
+    },
+    {
+      "word": "yolluyor?”",
+      "start": 22.66,
+      "end": 23.02
+    },
+    {
+      "word": "Beşinci",
+      "start": 23.72,
+      "end": 24.1
+    },
+    {
+      "word": "sabah",
+      "start": 24.1,
+      "end": 24.42
+    },
+    {
+      "word": "saat",
+      "start": 24.42,
+      "end": 24.68
+    },
+    {
+      "word": "sekiz",
+      "start": 24.68,
+      "end": 24.98
+    },
+    {
+      "word": "on",
+      "start": 24.98,
+      "end": 25.28
+    },
+    {
+      "word": "beşte",
+      "start": 25.28,
+      "end": 25.58
+    },
+    {
+      "word": "mandal",
+      "start": 25.58,
+      "end": 25.96
+    },
+    {
+      "word": "yine",
+      "start": 25.96,
+      "end": 26.14
+    },
+    {
+      "word": "düştü!",
+      "start": 26.14,
+      "end": 26.56
+    },
+    {
+      "word": "Bu",
+      "start": 26.92,
+      "end": 27.06
+    },
+    {
+      "word": "kez",
+      "start": 27.06,
+      "end": 27.24
+    },
+    {
+      "word": "notta",
+      "start": 27.24,
+      "end": 27.66
+    },
+    {
+      "word": "“Kapıyı",
+      "start": 27.66,
+      "end": 28.14
+    },
+    {
+      "word": "aç!”",
+      "start": 28.14,
+      "end": 28.38
+    },
+    {
+      "word": "yazıyordu!",
+      "start": 28.38,
+      "end": 28.8
+    },
+    {
+      "word": "Aysel",
+      "start": 28.8,
+      "end": 29.68
+    },
+    {
+      "word": "Hanım",
+      "start": 29.68,
+      "end": 29.82
+    },
+    {
+      "word": "heyecanla",
+      "start": 29.82,
+      "end": 30.36
+    },
+    {
+      "word": "kapıya",
+      "start": 30.36,
+      "end": 30.68
+    },
+    {
+      "word": "yürüdü",
+      "start": 30.68,
+      "end": 31.28
+    },
+    {
+      "word": "—",
+      "start": 31.28,
+      "end": 31.36
+    },
+    {
+      "word": "o",
+      "start": 31.28,
+      "end": 31.64
+    },
+    {
+      "word": "şifrenin",
+      "start": 31.64,
+      "end": 32.14
+    },
+    {
+      "word": "kalpleri",
+      "start": 32.14,
+      "end": 32.62
+    },
+    {
+      "word": "ısıtan",
+      "start": 32.62,
+      "end": 33.04
+    },
+    {
+      "word": "sırrı",
+      "start": 33.04,
+      "end": 33.54
+    },
+    {
+      "word": "yarın",
+      "start": 33.54,
+      "end": 33.96
+    },
+    {
+      "word": "ikinci",
+      "start": 33.96,
+      "end": 34.32
+    },
+    {
+      "word": "bölümde!",
+      "start": 34.32,
+      "end": 34.72
+    }
+  ]
+}

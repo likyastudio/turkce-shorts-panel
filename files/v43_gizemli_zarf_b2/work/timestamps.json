@@ -1,0 +1,939 @@
+{
+  "voice_id": "jdpQqF5lMnLWcXlPOnAU",
+  "model": "eleven_v4",
+  "duration": 55.872,
+  "words": [
+    {
+      "word": "Dün",
+      "start": 0.144,
+      "end": 0.32
+    },
+    {
+      "word": "saat",
+      "start": 0.4,
+      "end": 0.72
+    },
+    {
+      "word": "yirmide",
+      "start": 0.8,
+      "end": 1.2
+    },
+    {
+      "word": "Daire",
+      "start": 1.52,
+      "end": 1.76
+    },
+    {
+      "word": "Dört'ün",
+      "start": 1.84,
+      "end": 2.16
+    },
+    {
+      "word": "kapısında",
+      "start": 2.24,
+      "end": 2.72
+    },
+    {
+      "word": "eski",
+      "start": 2.88,
+      "end": 3.12
+    },
+    {
+      "word": "bir",
+      "start": 3.2,
+      "end": 3.2800000000000002
+    },
+    {
+      "word": "postacı",
+      "start": 3.36,
+      "end": 3.76
+    },
+    {
+      "word": "şapkasının",
+      "start": 3.8,
+      "end": 4.32
+    },
+    {
+      "word": "gölgesi",
+      "start": 4.4,
+      "end": 4.8
+    },
+    {
+      "word": "durmuştu!",
+      "start": 4.88,
+      "end": 5.36
+    },
+    {
+      "word": "Remzi",
+      "start": 5.952,
+      "end": 6.08
+    },
+    {
+      "word": "Amca",
+      "start": 6.16,
+      "end": 6.4
+    },
+    {
+      "word": "elinde",
+      "start": 6.48,
+      "end": 6.8
+    },
+    {
+      "word": "büyüteciyle",
+      "start": 6.84,
+      "end": 7.36
+    },
+    {
+      "word": "kapıyı",
+      "start": 7.48,
+      "end": 7.72
+    },
+    {
+      "word": "hızla",
+      "start": 7.76,
+      "end": 8.08
+    },
+    {
+      "word": "açtı",
+      "start": 8.12,
+      "end": 8.4
+    },
+    {
+      "word": "ve",
+      "start": 8.64,
+      "end": 8.8
+    },
+    {
+      "word": "dondu",
+      "start": 8.88,
+      "end": 9.12
+    },
+    {
+      "word": "kaldı!",
+      "start": 9.2,
+      "end": 9.6
+    },
+    {
+      "word": "Karşısında",
+      "start": 10.137,
+      "end": 10.64
+    },
+    {
+      "word": "yıllar",
+      "start": 10.72,
+      "end": 10.96
+    },
+    {
+      "word": "önce",
+      "start": 11.04,
+      "end": 11.28
+    },
+    {
+      "word": "aynı",
+      "start": 11.36,
+      "end": 11.6
+    },
+    {
+      "word": "postanede",
+      "start": 11.68,
+      "end": 12.16
+    },
+    {
+      "word": "çalıştığı",
+      "start": 12.24,
+      "end": 12.72
+    },
+    {
+      "word": "eski",
+      "start": 12.8,
+      "end": 13.04
+    },
+    {
+      "word": "rakibi",
+      "start": 13.12,
+      "end": 13.44
+    },
+    {
+      "word": "Kâmil",
+      "start": 13.52,
+      "end": 13.84
+    },
+    {
+      "word": "Usta",
+      "start": 13.88,
+      "end": 14.08
+    },
+    {
+      "word": "duruyordu",
+      "start": 14.16,
+      "end": 14.56
+    },
+    {
+      "word": "—",
+      "start": 14.96,
+      "end": 15.040000000000001
+    },
+    {
+      "word": "ama",
+      "start": 15.12,
+      "end": 15.2
+    },
+    {
+      "word": "elinde",
+      "start": 15.28,
+      "end": 15.6
+    },
+    {
+      "word": "eski,",
+      "start": 15.68,
+      "end": 16.16
+    },
+    {
+      "word": "sararmış",
+      "start": 16.4,
+      "end": 16.8
+    },
+    {
+      "word": "bir",
+      "start": 16.88,
+      "end": 16.96
+    },
+    {
+      "word": "kartpostal",
+      "start": 17.04,
+      "end": 17.6
+    },
+    {
+      "word": "vardı!",
+      "start": 17.72,
+      "end": 18.0
+    },
+    {
+      "word": "Kâmil",
+      "start": 18.453,
+      "end": 18.72
+    },
+    {
+      "word": "Usta",
+      "start": 18.8,
+      "end": 19.04
+    },
+    {
+      "word": "utana",
+      "start": 19.12,
+      "end": 19.44
+    },
+    {
+      "word": "sıkana",
+      "start": 19.48,
+      "end": 19.84
+    },
+    {
+      "word": "gülümsedi:",
+      "start": 19.893,
+      "end": 20.48
+    },
+    {
+      "word": "“Remzi,",
+      "start": 20.88,
+      "end": 21.52
+    },
+    {
+      "word": "bin",
+      "start": 21.6,
+      "end": 21.68
+    },
+    {
+      "word": "dokuz",
+      "start": 21.76,
+      "end": 21.92
+    },
+    {
+      "word": "yüz",
+      "start": 22.0,
+      "end": 22.08
+    },
+    {
+      "word": "doksan",
+      "start": 22.16,
+      "end": 22.4
+    },
+    {
+      "word": "sekizde",
+      "start": 22.48,
+      "end": 22.88
+    },
+    {
+      "word": "senin",
+      "start": 22.96,
+      "end": 23.12
+    },
+    {
+      "word": "tayinin",
+      "start": 23.2,
+      "end": 23.6
+    },
+    {
+      "word": "çıkınca",
+      "start": 23.64,
+      "end": 24.08
+    },
+    {
+      "word": "bu",
+      "start": 24.24,
+      "end": 24.32
+    },
+    {
+      "word": "kartpostal",
+      "start": 24.44,
+      "end": 24.88
+    },
+    {
+      "word": "masanın",
+      "start": 24.96,
+      "end": 25.28
+    },
+    {
+      "word": "altına",
+      "start": 25.36,
+      "end": 25.6
+    },
+    {
+      "word": "düşmüş!",
+      "start": 25.68,
+      "end": 26.28
+    },
+    {
+      "word": "Tam",
+      "start": 26.48,
+      "end": 26.72
+    },
+    {
+      "word": "yirmi",
+      "start": 26.8,
+      "end": 27.04
+    },
+    {
+      "word": "sekiz",
+      "start": 27.12,
+      "end": 27.36
+    },
+    {
+      "word": "yıl",
+      "start": 27.44,
+      "end": 27.6
+    },
+    {
+      "word": "sonra",
+      "start": 27.68,
+      "end": 27.92
+    },
+    {
+      "word": "yeni",
+      "start": 28.0,
+      "end": 28.16
+    },
+    {
+      "word": "çekmece",
+      "start": 28.24,
+      "end": 28.56
+    },
+    {
+      "word": "alırken",
+      "start": 28.6,
+      "end": 28.96
+    },
+    {
+      "word": "buldum!”",
+      "start": 29.04,
+      "end": 29.36
+    },
+    {
+      "word": "Nermin",
+      "start": 29.76,
+      "end": 30.08
+    },
+    {
+      "word": "Hanım",
+      "start": 30.12,
+      "end": 30.24
+    },
+    {
+      "word": "gözlerini",
+      "start": 30.32,
+      "end": 30.8
+    },
+    {
+      "word": "kocaman",
+      "start": 30.88,
+      "end": 31.28
+    },
+    {
+      "word": "açtı:",
+      "start": 31.32,
+      "end": 31.68
+    },
+    {
+      "word": "“Peki",
+      "start": 32.0,
+      "end": 32.24
+    },
+    {
+      "word": "kimden",
+      "start": 32.36,
+      "end": 32.64
+    },
+    {
+      "word": "gelmiş?!”",
+      "start": 32.72,
+      "end": 33.333
+    },
+    {
+      "word": "Kartpostalı",
+      "start": 33.611,
+      "end": 34.04
+    },
+    {
+      "word": "çevirdiler:",
+      "start": 34.08,
+      "end": 34.76
+    },
+    {
+      "word": "Mühür",
+      "start": 34.88,
+      "end": 35.12
+    },
+    {
+      "word": "kırıldı!",
+      "start": 35.2,
+      "end": 35.8
+    },
+    {
+      "word": "Remzi",
+      "start": 36.0,
+      "end": 36.24
+    },
+    {
+      "word": "Amca'nın",
+      "start": 36.32,
+      "end": 36.64
+    },
+    {
+      "word": "gençliğinde",
+      "start": 36.72,
+      "end": 37.2
+    },
+    {
+      "word": "sevdiği",
+      "start": 37.28,
+      "end": 37.6
+    },
+    {
+      "word": "kadından",
+      "start": 37.68,
+      "end": 38.08
+    },
+    {
+      "word": "gönderilen",
+      "start": 38.12,
+      "end": 38.64
+    },
+    {
+      "word": "o",
+      "start": 38.72,
+      "end": 38.8
+    },
+    {
+      "word": "kayıp",
+      "start": 38.88,
+      "end": 39.12
+    },
+    {
+      "word": "mektuptu",
+      "start": 39.16,
+      "end": 39.92
+    },
+    {
+      "word": "ve",
+      "start": 40.0,
+      "end": 40.08
+    },
+    {
+      "word": "altında",
+      "start": 40.2,
+      "end": 40.56
+    },
+    {
+      "word": "“Gelip",
+      "start": 40.88,
+      "end": 41.2
+    },
+    {
+      "word": "beni",
+      "start": 41.28,
+      "end": 41.44
+    },
+    {
+      "word": "bul,",
+      "start": 41.52,
+      "end": 41.92
+    },
+    {
+      "word": "çayını",
+      "start": 41.96,
+      "end": 42.24
+    },
+    {
+      "word": "bekliyorum”",
+      "start": 42.32,
+      "end": 42.76
+    },
+    {
+      "word": "yazıyordu!",
+      "start": 42.8,
+      "end": 43.6
+    },
+    {
+      "word": "Şüphe",
+      "start": 43.68,
+      "end": 43.92
+    },
+    {
+      "word": "skalası",
+      "start": 44.0,
+      "end": 44.48
+    },
+    {
+      "word": "sıfıra",
+      "start": 44.56,
+      "end": 44.8
+    },
+    {
+      "word": "indi,",
+      "start": 44.88,
+      "end": 45.36
+    },
+    {
+      "word": "mutfakta",
+      "start": 45.44,
+      "end": 45.84
+    },
+    {
+      "word": "sevinç",
+      "start": 45.92,
+      "end": 46.24
+    },
+    {
+      "word": "çığlıkları",
+      "start": 46.28,
+      "end": 46.72
+    },
+    {
+      "word": "koptu",
+      "start": 46.76,
+      "end": 47.04
+    },
+    {
+      "word": "—",
+      "start": 47.44,
+      "end": 47.52
+    },
+    {
+      "word": "ama",
+      "start": 47.6,
+      "end": 47.68
+    },
+    {
+      "word": "Nermin",
+      "start": 47.72,
+      "end": 48.0
+    },
+    {
+      "word": "Hanım",
+      "start": 48.08,
+      "end": 48.24
+    },
+    {
+      "word": "kıkırdayarak",
+      "start": 48.32,
+      "end": 48.88
+    },
+    {
+      "word": "ekledi:",
+      "start": 48.92,
+      "end": 49.6
+    },
+    {
+      "word": "“İyi",
+      "start": 49.627,
+      "end": 49.84
+    },
+    {
+      "word": "de",
+      "start": 49.88,
+      "end": 49.96
+    },
+    {
+      "word": "Remzi,",
+      "start": 50.0,
+      "end": 50.64
+    },
+    {
+      "word": "o",
+      "start": 50.68,
+      "end": 50.76
+    },
+    {
+      "word": "mektubu",
+      "start": 50.8,
+      "end": 51.2
+    },
+    {
+      "word": "yirmi",
+      "start": 51.28,
+      "end": 51.48
+    },
+    {
+      "word": "sekiz",
+      "start": 51.52,
+      "end": 51.76
+    },
+    {
+      "word": "yıl",
+      "start": 51.84,
+      "end": 51.92
+    },
+    {
+      "word": "önce",
+      "start": 52.0,
+      "end": 52.16
+    },
+    {
+      "word": "ben",
+      "start": 52.24,
+      "end": 52.4
+    },
+    {
+      "word": "atmıştım!”",
+      "start": 52.48,
+      "end": 53.2
+    },
+    {
+      "word": "Yeni",
+      "start": 53.28,
+      "end": 53.44
+    },
+    {
+      "word": "iki",
+      "start": 53.52,
+      "end": 53.68
+    },
+    {
+      "word": "bölümlük",
+      "start": 53.76,
+      "end": 54.16
+    },
+    {
+      "word": "gizem",
+      "start": 54.213,
+      "end": 54.48
+    },
+    {
+      "word": "yarın",
+      "start": 54.8,
+      "end": 55.04
+    },
+    {
+      "word": "başlıyor!",
+      "start": 55.12,
+      "end": 55.92
+    }
+  ],
+  "chunks": [
+    {
+      "text": "Dün saat yirmide",
+      "start": 0.144,
+      "end": 1.2
+    },
+    {
+      "text": "Daire Dört'ün",
+      "start": 1.52,
+      "end": 2.24
+    },
+    {
+      "text": "kapısında eski bir",
+      "start": 2.24,
+      "end": 3.36
+    },
+    {
+      "text": "postacı şapkasının",
+      "start": 3.36,
+      "end": 4.4
+    },
+    {
+      "text": "gölgesi durmuştu!",
+      "start": 4.4,
+      "end": 5.36
+    },
+    {
+      "text": "Remzi Amca elinde",
+      "start": 5.952,
+      "end": 6.84
+    },
+    {
+      "text": "büyüteciyle kapıyı",
+      "start": 6.84,
+      "end": 7.76
+    },
+    {
+      "text": "hızla açtı ve",
+      "start": 7.76,
+      "end": 8.88
+    },
+    {
+      "text": "dondu kaldı!",
+      "start": 8.88,
+      "end": 9.6
+    },
+    {
+      "text": "Karşısında yıllar",
+      "start": 10.137,
+      "end": 11.04
+    },
+    {
+      "text": "önce aynı postanede",
+      "start": 11.04,
+      "end": 12.24
+    },
+    {
+      "text": "çalıştığı eski",
+      "start": 12.24,
+      "end": 13.12
+    },
+    {
+      "text": "rakibi Kâmil Usta",
+      "start": 13.12,
+      "end": 14.16
+    },
+    {
+      "text": "duruyordu",
+      "start": 14.16,
+      "end": 14.56
+    },
+    {
+      "text": "— ama elinde",
+      "start": 14.96,
+      "end": 15.68
+    },
+    {
+      "text": "eski, sararmış bir",
+      "start": 15.68,
+      "end": 17.04
+    },
+    {
+      "text": "kartpostal vardı!",
+      "start": 17.04,
+      "end": 18.0
+    },
+    {
+      "text": "Kâmil Usta utana",
+      "start": 18.453,
+      "end": 19.48
+    },
+    {
+      "text": "sıkana gülümsedi:",
+      "start": 19.48,
+      "end": 20.48
+    },
+    {
+      "text": "“Remzi, bin dokuz",
+      "start": 20.88,
+      "end": 22.0
+    },
+    {
+      "text": "yüz doksan sekizde",
+      "start": 22.0,
+      "end": 22.96
+    },
+    {
+      "text": "senin tayinin",
+      "start": 22.96,
+      "end": 23.64
+    },
+    {
+      "text": "çıkınca bu",
+      "start": 23.64,
+      "end": 24.44
+    },
+    {
+      "text": "kartpostal masanın",
+      "start": 24.44,
+      "end": 25.36
+    },
+    {
+      "text": "altına düşmüş!",
+      "start": 25.36,
+      "end": 26.28
+    },
+    {
+      "text": "Tam yirmi sekiz",
+      "start": 26.48,
+      "end": 27.44
+    },
+    {
+      "text": "yıl sonra yeni",
+      "start": 27.44,
+      "end": 28.24
+    },
+    {
+      "text": "çekmece alırken",
+      "start": 28.24,
+      "end": 29.04
+    },
+    {
+      "text": "buldum!”",
+      "start": 29.04,
+      "end": 29.36
+    },
+    {
+      "text": "Nermin Hanım",
+      "start": 29.76,
+      "end": 30.32
+    },
+    {
+      "text": "gözlerini kocaman",
+      "start": 30.32,
+      "end": 31.32
+    },
+    {
+      "text": "açtı:",
+      "start": 31.32,
+      "end": 31.68
+    },
+    {
+      "text": "“Peki kimden",
+      "start": 32.0,
+      "end": 32.72
+    },
+    {
+      "text": "gelmiş?!” Kartpostalı",
+      "start": 32.72,
+      "end": 34.08
+    },
+    {
+      "text": "çevirdiler:",
+      "start": 34.08,
+      "end": 34.88
+    },
+    {
+      "text": "Mühür kırıldı!",
+      "start": 34.88,
+      "end": 35.8
+    },
+    {
+      "text": "Remzi Amca'nın",
+      "start": 36.0,
+      "end": 36.72
+    },
+    {
+      "text": "gençliğinde sevdiği",
+      "start": 36.72,
+      "end": 37.68
+    },
+    {
+      "text": "kadından gönderilen",
+      "start": 37.68,
+      "end": 38.72
+    },
+    {
+      "text": "o kayıp mektuptu",
+      "start": 38.72,
+      "end": 40.0
+    },
+    {
+      "text": "ve altında",
+      "start": 40.0,
+      "end": 40.56
+    },
+    {
+      "text": "“Gelip beni bul,",
+      "start": 40.88,
+      "end": 41.96
+    },
+    {
+      "text": "çayını bekliyorum”",
+      "start": 41.96,
+      "end": 42.8
+    },
+    {
+      "text": "yazıyordu!",
+      "start": 42.8,
+      "end": 43.68
+    },
+    {
+      "text": "Şüphe skalası sıfıra",
+      "start": 43.68,
+      "end": 44.88
+    },
+    {
+      "text": "indi, mutfakta",
+      "start": 44.88,
+      "end": 45.92
+    },
+    {
+      "text": "sevinç çığlıkları",
+      "start": 45.92,
+      "end": 46.76
+    },
+    {
+      "text": "koptu",
+      "start": 46.76,
+      "end": 47.04
+    },
+    {
+      "text": "— ama Nermin",
+      "start": 47.44,
+      "end": 48.08
+    },
+    {
+      "text": "Hanım kıkırdayarak",
+      "start": 48.08,
+      "end": 48.92
+    },
+    {
+      "text": "ekledi:",
+      "start": 48.92,
+      "end": 49.627
+    },
+    {
+      "text": "“İyi de Remzi,",
+      "start": 49.627,
+      "end": 50.68
+    },
+    {
+      "text": "o mektubu yirmi",
+      "start": 50.68,
+      "end": 51.52
+    },
+    {
+      "text": "sekiz yıl önce",
+      "start": 51.52,
+      "end": 52.24
+    },
+    {
+      "text": "ben atmıştım!” Yeni",
+      "start": 52.24,
+      "end": 53.52
+    },
+    {
+      "text": "iki bölümlük gizem",
+      "start": 53.52,
+      "end": 54.48
+    },
+    {
+      "text": "yarın başlıyor!",
+      "start": 54.8,
+      "end": 55.92
+    }
+  ]
+}

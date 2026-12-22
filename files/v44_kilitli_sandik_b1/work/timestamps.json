@@ -1,0 +1,714 @@
+{
+  "voice_id": "jdpQqF5lMnLWcXlPOnAU",
+  "model": "eleven_v4",
+  "duration": 43.08,
+  "words": [
+    {
+      "word": "Babaannenin",
+      "start": 0.16,
+      "end": 0.72
+    },
+    {
+      "word": "evinde",
+      "start": 0.8,
+      "end": 1.2
+    },
+    {
+      "word": "otuz",
+      "start": 1.28,
+      "end": 1.6
+    },
+    {
+      "word": "yıldır",
+      "start": 1.68,
+      "end": 2.0
+    },
+    {
+      "word": "hiç",
+      "start": 2.08,
+      "end": 2.24
+    },
+    {
+      "word": "açılmayan",
+      "start": 2.28,
+      "end": 2.8
+    },
+    {
+      "word": "kilitli",
+      "start": 2.88,
+      "end": 3.2
+    },
+    {
+      "word": "bir",
+      "start": 3.28,
+      "end": 3.36
+    },
+    {
+      "word": "sandıktan",
+      "start": 3.48,
+      "end": 3.92
+    },
+    {
+      "word": "gece",
+      "start": 4.24,
+      "end": 4.48
+    },
+    {
+      "word": "ses",
+      "start": 4.6,
+      "end": 4.72
+    },
+    {
+      "word": "gelse",
+      "start": 4.76,
+      "end": 5.04
+    },
+    {
+      "word": "açar",
+      "start": 5.08,
+      "end": 5.36
+    },
+    {
+      "word": "mıydın?",
+      "start": 5.4,
+      "end": 5.76
+    },
+    {
+      "word": "Torun",
+      "start": 6.288,
+      "end": 6.48
+    },
+    {
+      "word": "Zeynep",
+      "start": 6.52,
+      "end": 6.8
+    },
+    {
+      "word": "mutfakta",
+      "start": 6.88,
+      "end": 7.28
+    },
+    {
+      "word": "çay",
+      "start": 7.36,
+      "end": 7.52
+    },
+    {
+      "word": "demlerken",
+      "start": 7.6,
+      "end": 8.08
+    },
+    {
+      "word": "baharat",
+      "start": 8.24,
+      "end": 8.56
+    },
+    {
+      "word": "kavanozunun",
+      "start": 8.64,
+      "end": 9.12
+    },
+    {
+      "word": "dibinde",
+      "start": 9.2,
+      "end": 9.6
+    },
+    {
+      "word": "paslı",
+      "start": 9.72,
+      "end": 9.92
+    },
+    {
+      "word": "bir",
+      "start": 10.0,
+      "end": 10.16
+    },
+    {
+      "word": "pirinç",
+      "start": 10.24,
+      "end": 10.48
+    },
+    {
+      "word": "anahtar",
+      "start": 10.56,
+      "end": 10.88
+    },
+    {
+      "word": "buldu!",
+      "start": 10.96,
+      "end": 11.28
+    },
+    {
+      "word": "Anahtarı",
+      "start": 11.792,
+      "end": 12.08
+    },
+    {
+      "word": "elinde",
+      "start": 12.16,
+      "end": 12.4
+    },
+    {
+      "word": "gören",
+      "start": 12.48,
+      "end": 12.72
+    },
+    {
+      "word": "Babaanne",
+      "start": 12.76,
+      "end": 13.12
+    },
+    {
+      "word": "Şükriye",
+      "start": 13.2,
+      "end": 13.6
+    },
+    {
+      "word": "dondu",
+      "start": 13.68,
+      "end": 13.92
+    },
+    {
+      "word": "kaldı",
+      "start": 14.0,
+      "end": 14.32
+    },
+    {
+      "word": "ve",
+      "start": 14.64,
+      "end": 14.72
+    },
+    {
+      "word": "tek",
+      "start": 14.88,
+      "end": 15.04
+    },
+    {
+      "word": "cümle",
+      "start": 15.08,
+      "end": 15.36
+    },
+    {
+      "word": "söyledi:",
+      "start": 15.4,
+      "end": 15.84
+    },
+    {
+      "word": "“Ona",
+      "start": 16.24,
+      "end": 16.44
+    },
+    {
+      "word": "sakın",
+      "start": 16.48,
+      "end": 16.8
+    },
+    {
+      "word": "dokunma,",
+      "start": 16.88,
+      "end": 17.36
+    },
+    {
+      "word": "yatak",
+      "start": 17.6,
+      "end": 17.84
+    },
+    {
+      "word": "odasındaki",
+      "start": 17.92,
+      "end": 18.4
+    },
+    {
+      "word": "sandığın",
+      "start": 18.52,
+      "end": 18.8
+    },
+    {
+      "word": "zamanı",
+      "start": 18.88,
+      "end": 19.24
+    },
+    {
+      "word": "gelmedi!”",
+      "start": 19.28,
+      "end": 20.08
+    },
+    {
+      "word": "Zeynep",
+      "start": 20.307,
+      "end": 20.64
+    },
+    {
+      "word": "gündüz",
+      "start": 20.72,
+      "end": 21.04
+    },
+    {
+      "word": "söz",
+      "start": 21.08,
+      "end": 21.28
+    },
+    {
+      "word": "dinledi",
+      "start": 21.36,
+      "end": 21.68
+    },
+    {
+      "word": "ama",
+      "start": 21.84,
+      "end": 22.0
+    },
+    {
+      "word": "gerilim",
+      "start": 22.08,
+      "end": 22.4
+    },
+    {
+      "word": "skalası",
+      "start": 22.48,
+      "end": 22.88
+    },
+    {
+      "word": "tavana",
+      "start": 22.96,
+      "end": 23.28
+    },
+    {
+      "word": "çıktı!",
+      "start": 23.36,
+      "end": 23.76
+    },
+    {
+      "word": "Gece",
+      "start": 24.213,
+      "end": 24.32
+    },
+    {
+      "word": "saat",
+      "start": 24.4,
+      "end": 24.72
+    },
+    {
+      "word": "tam",
+      "start": 24.8,
+      "end": 24.96
+    },
+    {
+      "word": "sıfır",
+      "start": 25.04,
+      "end": 25.28
+    },
+    {
+      "word": "ikiyi",
+      "start": 25.36,
+      "end": 25.52
+    },
+    {
+      "word": "gösterdiğinde",
+      "start": 25.6,
+      "end": 26.32
+    },
+    {
+      "word": "köşedeki",
+      "start": 26.64,
+      "end": 27.12
+    },
+    {
+      "word": "ahşap",
+      "start": 27.2,
+      "end": 27.44
+    },
+    {
+      "word": "sandığın",
+      "start": 27.52,
+      "end": 27.92
+    },
+    {
+      "word": "içinden",
+      "start": 27.96,
+      "end": 28.32
+    },
+    {
+      "word": "hafif",
+      "start": 28.4,
+      "end": 28.72
+    },
+    {
+      "word": "bir",
+      "start": 28.8,
+      "end": 28.96
+    },
+    {
+      "word": "“tık...",
+      "start": 29.36,
+      "end": 30.08
+    },
+    {
+      "word": "tık...",
+      "start": 30.24,
+      "end": 30.72
+    },
+    {
+      "word": "tık...”",
+      "start": 30.84,
+      "end": 31.333
+    },
+    {
+      "word": "sesi",
+      "start": 31.387,
+      "end": 31.52
+    },
+    {
+      "word": "geldi!",
+      "start": 31.6,
+      "end": 32.0
+    },
+    {
+      "word": "Zeynep",
+      "start": 32.387,
+      "end": 32.72
+    },
+    {
+      "word": "nefesini",
+      "start": 32.76,
+      "end": 33.12
+    },
+    {
+      "word": "tutup",
+      "start": 33.2,
+      "end": 33.44
+    },
+    {
+      "word": "anahtarı",
+      "start": 33.52,
+      "end": 33.92
+    },
+    {
+      "word": "kilide",
+      "start": 34.0,
+      "end": 34.24
+    },
+    {
+      "word": "soktu,",
+      "start": 34.28,
+      "end": 34.96
+    },
+    {
+      "word": "yavaşça",
+      "start": 35.0,
+      "end": 35.44
+    },
+    {
+      "word": "çevirdi",
+      "start": 35.52,
+      "end": 35.92
+    },
+    {
+      "word": "ve",
+      "start": 36.24,
+      "end": 36.32
+    },
+    {
+      "word": "kapağı",
+      "start": 36.4,
+      "end": 36.8
+    },
+    {
+      "word": "iki",
+      "start": 36.88,
+      "end": 36.96
+    },
+    {
+      "word": "parmak",
+      "start": 37.04,
+      "end": 37.36
+    },
+    {
+      "word": "araladı!",
+      "start": 37.44,
+      "end": 37.84
+    },
+    {
+      "word": "İçeriden",
+      "start": 38.147,
+      "end": 38.56
+    },
+    {
+      "word": "parlayan",
+      "start": 38.64,
+      "end": 39.04
+    },
+    {
+      "word": "o",
+      "start": 39.12,
+      "end": 39.199999999999996
+    },
+    {
+      "word": "şeyin",
+      "start": 39.2,
+      "end": 39.44
+    },
+    {
+      "word": "yüzünü",
+      "start": 39.52,
+      "end": 39.84
+    },
+    {
+      "word": "nasıl",
+      "start": 39.96,
+      "end": 40.16
+    },
+    {
+      "word": "bembeyaz",
+      "start": 40.24,
+      "end": 40.64
+    },
+    {
+      "word": "ettiğini",
+      "start": 40.76,
+      "end": 41.12
+    },
+    {
+      "word": "yarın",
+      "start": 41.28,
+      "end": 41.52
+    },
+    {
+      "word": "ikinci",
+      "start": 41.6,
+      "end": 41.84
+    },
+    {
+      "word": "bölümde",
+      "start": 41.92,
+      "end": 42.24
+    },
+    {
+      "word": "göreceksin!",
+      "start": 42.28,
+      "end": 43.12
+    }
+  ],
+  "chunks": [
+    {
+      "text": "Babaannenin evinde",
+      "start": 0.16,
+      "end": 1.28
+    },
+    {
+      "text": "otuz yıldır hiç",
+      "start": 1.28,
+      "end": 2.28
+    },
+    {
+      "text": "açılmayan kilitli",
+      "start": 2.28,
+      "end": 3.28
+    },
+    {
+      "text": "bir sandıktan",
+      "start": 3.28,
+      "end": 3.92
+    },
+    {
+      "text": "gece ses gelse",
+      "start": 4.24,
+      "end": 5.08
+    },
+    {
+      "text": "açar mıydın?",
+      "start": 5.08,
+      "end": 5.76
+    },
+    {
+      "text": "Torun Zeynep",
+      "start": 6.288,
+      "end": 6.88
+    },
+    {
+      "text": "mutfakta çay",
+      "start": 6.88,
+      "end": 7.6
+    },
+    {
+      "text": "demlerken baharat",
+      "start": 7.6,
+      "end": 8.64
+    },
+    {
+      "text": "kavanozunun dibinde",
+      "start": 8.64,
+      "end": 9.72
+    },
+    {
+      "text": "paslı bir pirinç",
+      "start": 9.72,
+      "end": 10.56
+    },
+    {
+      "text": "anahtar buldu!",
+      "start": 10.56,
+      "end": 11.28
+    },
+    {
+      "text": "Anahtarı elinde",
+      "start": 11.792,
+      "end": 12.48
+    },
+    {
+      "text": "gören Babaanne",
+      "start": 12.48,
+      "end": 13.2
+    },
+    {
+      "text": "Şükriye dondu kaldı",
+      "start": 13.2,
+      "end": 14.32
+    },
+    {
+      "text": "ve tek cümle",
+      "start": 14.64,
+      "end": 15.4
+    },
+    {
+      "text": "söyledi:",
+      "start": 15.4,
+      "end": 15.84
+    },
+    {
+      "text": "“Ona sakın dokunma,",
+      "start": 16.24,
+      "end": 17.36
+    },
+    {
+      "text": "yatak odasındaki",
+      "start": 17.6,
+      "end": 18.52
+    },
+    {
+      "text": "sandığın zamanı",
+      "start": 18.52,
+      "end": 19.28
+    },
+    {
+      "text": "gelmedi!” Zeynep",
+      "start": 19.28,
+      "end": 20.72
+    },
+    {
+      "text": "gündüz söz dinledi",
+      "start": 20.72,
+      "end": 21.68
+    },
+    {
+      "text": "ama gerilim skalası",
+      "start": 21.84,
+      "end": 22.96
+    },
+    {
+      "text": "tavana çıktı!",
+      "start": 22.96,
+      "end": 23.76
+    },
+    {
+      "text": "Gece saat tam",
+      "start": 24.213,
+      "end": 25.04
+    },
+    {
+      "text": "sıfır ikiyi",
+      "start": 25.04,
+      "end": 25.6
+    },
+    {
+      "text": "gösterdiğinde",
+      "start": 25.6,
+      "end": 26.32
+    },
+    {
+      "text": "köşedeki ahşap",
+      "start": 26.64,
+      "end": 27.52
+    },
+    {
+      "text": "sandığın içinden",
+      "start": 27.52,
+      "end": 28.4
+    },
+    {
+      "text": "hafif bir",
+      "start": 28.4,
+      "end": 28.96
+    },
+    {
+      "text": "“tık...",
+      "start": 29.36,
+      "end": 30.08
+    },
+    {
+      "text": "tık...",
+      "start": 30.24,
+      "end": 30.84
+    },
+    {
+      "text": "tık...” sesi geldi!",
+      "start": 30.84,
+      "end": 32.0
+    },
+    {
+      "text": "Zeynep nefesini",
+      "start": 32.387,
+      "end": 33.2
+    },
+    {
+      "text": "tutup anahtarı",
+      "start": 33.2,
+      "end": 34.0
+    },
+    {
+      "text": "kilide soktu,",
+      "start": 34.0,
+      "end": 35.0
+    },
+    {
+      "text": "yavaşça çevirdi",
+      "start": 35.0,
+      "end": 35.92
+    },
+    {
+      "text": "ve kapağı iki",
+      "start": 36.24,
+      "end": 37.04
+    },
+    {
+      "text": "parmak araladı!",
+      "start": 37.04,
+      "end": 37.84
+    },
+    {
+      "text": "İçeriden parlayan o",
+      "start": 38.147,
+      "end": 39.2
+    },
+    {
+      "text": "şeyin yüzünü nasıl",
+      "start": 39.2,
+      "end": 40.24
+    },
+    {
+      "text": "bembeyaz ettiğini",
+      "start": 40.24,
+      "end": 41.12
+    },
+    {
+      "text": "yarın ikinci bölümde",
+      "start": 41.28,
+      "end": 42.28
+    },
+    {
+      "text": "göreceksin!",
+      "start": 42.28,
+      "end": 43.12
+    }
+  ]
+}

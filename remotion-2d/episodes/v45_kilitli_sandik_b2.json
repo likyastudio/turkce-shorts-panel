@@ -1,0 +1,106 @@
+{
+  "slug": "v45_kilitli_sandik_b2",
+  "series_tag": "BÖLÜM 2 / 2",
+  "title": "30 Yıldır Açılmayan Sandığın İçinden Çıkan Şey! Babaanne Şükriye'nin Sırrı (Bölüm 2 · Final)",
+  "mp4_name": "AKILALMAZ_v45_Kilitli_Sandik_Bolum2.mp4",
+  "stability": 0.48,
+  "mood": "mystery_comedy",
+  "music_seed": 45,
+  "tail_pad": 1.0,
+  "youtube_title": "30 Yıllık Kilitli Sandıktan Çıkan Şey Herkesi Şoke Etti! 😂📖 (Bölüm 2) #shorts",
+  "youtube_desc": "Dünkü bölümde torun Zeynep, Babaanne Şükriye'nin 30 yıldır kilitli sandığını gece 02:00'de aralamıştı! İçinden çıkan tık-tık sesinin sebebi hem güldürdü hem bütün aileyi ters köşe yaptı!\n\n#Shorts #hikaye #aile #tersköşe #animasyon",
+  "ig_caption": "Dünkü 1. bölümü gönderdiğin o arkadaşına finali de gönder 😂📖👇\n\n30 yıldır açılmayan sandıktan gelen tık-tık sesinin arkasındaki gerçek bütün aileyi kahkahaya boğdu! Sen olsan babaannenin sırrını saklar mıydın?\n\n#hikaye #animasyon #aile #tersköşe",
+  "cover_title": "SANDIKTAN ÇIKAN EFSANE SIR!",
+  "flow_prompt": "Warm retro 2D Turkish storybook cartoon illustration in 9:16 vertical, thick dark-brown outlines, subtle paper grain texture, warm vintage palette: in a cozy Turkish kitchen with steaming red teapot and teal tiles, a laughing sly Turkish grandmother in a burgundy headscarf and brown knit vest proudly holding up a glowing vintage golden baklava recipe notebook and an old ticking brass alarm clock, while her surprised laughing granddaughter with bob hair and round glasses smiles wide. Clean warm mustard upper 35% wall for title text. Absolutely no text, no letters, no numbers, no logos.",
+  "script_v4": "[dramatic] Dün torun Zeynep, Babaanne Şükriye'nin otuz yıldır kilitli duran sandığını gece iki de aralamış ve nefesini tutmuştu! [curious] Kapağı sonuna kadar açtığında içinde hayalet değil, sarı pirinçten eski bir çalar saat ve kalın bir deri defter duruyordu! [shocked] Zeynep tam deftere uzanacakken arkadan ışık yandı: Babaanne Şükriye elinde iki bardak çayla kapıda gülümsüyordu! [amused] “Yakalandın kızım!” dedi Babaanne. “O tık-tık sesi benim saatim, her gece uyanıp kurarım çünkü...” [excited] Defteri açıp Zeynep'e uzattı: Bu, otuz yıldır bütün gelinlerin ve komşuların peşinde olduğu gizli cevizli baklava tarifiydi! [happy] Babaanne göz kırptı: “Herkes kasada altın var sandı, ama asıl hazine bu defter! Artık sırası sende, sakın komşu Nermin'e kaptırma!” [confident] Yeni iki bölümlük gizem yarın başlıyor!",
+  "characters": [
+    {
+      "id": "zeynep",
+      "name": "Zeynep",
+      "skin": "#efc4a6",
+      "hairStyle": "bob",
+      "hairColor": "#3d2415",
+      "outfitColor": "#426a8c",
+      "outfitAccent": "#f2d492",
+      "outfitPattern": "stripes",
+      "collarColor": "#f4ebd4",
+      "glasses": true
+    },
+    {
+      "id": "sukriye",
+      "name": "Babaanne Şükriye",
+      "skin": "#e8bc9c",
+      "hairStyle": "scarf",
+      "hairColor": "#7a3b2e",
+      "outfitColor": "#8c6239",
+      "outfitAccent": "#e8dcc0",
+      "outfitPattern": "vest",
+      "collarColor": "#f4ebd4",
+      "glasses": true,
+      "earrings": true
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "note": "Recap: Sandığın kapağı açılıyor!",
+      "backdrop": "koridor",
+      "camZoomA": 1.0,
+      "camZoomB": 1.07,
+      "actors": [
+        { "id": "zeynep", "x": 280, "y": 1190, "scale": 1.05, "expression": "shock", "look": "right", "talking": true, "prop": "key" },
+        { "id": "sukriye", "x": 800, "y": 1190, "scale": 1.05, "expression": "smug", "look": "left", "prop": "tea" }
+      ]
+    },
+    {
+      "id": "s1",
+      "note": "İçinden eski saat ve deri defter çıktı",
+      "anchor": "Kapağı sonuna kadar",
+      "fallback_frac": 0.22,
+      "backdrop": "salon",
+      "camZoomA": 1.0,
+      "camZoomB": 1.05,
+      "flash": true,
+      "thought": { "x": 540, "y": 530, "text": "ÇALAR SAAT & DEFTER!", "emoji": "📖" },
+      "actors": [
+        { "id": "zeynep", "x": 280, "y": 1110, "scale": 1.05, "expression": "shock", "look": "right", "prop": "note" },
+        { "id": "sukriye", "x": 800, "y": 1110, "scale": 1.05, "expression": "happy", "look": "left", "talking": true, "prop": "tea" }
+      ]
+    },
+    {
+      "id": "s2",
+      "note": "Ters köşe: 30 yıllık gizli baklava tarifi!",
+      "anchor": "Defteri açıp",
+      "fallback_frac": 0.50,
+      "backdrop": "mutfak",
+      "camZoomA": 1.0,
+      "camZoomB": 1.06,
+      "flash": true,
+      "gauge": { "label": "ŞÜPHE SKALASI", "from": 0.92, "to": 0.05, "x": 540, "y": 265, "scale": 0.96 },
+      "actors": [
+        { "id": "zeynep", "x": 280, "y": 1095, "scale": 1.05, "expression": "happy", "look": "right", "prop": "note" },
+        { "id": "sukriye", "x": 800, "y": 1095, "scale": 1.08, "expression": "happy", "look": "left", "talking": true, "prop": "tea" }
+      ]
+    },
+    {
+      "id": "s3",
+      "note": "Final şakası: Nermin'e kaptırma!",
+      "anchor": "Babaanne göz kırptı",
+      "fallback_frac": 0.76,
+      "backdrop": "mutfak",
+      "camZoomA": 1.02,
+      "camZoomB": 1.08,
+      "flash": true,
+      "phonePopup": {
+        "header": "GİZLİ TARİF #1996",
+        "message": "Altın değil,\n30 Yıllık Cevizli\nBaklava Formülü!",
+        "sub": "Sıra Zeynep'te!",
+        "accent": "#4f7558"
+      },
+      "actors": [
+        { "id": "zeynep", "x": 220, "y": 1110, "scale": 0.95, "expression": "happy", "look": "right" },
+        { "id": "sukriye", "x": 860, "y": 1110, "scale": 0.95, "expression": "smug", "look": "left" }
+      ]
+    }
+  ]
+}

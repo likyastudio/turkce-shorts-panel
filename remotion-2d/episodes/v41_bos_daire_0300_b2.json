@@ -1,0 +1,121 @@
+{
+  "slug": "v41_bos_daire_0300_b2",
+  "series_tag": "BÖLÜM 2 / 2",
+  "title": "4 Yıldır Boş Dairede Gece 03:00'te Kim Vardı? Yönetici Hakkı'nın Sürpriz Sırrı! (Bölüm 2 · Final)",
+  "mp4_name": "AKILALMAZ_v41_Bos_Daire_Gece_0300_Bolum2.mp4",
+  "stability": 0.48,
+  "mood": "mystery_comedy",
+  "music_seed": 41,
+  "tail_pad": 1.0,
+  "youtube_title": "Boş Dairede Gece 03:00'te Kim Çıktı? Hakkı Bey'in Sırrı! 😂🐱 (Bölüm 2) #shorts",
+  "youtube_desc": "Dünkü bölümde kiracı Mert, 4 yıldır boş olan 5 numaralı daireden gece 03:00'te gelen ayak seslerini takip edip kapının usulca açıldığını görmüştü! İçeri adım attığında karşılaştığı manzara hem şoke etti hem gülümsetti!\n\n#Shorts #gizem #hikaye #kedi #animasyon",
+  "ig_caption": "Dünkü 1. bölümü gönderdiğin o arkadaşına finali de gönder 😂🐱👇\n\nMert, 4 yıldır boş olan üst daireden gece 03:00'te gelen seslerin peşine düştü ve yönetici Hakkı Bey'i kapıda yakaladı. Kapı aralandığında içerideki sürpriz herkesi ters köşe yaptı!\n\n#hikaye #animasyon #kedi #tersköşe",
+  "cover_title": "BOŞ DAİREDEN ÇIKAN DEV SÜRPRİZ!",
+  "flow_prompt": "Warm retro 2D Turkish storybook cartoon illustration in 9:16 vertical, thick dark-brown outlines, subtle paper grain texture, warm vintage palette: inside a cozy empty Turkish apartment lit by a warm lamp, a blushing bald mustachioed apartment manager in a brown knit vest caught red-handed holding a milk bowl surrounded by 5 playful mischievous cartoon tabby cats jumping on wooden chairs, while a stunned bearded tenant in striped pajamas laughs in the open doorway. Leave top 35% clean warm wall for text. Absolutely no text, no letters, no numbers, no logos.",
+  "script_v4": "[dramatic] Dün kiracı Mert, dört yıldır boş olan beş numaralı daireden gece sıfır üçte gelen seslerin peşine düşmüş ve kapının usulca açıldığını görmüştü! [curious] Mert nefesini tutarak kapıya yaklaştı ve fenerini içeri tuttu! [shocked] Karşısında yönetici Hakkı Bey vardı — ama elinde hırsız aleti değil, iki şişe ılık süt duruyordu! [amused] Mert şaşkınlıkla sordu: “Abi hayırdır, gece üçte boş dairede ne yapıyorsun?!” [serious] Hakkı Bey kızardı, etrafa baktı ve kapıyı biraz daha araladı! [excited] O an içeriden beş tane tombul sokak kedisi koşarak dışarı fırladı! Meğer sandalye sürükleme sesleri kedilerin gece koşusundan geliyormuş! [amused] Hakkı Bey fısıldadı: “Oğlum benim hanım evde kediye izin vermiyor, ben de dört yıldır her gece üçte gelip şunlara sıcak oda ve mama veriyorum, sakın apartmana söyleme!” [happy] Ertesi gece Mert'in kapısı çaldı: Hakkı Bey yanında yeni bir kedi yavrusu ve mama kabıyla gülümseyerek duruyordu! [confident] Yeni iki bölümlük gizem yarın başlıyor!",
+  "characters": [
+    {
+      "id": "mert",
+      "name": "Mert",
+      "skin": "#e8ba98",
+      "hairStyle": "short",
+      "hairColor": "#2e1f14",
+      "outfitColor": "#47695c",
+      "outfitAccent": "#d9c698",
+      "outfitPattern": "stripes",
+      "collarColor": "#f4ebd4",
+      "beard": true
+    },
+    {
+      "id": "hakki",
+      "name": "Yönetici Hakkı",
+      "skin": "#e5b592",
+      "hairStyle": "bald",
+      "hairColor": "#6c625b",
+      "outfitColor": "#e6dab7",
+      "outfitAccent": "#7a4b2a",
+      "outfitPattern": "vest",
+      "collarColor": "#f4ebd4",
+      "mustache": true,
+      "glasses": true
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "note": "Recap: 5 numara kapısı açılıyor",
+      "backdrop": "apartman",
+      "camZoomA": 1.0,
+      "camZoomB": 1.07,
+      "actors": [
+        { "id": "mert", "x": 280, "y": 1190, "scale": 1.04, "expression": "shock", "look": "right", "sweat": true, "talking": true, "prop": "magnifying" },
+        { "id": "hakki", "x": 800, "y": 1190, "scale": 1.05, "expression": "shock", "look": "left", "prop": "key" }
+      ]
+    },
+    {
+      "id": "s1",
+      "note": "Mert sordu: Gece 03:00'te ne yapıyorsun?",
+      "anchor": "Karşısında yönetici",
+      "fallback_frac": 0.22,
+      "backdrop": "koridor",
+      "camZoomA": 1.0,
+      "camZoomB": 1.06,
+      "flash": true,
+      "gauge": { "label": "ŞÜPHE SKALASI", "from": 0.95, "to": 0.35, "x": 540, "y": 265, "scale": 0.95 },
+      "actors": [
+        { "id": "mert", "x": 280, "y": 1190, "scale": 1.04, "expression": "suspicious", "look": "right", "talking": true },
+        { "id": "hakki", "x": 800, "y": 1190, "scale": 1.04, "expression": "sad", "look": "left", "sweat": true, "prop": "mug" }
+      ]
+    },
+    {
+      "id": "s2",
+      "note": "Ters köşe: 5 tombul sokak kedisi!",
+      "anchor": "O an içeriden",
+      "fallback_frac": 0.45,
+      "backdrop": "salon",
+      "camZoomA": 1.02,
+      "camZoomB": 1.09,
+      "flash": true,
+      "thought": { "x": 540, "y": 540, "text": "5 TANE KEDİ!", "emoji": "🐱" },
+      "actors": [
+        { "id": "mert", "x": 270, "y": 1110, "scale": 1.05, "expression": "happy", "look": "right" },
+        { "id": "hakki", "x": 810, "y": 1110, "scale": 1.05, "expression": "happy", "look": "left", "talking": true, "prop": "mug" }
+      ]
+    },
+    {
+      "id": "s3",
+      "note": "Hakkı Bey'in sırrı: Hanım evde kediye izin vermiyor",
+      "anchor": "Hakkı Bey fısıldadı",
+      "fallback_frac": 0.64,
+      "backdrop": "mutfak",
+      "camZoomA": 1.0,
+      "camZoomB": 1.06,
+      "flash": true,
+      "gauge": { "label": "SİNİR SKALASI", "from": 0.65, "to": 0.05, "x": 540, "y": 265, "scale": 0.96 },
+      "actors": [
+        { "id": "mert", "x": 280, "y": 1095, "scale": 1.05, "expression": "happy", "look": "right", "prop": "tea" },
+        { "id": "hakki", "x": 800, "y": 1095, "scale": 1.05, "expression": "smug", "look": "left", "talking": true, "prop": "key" }
+      ]
+    },
+    {
+      "id": "s4",
+      "note": "Tatlı final + yarın yeni gizem!",
+      "anchor": "Ertesi gece",
+      "fallback_frac": 0.84,
+      "backdrop": "apartman",
+      "camZoomA": 1.0,
+      "camZoomB": 1.06,
+      "flash": true,
+      "phonePopup": {
+        "header": "YENİ GİZEM YARIN",
+        "message": "✉️ Daire 4'ün\nGizemli Zarfı\n\nBölüm 1 / 2",
+        "sub": "Sakın kaçırma!",
+        "accent": "#2b6b70"
+      },
+      "actors": [
+        { "id": "mert", "x": 230, "y": 1190, "scale": 0.95, "expression": "happy", "look": "right" },
+        { "id": "hakki", "x": 850, "y": 1190, "scale": 0.95, "expression": "happy", "look": "left" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "slug": "v44_kilitli_sandik_b1",
+  "series_tag": "BÖLÜM 1 / 2",
+  "title": "Babaannenin 30 Yıldır Açılmayan Kilitli Sandığından Gece Gelen Tık-Tık Sesi! (Bölüm 1)",
+  "mp4_name": "AKILALMAZ_v44_Kilitli_Sandik_Bolum1.mp4",
+  "stability": 0.48,
+  "mood": "mystery_comedy",
+  "music_seed": 44,
+  "tail_pad": 1.2,
+  "youtube_title": "Babaannenin 30 Yıldır Kilitli Sandığından Gece Ses Geldi! 🗝️😱 (Bölüm 1) #shorts",
+  "youtube_desc": "Zeynep, mutfaktaki baharat kavanozunun dibinde paslı bir anahtar buldu. Babaanne Şükriye bir anda bembeyaz oldu: 'O sandığa sakın dokunma!' Ama o gece yatak odasındaki sandıktan hafif bir tık-tık sesi geldi...\n\nDevamı yarın Bölüm 2'de!\n\n#Shorts #gizem #hikaye #aile #animasyon",
+  "ig_caption": "Babaannesinin evindeki o yasaklı dolabı merak eden arkadaşına gönder 👇\n\nZeynep mutfaktaki baharat kavanozunun içinde 30 yıllık paslı bir anahtar buldu. Babaanne 'Sakın açma!' dedi ama gece saat 02:00'de sandığın içinden tık-tık sesi gelmeye başladı... Yarın Bölüm 2'de içinden ne çıktığını kaçırma!\n\n#gizem #hikaye #animasyon #aile",
+  "cover_title": "30 YILDIR KİLİTLİ SANDIK!",
+  "flow_prompt": "Warm retro 2D Turkish storybook cartoon illustration in 9:16 vertical, thick dark-brown outlines, subtle paper grain texture, warm vintage palette: in a cozy Turkish bedroom with quilted teal blanket and warm night lamp, a curious young Turkish woman with bob hair and round glasses kneeling carefully turning a glowing brass key in an old ornate wooden chest, while a stern mysterious grandmother in a burgundy headscarf and wool cardigan watches from the doorway in shock. Clean uncluttered dark-warm upper 35% area for title text. Absolutely no text, no letters, no numbers, no logos.",
+  "script_v4": "[dramatic] Babaannenin evinde otuz yıldır hiç açılmayan kilitli bir sandıktan gece ses gelse açar mıydın? [curious] Torun Zeynep mutfakta çay demlerken baharat kavanozunun dibinde paslı bir pirinç anahtar buldu! [serious] Anahtarı elinde gören Babaanne Şükriye dondu kaldı ve tek cümle söyledi: “Ona sakın dokunma, yatak odasındaki sandığın zamanı gelmedi!” [amused] Zeynep gündüz söz dinledi ama gerilim skalası tavana çıktı! [dramatic] Gece saat tam sıfır ikiyi gösterdiğinde köşedeki ahşap sandığın içinden hafif bir “tık... tık... tık...” sesi geldi! [shocked] Zeynep nefesini tutup anahtarı kilide soktu, yavaşça çevirdi ve kapağı iki parmak araladı! [excited] İçeriden parlayan o şeyin yüzünü nasıl bembeyaz ettiğini yarın ikinci bölümde göreceksin!",
+  "characters": [
+    {
+      "id": "zeynep",
+      "name": "Zeynep",
+      "skin": "#efc4a6",
+      "hairStyle": "bob",
+      "hairColor": "#3d2415",
+      "outfitColor": "#426a8c",
+      "outfitAccent": "#f2d492",
+      "outfitPattern": "stripes",
+      "collarColor": "#f4ebd4",
+      "glasses": true
+    },
+    {
+      "id": "sukriye",
+      "name": "Babaanne Şükriye",
+      "skin": "#e8bc9c",
+      "hairStyle": "scarf",
+      "hairColor": "#7a3b2e",
+      "outfitColor": "#8c6239",
+      "outfitAccent": "#e8dcc0",
+      "outfitPattern": "vest",
+      "collarColor": "#f4ebd4",
+      "glasses": true,
+      "earrings": true
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "note": "Hook: Mutfakta baharat kavanozundan çıkan anahtar",
+      "backdrop": "mutfak",
+      "camZoomA": 1.0,
+      "camZoomB": 1.06,
+      "actors": [
+        { "id": "zeynep", "x": 540, "y": 1095, "scale": 1.12, "expression": "shock", "look": "right", "talking": true, "prop": "key" }
+      ]
+    },
+    {
+      "id": "s1",
+      "note": "Babaanne dondu kaldı: Sakın dokunma!",
+      "anchor": "Anahtarı elinde gören",
+      "fallback_frac": 0.24,
+      "backdrop": "mutfak",
+      "camZoomA": 1.0,
+      "camZoomB": 1.06,
+      "flash": true,
+      "gauge": { "label": "GERİLİM SKALASI", "from": 0.2, "to": 0.9, "x": 540, "y": 265, "scale": 0.96 },
+      "actors": [
+        { "id": "zeynep", "x": 280, "y": 1095, "scale": 1.05, "expression": "shock", "look": "right", "prop": "key", "sweat": true },
+        { "id": "sukriye", "x": 800, "y": 1095, "scale": 1.05, "expression": "angry", "look": "left", "talking": true, "prop": "tea" }
+      ]
+    },
+    {
+      "id": "s2",
+      "note": "Gece 02:00 sandıktan tık-tık sesi!",
+      "anchor": "Gece saat tam",
+      "fallback_frac": 0.52,
+      "backdrop": "yatak_odasi",
+      "camZoomA": 1.0,
+      "camZoomB": 1.08,
+      "flash": true,
+      "thought": { "x": 760, "y": 540, "text": "TIK... TIK... TIK...", "emoji": "🗝️" },
+      "actors": [
+        { "id": "zeynep", "x": 300, "y": 870, "scale": 1.08, "expression": "shock", "look": "right", "sweat": true, "talking": true }
+      ]
+    },
+    {
+      "id": "s3",
+      "note": "Kapağı araladı!",
+      "anchor": "Zeynep nefesini",
+      "fallback_frac": 0.72,
+      "backdrop": "koridor",
+      "camZoomA": 1.0,
+      "camZoomB": 1.1,
+      "flash": true,
+      "actors": [
+        { "id": "zeynep", "x": 420, "y": 1190, "scale": 1.08, "expression": "shock", "look": "right", "prop": "key", "sweat": true }
+      ]
+    },
+    {
+      "id": "s4",
+      "note": "Cliffhanger — Devamı Yarın Bölüm 2!",
+      "anchor": "İçeriden parlayan",
+      "fallback_frac": 0.88,
+      "backdrop": "koridor",
+      "camZoomA": 1.06,
+      "camZoomB": 1.12,
+      "flash": true,
+      "actors": [
+        { "id": "zeynep", "x": 280, "y": 1190, "scale": 1.04, "expression": "shock", "look": "right", "sweat": true },
+        { "id": "sukriye", "x": 800, "y": 1190, "scale": 1.04, "expression": "suspicious", "look": "left" }
+      ],
+      "cliffhanger": {
+        "badge": "DEVAMI YARIN · BÖLÜM 2",
+        "title": "SANDIKTAN NE ÇIKTI?!",
+        "sub": "30 yıllık aile sırrı yarın!"
+      }
+    }
+  ]
+}

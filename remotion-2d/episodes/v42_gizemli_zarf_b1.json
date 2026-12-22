@@ -1,0 +1,137 @@
+{
+  "slug": "v42_gizemli_zarf_b1",
+  "series_tag": "BÖLÜM 1 / 2",
+  "title": "Daire 4'ün Paspasından Çıkan Kırmızı Mühürlü Zarf: 'Saat 20:00'de Işığı Kapatma!' (Bölüm 1)",
+  "mp4_name": "AKILALMAZ_v42_Daire4_Gizemli_Zarf_Bolum1.mp4",
+  "stability": 0.48,
+  "mood": "mystery_comedy",
+  "music_seed": 42,
+  "tail_pad": 1.2,
+  "youtube_title": "Kapının Altından Kırmızı Mühürlü Zarf Çıktı: 'Işığı Kapatma!' ✉️👀 (Bölüm 1) #shorts",
+  "youtube_desc": "Emekli postacı Remzi Amca ve komşusu Nermin Hanım, gece 00:30'da Daire 4'ün paspasının altında kırmızı mühürlü isimsiz bir zarf buldu: 'Yarın akşam 20:00'de mutfak ışığını kapatma, gerçeği göreceksin!' Tam saat 19:59'da koridorda tanıdık bir ayak sesi duyuldu...\n\nDevamı yarın Bölüm 2'de!\n\n#Shorts #gizem #hikaye #apartman #animasyon",
+  "ig_caption": "Meraklı komşusuyla her olayı çözen o arkadaşına gönder 👇\n\nEmekli postacı Remzi Amca gece 00:30'da kapının altında kırmızı mühürlü gizemli bir zarf buldu. İçinde tek bir cümle yazıyordu: 'Yarın akşam 20:00'de mutfak ışığını kapatma!' Yarın Bölüm 2'de o zarfı kimin bıraktığına inanamayacaksın.\n\n#gizem #hikaye #animasyon #apartman",
+  "cover_title": "DAİRE 4'ÜN GİZEMLİ ZARFI!",
+  "flow_prompt": "Warm retro 2D Turkish storybook cartoon illustration in 9:16 vertical, thick dark-brown outlines, subtle paper grain texture, warm vintage palette: in a cozy Turkish apartment kitchen with teal tiles and steaming red teapot, a curious retired Turkish postman with glasses, mustache, and brown vest holding a glowing red-wax-sealed anonymous envelope while a suspicious neighboring Turkish aunt with a hair bun and polka-dot cardigan leans in holding a tulip tea glass. Clean uncluttered warm mustard upper 35% wall for title text. Absolutely no text, no letters, no numbers, no logos.",
+  "script_v4": "[dramatic] Gece yarısı paspasının altından kırmızı mühürlü isimsiz bir zarf çıksa açmaya cesaret eder miydin? [curious] Emekli postacı Remzi Amca, Daire Dört'ün önünde o tuhaf zarfı buldu! [serious] Zarfı açtığında içinde tek bir cümle vardı: “Yarın akşam sekizde mutfak ışığını kapatma, gerçeği göreceksin!” [amused] Remzi Amca hemen üst komşu Nermin Hanım'ı çaya çağırdı! İkisi masada şüphe skalasını kırmızıya çıkardı: Acaba zarfı yeni kiracı mı bıraktı, yoksa eski bir tanıdık mı? [dramatic] Akşam saat tam on dokuz elli dokuzu gösterdi! Mutfak ışığı açıktı, çaydanlık fokurduyordu! [shocked] Tam o saniye koridorda yavaş bir terlik sesi duyuldu! Remzi Amca kapı deliğinden baktığında eski bir postacı şapkasının gölgesini gördü! [excited] O zarfın yirmi sekiz yıllık şoke eden sırrını yarın ikinci bölümde öğreneceksin!",
+  "characters": [
+    {
+      "id": "remzi",
+      "name": "Remzi Amca",
+      "skin": "#e8bc9a",
+      "hairStyle": "bald",
+      "hairColor": "#8c8279",
+      "outfitColor": "#e3d6b4",
+      "outfitAccent": "#5f6f52",
+      "outfitPattern": "vest",
+      "collarColor": "#f4ebd4",
+      "mustache": true,
+      "glasses": true
+    },
+    {
+      "id": "nermin",
+      "name": "Nermin Hanım",
+      "skin": "#f0c6a8",
+      "hairStyle": "bun",
+      "hairColor": "#5c341f",
+      "outfitColor": "#b5483a",
+      "outfitAccent": "#f2d492",
+      "outfitPattern": "polka",
+      "collarColor": "#f4ebd4",
+      "earrings": true
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "note": "Hook: Daire 4 önünde kırmızı mühürlü zarf",
+      "backdrop": "apartman",
+      "camZoomA": 1.0,
+      "camZoomB": 1.07,
+      "actors": [
+        { "id": "remzi", "x": 340, "y": 1190, "scale": 1.06, "expression": "shock", "look": "down", "talking": true, "prop": "envelope", "sweat": true }
+      ]
+    },
+    {
+      "id": "s1",
+      "note": "Zarfın içindeki gizemli not",
+      "anchor": "Zarfı açtığında",
+      "fallback_frac": 0.22,
+      "backdrop": "mutfak",
+      "camZoomA": 1.0,
+      "camZoomB": 1.05,
+      "flash": true,
+      "phonePopup": {
+        "header": "İSİMSİZ ZARF",
+        "message": "Yarın akşam 20:00'de\nmutfak ışığını kapatma.\nGerçeği göreceksin!",
+        "sub": "Kırmızı Mühürlü · Daire 4",
+        "accent": "#c83e2b"
+      },
+      "actors": [
+        { "id": "remzi", "x": 220, "y": 1110, "scale": 0.95, "expression": "shock", "look": "right", "sweat": true }
+      ]
+    },
+    {
+      "id": "s2",
+      "note": "Nermin Hanım ile Şüphe Skalası!",
+      "anchor": "Remzi Amca hemen",
+      "fallback_frac": 0.42,
+      "backdrop": "mutfak",
+      "camZoomA": 1.0,
+      "camZoomB": 1.06,
+      "flash": true,
+      "gauge": { "label": "ŞÜPHE SKALASI", "from": 0.2, "to": 0.96, "x": 540, "y": 265, "scale": 0.98 },
+      "actors": [
+        { "id": "remzi", "x": 280, "y": 1095, "scale": 1.05, "expression": "suspicious", "look": "right", "talking": true, "prop": "envelope" },
+        { "id": "nermin", "x": 800, "y": 1095, "scale": 1.05, "expression": "suspicious", "look": "left", "prop": "tea" }
+      ]
+    },
+    {
+      "id": "s3",
+      "note": "Saat 19:59! Bekleyiş...",
+      "anchor": "Akşam saat tam",
+      "fallback_frac": 0.62,
+      "backdrop": "salon",
+      "camZoomA": 1.02,
+      "camZoomB": 1.08,
+      "flash": true,
+      "thought": { "x": 540, "y": 520, "text": "SAAT 19:59!", "emoji": "⏳" },
+      "actors": [
+        { "id": "remzi", "x": 280, "y": 1110, "scale": 1.05, "expression": "shock", "look": "right", "sweat": true, "prop": "magnifying" },
+        { "id": "nermin", "x": 800, "y": 1110, "scale": 1.05, "expression": "shock", "look": "left", "sweat": true }
+      ]
+    },
+    {
+      "id": "s4",
+      "note": "Koridorda terlik sesi ve şapka gölgesi",
+      "anchor": "Tam o saniye",
+      "fallback_frac": 0.78,
+      "backdrop": "koridor",
+      "camZoomA": 1.0,
+      "camZoomB": 1.09,
+      "flash": true,
+      "actors": [
+        { "id": "remzi", "x": 340, "y": 1190, "scale": 1.05, "expression": "shock", "look": "right", "talking": true, "sweat": true },
+        { "id": "nermin", "x": 760, "y": 1190, "scale": 1.03, "expression": "shock", "look": "right", "sweat": true }
+      ]
+    },
+    {
+      "id": "s5",
+      "note": "Cliffhanger — Devamı Yarın Bölüm 2!",
+      "anchor": "O zarfın yirmi",
+      "fallback_frac": 0.90,
+      "backdrop": "apartman",
+      "camZoomA": 1.06,
+      "camZoomB": 1.12,
+      "flash": true,
+      "actors": [
+        { "id": "remzi", "x": 280, "y": 1190, "scale": 1.02, "expression": "shock", "look": "right" },
+        { "id": "nermin", "x": 800, "y": 1190, "scale": 1.02, "expression": "shock", "look": "left" }
+      ],
+      "cliffhanger": {
+        "badge": "DEVAMI YARIN · BÖLÜM 2",
+        "title": "ZARFI KİM BIRAKTI?!",
+        "sub": "28 yıllık sır yarın çözülüyor!"
+      }
+    }
+  ]
+}

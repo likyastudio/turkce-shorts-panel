@@ -1,0 +1,794 @@
+{
+  "voice_id": "jdpQqF5lMnLWcXlPOnAU",
+  "model": "eleven_v4",
+  "duration": 45.72,
+  "words": [
+    {
+      "word": "Gece",
+      "start": 0.08,
+      "end": 0.32
+    },
+    {
+      "word": "yarısı",
+      "start": 0.4,
+      "end": 0.72
+    },
+    {
+      "word": "paspasının",
+      "start": 0.8,
+      "end": 1.36
+    },
+    {
+      "word": "altından",
+      "start": 1.48,
+      "end": 1.92
+    },
+    {
+      "word": "kırmızı",
+      "start": 2.0,
+      "end": 2.4
+    },
+    {
+      "word": "mühürlü",
+      "start": 2.44,
+      "end": 2.8
+    },
+    {
+      "word": "isimsiz",
+      "start": 2.88,
+      "end": 3.28
+    },
+    {
+      "word": "bir",
+      "start": 3.36,
+      "end": 3.44
+    },
+    {
+      "word": "zarf",
+      "start": 3.52,
+      "end": 3.76
+    },
+    {
+      "word": "çıksa",
+      "start": 3.8,
+      "end": 4.08
+    },
+    {
+      "word": "açmaya",
+      "start": 4.4,
+      "end": 4.72
+    },
+    {
+      "word": "cesaret",
+      "start": 4.8,
+      "end": 5.2
+    },
+    {
+      "word": "eder",
+      "start": 5.32,
+      "end": 5.44
+    },
+    {
+      "word": "miydin?",
+      "start": 5.48,
+      "end": 5.84
+    },
+    {
+      "word": "Emekli",
+      "start": 6.288,
+      "end": 6.48
+    },
+    {
+      "word": "postacı",
+      "start": 6.56,
+      "end": 6.96
+    },
+    {
+      "word": "Remzi",
+      "start": 7.08,
+      "end": 7.28
+    },
+    {
+      "word": "Amca,",
+      "start": 7.36,
+      "end": 7.84
+    },
+    {
+      "word": "Daire",
+      "start": 7.88,
+      "end": 8.16
+    },
+    {
+      "word": "Dört'ün",
+      "start": 8.2,
+      "end": 8.48
+    },
+    {
+      "word": "önünde",
+      "start": 8.52,
+      "end": 8.8
+    },
+    {
+      "word": "o",
+      "start": 8.88,
+      "end": 8.96
+    },
+    {
+      "word": "tuhaf",
+      "start": 9.04,
+      "end": 9.28
+    },
+    {
+      "word": "zarfı",
+      "start": 9.36,
+      "end": 9.64
+    },
+    {
+      "word": "buldu!",
+      "start": 9.68,
+      "end": 10.08
+    },
+    {
+      "word": "Zarfı",
+      "start": 10.544,
+      "end": 10.8
+    },
+    {
+      "word": "açtığında",
+      "start": 10.84,
+      "end": 11.44
+    },
+    {
+      "word": "içinde",
+      "start": 11.48,
+      "end": 11.84
+    },
+    {
+      "word": "tek",
+      "start": 11.92,
+      "end": 12.08
+    },
+    {
+      "word": "bir",
+      "start": 12.16,
+      "end": 12.24
+    },
+    {
+      "word": "cümle",
+      "start": 12.28,
+      "end": 12.48
+    },
+    {
+      "word": "vardı:",
+      "start": 12.56,
+      "end": 13.28
+    },
+    {
+      "word": "“Yarın",
+      "start": 13.36,
+      "end": 13.6
+    },
+    {
+      "word": "akşam",
+      "start": 13.68,
+      "end": 13.92
+    },
+    {
+      "word": "sekizde",
+      "start": 14.0,
+      "end": 14.32
+    },
+    {
+      "word": "mutfak",
+      "start": 14.4,
+      "end": 14.72
+    },
+    {
+      "word": "ışığını",
+      "start": 14.76,
+      "end": 15.04
+    },
+    {
+      "word": "kapatma,",
+      "start": 15.147,
+      "end": 15.84
+    },
+    {
+      "word": "gerçeği",
+      "start": 15.96,
+      "end": 16.24
+    },
+    {
+      "word": "göreceksin!”",
+      "start": 16.32,
+      "end": 17.2
+    },
+    {
+      "word": "Remzi",
+      "start": 17.36,
+      "end": 17.68
+    },
+    {
+      "word": "Amca",
+      "start": 17.76,
+      "end": 18.0
+    },
+    {
+      "word": "hemen",
+      "start": 18.08,
+      "end": 18.32
+    },
+    {
+      "word": "üst",
+      "start": 18.4,
+      "end": 18.48
+    },
+    {
+      "word": "komşu",
+      "start": 18.56,
+      "end": 18.8
+    },
+    {
+      "word": "Nermin",
+      "start": 18.88,
+      "end": 19.12
+    },
+    {
+      "word": "Hanım'ı",
+      "start": 19.16,
+      "end": 19.36
+    },
+    {
+      "word": "çaya",
+      "start": 19.44,
+      "end": 19.6
+    },
+    {
+      "word": "çağırdı!",
+      "start": 19.68,
+      "end": 20.48
+    },
+    {
+      "word": "İkisi",
+      "start": 20.52,
+      "end": 20.8
+    },
+    {
+      "word": "masada",
+      "start": 20.88,
+      "end": 21.2
+    },
+    {
+      "word": "şüphe",
+      "start": 21.24,
+      "end": 21.44
+    },
+    {
+      "word": "skalasını",
+      "start": 21.52,
+      "end": 22.0
+    },
+    {
+      "word": "kırmızıya",
+      "start": 22.04,
+      "end": 22.48
+    },
+    {
+      "word": "çıkardı:",
+      "start": 22.52,
+      "end": 23.36
+    },
+    {
+      "word": "Acaba",
+      "start": 23.44,
+      "end": 23.76
+    },
+    {
+      "word": "zarfı",
+      "start": 23.84,
+      "end": 24.16
+    },
+    {
+      "word": "yeni",
+      "start": 24.2,
+      "end": 24.4
+    },
+    {
+      "word": "kiracı",
+      "start": 24.48,
+      "end": 24.8
+    },
+    {
+      "word": "mı",
+      "start": 24.84,
+      "end": 24.919999999999998
+    },
+    {
+      "word": "bıraktı,",
+      "start": 24.933,
+      "end": 25.6
+    },
+    {
+      "word": "yoksa",
+      "start": 25.64,
+      "end": 25.92
+    },
+    {
+      "word": "eski",
+      "start": 26.0,
+      "end": 26.24
+    },
+    {
+      "word": "bir",
+      "start": 26.28,
+      "end": 26.36
+    },
+    {
+      "word": "tanıdık",
+      "start": 26.4,
+      "end": 26.72
+    },
+    {
+      "word": "mı?",
+      "start": 26.8,
+      "end": 27.2
+    },
+    {
+      "word": "Akşam",
+      "start": 27.28,
+      "end": 27.6
+    },
+    {
+      "word": "saat",
+      "start": 27.68,
+      "end": 28.0
+    },
+    {
+      "word": "tam",
+      "start": 28.16,
+      "end": 28.32
+    },
+    {
+      "word": "on",
+      "start": 28.4,
+      "end": 28.48
+    },
+    {
+      "word": "dokuz",
+      "start": 28.56,
+      "end": 28.72
+    },
+    {
+      "word": "elli",
+      "start": 28.8,
+      "end": 28.96
+    },
+    {
+      "word": "dokuzu",
+      "start": 29.0,
+      "end": 29.2
+    },
+    {
+      "word": "gösterdi!",
+      "start": 29.28,
+      "end": 30.16
+    },
+    {
+      "word": "Mutfak",
+      "start": 30.213,
+      "end": 30.48
+    },
+    {
+      "word": "ışığı",
+      "start": 30.56,
+      "end": 30.72
+    },
+    {
+      "word": "açıktı,",
+      "start": 30.8,
+      "end": 31.44
+    },
+    {
+      "word": "çaydanlık",
+      "start": 31.52,
+      "end": 32.0
+    },
+    {
+      "word": "fokurduyordu!",
+      "start": 32.08,
+      "end": 33.04
+    },
+    {
+      "word": "Tam",
+      "start": 33.246,
+      "end": 33.326
+    },
+    {
+      "word": "o",
+      "start": 33.36,
+      "end": 33.44
+    },
+    {
+      "word": "saniye",
+      "start": 33.52,
+      "end": 33.84
+    },
+    {
+      "word": "koridorda",
+      "start": 33.92,
+      "end": 34.4
+    },
+    {
+      "word": "yavaş",
+      "start": 34.48,
+      "end": 34.8
+    },
+    {
+      "word": "bir",
+      "start": 34.88,
+      "end": 34.96
+    },
+    {
+      "word": "terlik",
+      "start": 35.04,
+      "end": 35.28
+    },
+    {
+      "word": "sesi",
+      "start": 35.36,
+      "end": 35.52
+    },
+    {
+      "word": "duyuldu!",
+      "start": 35.56,
+      "end": 36.32
+    },
+    {
+      "word": "Remzi",
+      "start": 36.44,
+      "end": 36.64
+    },
+    {
+      "word": "Amca",
+      "start": 36.72,
+      "end": 36.88
+    },
+    {
+      "word": "kapı",
+      "start": 36.96,
+      "end": 37.12
+    },
+    {
+      "word": "deliğinden",
+      "start": 37.2,
+      "end": 37.52
+    },
+    {
+      "word": "baktığında",
+      "start": 37.6,
+      "end": 38.4
+    },
+    {
+      "word": "eski",
+      "start": 38.52,
+      "end": 38.72
+    },
+    {
+      "word": "bir",
+      "start": 38.8,
+      "end": 38.88
+    },
+    {
+      "word": "postacı",
+      "start": 39.0,
+      "end": 39.28
+    },
+    {
+      "word": "şapkasının",
+      "start": 39.36,
+      "end": 39.84
+    },
+    {
+      "word": "gölgesini",
+      "start": 39.92,
+      "end": 40.4
+    },
+    {
+      "word": "gördü!",
+      "start": 40.44,
+      "end": 41.04
+    },
+    {
+      "word": "O",
+      "start": 41.109,
+      "end": 41.189
+    },
+    {
+      "word": "zarfın",
+      "start": 41.2,
+      "end": 41.6
+    },
+    {
+      "word": "yirmi",
+      "start": 41.68,
+      "end": 41.88
+    },
+    {
+      "word": "sekiz",
+      "start": 41.92,
+      "end": 42.16
+    },
+    {
+      "word": "yıllık",
+      "start": 42.24,
+      "end": 42.56
+    },
+    {
+      "word": "şoke",
+      "start": 42.64,
+      "end": 42.88
+    },
+    {
+      "word": "eden",
+      "start": 43.0,
+      "end": 43.12
+    },
+    {
+      "word": "sırrını",
+      "start": 43.2,
+      "end": 43.6
+    },
+    {
+      "word": "yarın",
+      "start": 43.84,
+      "end": 44.16
+    },
+    {
+      "word": "ikinci",
+      "start": 44.2,
+      "end": 44.48
+    },
+    {
+      "word": "bölümde",
+      "start": 44.52,
+      "end": 44.8
+    },
+    {
+      "word": "öğreneceksin!",
+      "start": 44.88,
+      "end": 45.76
+    }
+  ],
+  "chunks": [
+    {
+      "text": "Gece yarısı",
+      "start": 0.08,
+      "end": 0.8
+    },
+    {
+      "text": "paspasının altından",
+      "start": 0.8,
+      "end": 2.0
+    },
+    {
+      "text": "kırmızı mühürlü",
+      "start": 2.0,
+      "end": 2.88
+    },
+    {
+      "text": "isimsiz bir zarf",
+      "start": 2.88,
+      "end": 3.8
+    },
+    {
+      "text": "çıksa",
+      "start": 3.8,
+      "end": 4.08
+    },
+    {
+      "text": "açmaya cesaret eder",
+      "start": 4.4,
+      "end": 5.48
+    },
+    {
+      "text": "miydin?",
+      "start": 5.48,
+      "end": 5.84
+    },
+    {
+      "text": "Emekli postacı Remzi",
+      "start": 6.288,
+      "end": 7.36
+    },
+    {
+      "text": "Amca, Daire Dört'ün",
+      "start": 7.36,
+      "end": 8.52
+    },
+    {
+      "text": "önünde o tuhaf",
+      "start": 8.52,
+      "end": 9.36
+    },
+    {
+      "text": "zarfı buldu!",
+      "start": 9.36,
+      "end": 10.08
+    },
+    {
+      "text": "Zarfı açtığında",
+      "start": 10.544,
+      "end": 11.48
+    },
+    {
+      "text": "içinde tek bir",
+      "start": 11.48,
+      "end": 12.28
+    },
+    {
+      "text": "cümle vardı:",
+      "start": 12.28,
+      "end": 13.36
+    },
+    {
+      "text": "“Yarın akşam sekizde",
+      "start": 13.36,
+      "end": 14.4
+    },
+    {
+      "text": "mutfak ışığını",
+      "start": 14.4,
+      "end": 15.147
+    },
+    {
+      "text": "kapatma, gerçeği",
+      "start": 15.147,
+      "end": 16.32
+    },
+    {
+      "text": "göreceksin!” Remzi",
+      "start": 16.32,
+      "end": 17.76
+    },
+    {
+      "text": "Amca hemen üst",
+      "start": 17.76,
+      "end": 18.56
+    },
+    {
+      "text": "komşu Nermin Hanım'ı",
+      "start": 18.56,
+      "end": 19.44
+    },
+    {
+      "text": "çaya çağırdı!",
+      "start": 19.44,
+      "end": 20.52
+    },
+    {
+      "text": "İkisi masada şüphe",
+      "start": 20.52,
+      "end": 21.52
+    },
+    {
+      "text": "skalasını kırmızıya",
+      "start": 21.52,
+      "end": 22.52
+    },
+    {
+      "text": "çıkardı:",
+      "start": 22.52,
+      "end": 23.44
+    },
+    {
+      "text": "Acaba zarfı yeni",
+      "start": 23.44,
+      "end": 24.48
+    },
+    {
+      "text": "kiracı mı bıraktı,",
+      "start": 24.48,
+      "end": 25.64
+    },
+    {
+      "text": "yoksa eski bir",
+      "start": 25.64,
+      "end": 26.4
+    },
+    {
+      "text": "tanıdık mı?",
+      "start": 26.4,
+      "end": 27.28
+    },
+    {
+      "text": "Akşam saat tam",
+      "start": 27.28,
+      "end": 28.4
+    },
+    {
+      "text": "on dokuz elli",
+      "start": 28.4,
+      "end": 29.0
+    },
+    {
+      "text": "dokuzu gösterdi!",
+      "start": 29.0,
+      "end": 30.213
+    },
+    {
+      "text": "Mutfak ışığı açıktı,",
+      "start": 30.213,
+      "end": 31.52
+    },
+    {
+      "text": "çaydanlık fokurduyordu!",
+      "start": 31.52,
+      "end": 33.04
+    },
+    {
+      "text": "Tam o saniye",
+      "start": 33.246,
+      "end": 33.92
+    },
+    {
+      "text": "koridorda yavaş bir",
+      "start": 33.92,
+      "end": 35.04
+    },
+    {
+      "text": "terlik sesi duyuldu!",
+      "start": 35.04,
+      "end": 36.44
+    },
+    {
+      "text": "Remzi Amca kapı",
+      "start": 36.44,
+      "end": 37.2
+    },
+    {
+      "text": "deliğinden baktığında",
+      "start": 37.2,
+      "end": 38.52
+    },
+    {
+      "text": "eski bir postacı",
+      "start": 38.52,
+      "end": 39.36
+    },
+    {
+      "text": "şapkasının gölgesini",
+      "start": 39.36,
+      "end": 40.44
+    },
+    {
+      "text": "gördü!",
+      "start": 40.44,
+      "end": 41.109
+    },
+    {
+      "text": "O zarfın yirmi",
+      "start": 41.109,
+      "end": 41.92
+    },
+    {
+      "text": "sekiz yıllık şoke",
+      "start": 41.92,
+      "end": 43.0
+    },
+    {
+      "text": "eden sırrını yarın",
+      "start": 43.0,
+      "end": 44.2
+    },
+    {
+      "text": "ikinci bölümde",
+      "start": 44.2,
+      "end": 44.88
+    },
+    {
+      "text": "öğreneceksin!",
+      "start": 44.88,
+      "end": 45.76
+    }
+  ]
+}

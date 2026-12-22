@@ -1,0 +1,106 @@
+{
+  "slug": "v43_gizemli_zarf_b2",
+  "series_tag": "BÖLÜM 2 / 2",
+  "title": "Daire 4'ün Gizemli Zarfı: 28 Yıl Sonra Gelen Kartpostal! (Bölüm 2 · Final)",
+  "mp4_name": "AKILALMAZ_v43_Daire4_Gizemli_Zarf_Bolum2.mp4",
+  "stability": 0.48,
+  "mood": "mystery_comedy",
+  "music_seed": 43,
+  "tail_pad": 1.0,
+  "youtube_title": "Gizemli Zarfı Bırakan Kişi Kapıyı Çaldı — 28 Yıllık Şok! 💌😭 (Bölüm 2) #shorts",
+  "youtube_desc": "Dünkü bölümde emekli postacı Remzi Amca ve Nermin Hanım, tam 20:00'de kapıda eski bir postacı şapkasının gölgesini görmüştü! Kapı açılınca ortaya çıkan 28 yıllık sır hem şaşırttı hem duygulandırdı!\n\n#Shorts #hikaye #gizem #nostalji #animasyon",
+  "ig_caption": "Dünkü 1. bölümü gönderdiğin o arkadaşına finali de gönder 💌👇\n\nRemzi Amca kapıyı açtığında karşısında beklediği kimse yoktu — ama elindeki 28 yıllık kartpostal bütün apartmanın gözlerini doldurdu!\n\n#hikaye #animasyon #nostalji #tersköşe",
+  "cover_title": "28 YILLIK KAYIP KARTPOSTAL!",
+  "flow_prompt": "Warm retro 2D Turkish storybook cartoon illustration in 9:16 vertical, thick dark-brown outlines, subtle paper grain texture, warm vintage palette: in a cozy Turkish apartment kitchen with warm lamp light and steaming teapot, a touched smiling retired Turkish postman with glasses, mustache, and brown vest holding a vintage yellowed 1998 postcard stamped in red ink while a delighted neighboring Turkish aunt with a bun and polka-dot cardigan wipes a happy tear holding a tulip tea glass. Clean warm mustard upper 35% wall for title. Absolutely no text, no letters, no numbers, no logos.",
+  "script_v4": "[dramatic] Dün saat yirmide Daire Dört'ün kapısında eski bir postacı şapkasının gölgesi durmuştu! [curious] Remzi Amca elinde büyüteciyle kapıyı hızla açtı ve dondu kaldı! [surprised] Karşısında yıllar önce aynı postanede çalıştığı eski rakibi Kâmil Usta duruyordu — ama elinde eski, sararmış bir kartpostal vardı! [amused] Kâmil Usta utana sıkana gülümsedi: “Remzi, bin dokuz yüz doksan sekizde senin tayinin çıkınca bu kartpostal masanın altına düşmüş! Tam yirmi sekiz yıl sonra yeni çekmece alırken buldum!” [dramatic] Nermin Hanım gözlerini kocaman açtı: “Peki kimden gelmiş?!” [excited] Kartpostalı çevirdiler: Mühür kırıldı! Remzi Amca'nın gençliğinde sevdiği kadından gönderilen o kayıp mektuptu ve altında “Gelip beni bul, çayını bekliyorum” yazıyordu! [happy] Şüphe skalası sıfıra indi, mutfakta sevinç çığlıkları koptu — ama Nermin Hanım kıkırdayarak ekledi: “İyi de Remzi, o mektubu yirmi sekiz yıl önce ben atmıştım!” [confident] Yeni iki bölümlük gizem yarın başlıyor!",
+  "characters": [
+    {
+      "id": "remzi",
+      "name": "Remzi Amca",
+      "skin": "#e8bc9a",
+      "hairStyle": "bald",
+      "hairColor": "#8c8279",
+      "outfitColor": "#e3d6b4",
+      "outfitAccent": "#5f6f52",
+      "outfitPattern": "vest",
+      "collarColor": "#f4ebd4",
+      "mustache": true,
+      "glasses": true
+    },
+    {
+      "id": "nermin",
+      "name": "Nermin Hanım",
+      "skin": "#f0c6a8",
+      "hairStyle": "bun",
+      "hairColor": "#5c341f",
+      "outfitColor": "#b5483a",
+      "outfitAccent": "#f2d492",
+      "outfitPattern": "polka",
+      "collarColor": "#f4ebd4",
+      "earrings": true
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "note": "Recap: Kapı açılıyor!",
+      "backdrop": "apartman",
+      "camZoomA": 1.0,
+      "camZoomB": 1.07,
+      "actors": [
+        { "id": "remzi", "x": 280, "y": 1190, "scale": 1.05, "expression": "shock", "look": "right", "talking": true, "prop": "magnifying" },
+        { "id": "nermin", "x": 800, "y": 1190, "scale": 1.04, "expression": "shock", "look": "left" }
+      ]
+    },
+    {
+      "id": "s1",
+      "note": "1998'de kaybolan kartpostal!",
+      "anchor": "Karşısında yıllar önce",
+      "fallback_frac": 0.22,
+      "backdrop": "mutfak",
+      "camZoomA": 1.0,
+      "camZoomB": 1.05,
+      "flash": true,
+      "phonePopup": {
+        "header": "1998 KARTPOSTALI",
+        "message": "28 Yıl Gecikmeli!\n\n“Gelip beni bul,\nçayını bekliyorum.”",
+        "sub": "PTT · Eski Postane",
+        "accent": "#8a332a"
+      },
+      "actors": [
+        { "id": "remzi", "x": 210, "y": 1110, "scale": 0.94, "expression": "shock", "look": "right" },
+        { "id": "nermin", "x": 860, "y": 1110, "scale": 0.94, "expression": "happy", "look": "left" }
+      ]
+    },
+    {
+      "id": "s2",
+      "note": "Şüphe skalası sıfıra iniyor",
+      "anchor": "Kartpostalı çevirdiler",
+      "fallback_frac": 0.50,
+      "backdrop": "mutfak",
+      "camZoomA": 1.0,
+      "camZoomB": 1.06,
+      "flash": true,
+      "gauge": { "label": "ŞÜPHE SKALASI", "from": 0.95, "to": 0.04, "x": 540, "y": 265, "scale": 0.96 },
+      "actors": [
+        { "id": "remzi", "x": 280, "y": 1095, "scale": 1.06, "expression": "happy", "look": "right", "talking": true, "prop": "envelope" },
+        { "id": "nermin", "x": 800, "y": 1095, "scale": 1.05, "expression": "happy", "look": "left", "prop": "tea" }
+      ]
+    },
+    {
+      "id": "s3",
+      "note": "Dev ters köşe: O mektubu Nermin atmış!",
+      "anchor": "Nermin Hanım kıkırdayarak",
+      "fallback_frac": 0.78,
+      "backdrop": "mutfak",
+      "camZoomA": 1.02,
+      "camZoomB": 1.09,
+      "flash": true,
+      "thought": { "x": 300, "y": 620, "text": "NERMİN HANIM?!", "emoji": "😳" },
+      "actors": [
+        { "id": "remzi", "x": 280, "y": 1095, "scale": 1.05, "expression": "shock", "look": "right", "sweat": true },
+        { "id": "nermin", "x": 800, "y": 1095, "scale": 1.08, "expression": "smug", "look": "left", "talking": true, "prop": "tea" }
+      ]
+    }
+  ]
+}

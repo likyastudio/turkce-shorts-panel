@@ -1,0 +1,145 @@
+{
+  "slug": "v53_gece_vapuru_b2",
+  "series_tag": "BÖLÜM 2 / 2",
+  "title": "Kırmızı Valizden Çıkan 32 Yıllık Keman ve Boğaz Sırrı! (Bölüm 2 Final)",
+  "mp4_name": "AKILALMAZ_v53_Gece_Vapuru_Valiz_Bolum2.mp4",
+  "tts_provider": "gemini",
+  "gemini_voice": "tr-tr-storyteller-1",
+  "gemini_style": "warm, deeply touching nostalgic Istanbul Turkish storyteller, brisk YouTube Shorts pacing, heartwarming finale",
+  "stability": 0.48,
+  "mood": "mystery_comedy",
+  "music_seed": 53,
+  "tail_pad": 1.1,
+  "youtube_title": "Kırmızı Valiz Kadıköy İskelesi'nde Açıldı — İçinden Çıkan Şey Ağlattı! 🎻🥹 (Bölüm 2) #shorts",
+  "youtube_desc": "Dünkü bölümde vapur çaycısı Hasan Abi, son gece vapurunda unutulan kırmızı valizi yağmur altında Kadıköy İskelesi'ndeki sarı şemsiyeli kadına yetiştirmişti! Valiz açılınca içinden çıkan 32 yıllık hatıra herkesin gözlerini doldurdu!\n\n#Shorts #hikaye #istanbul #duygusal #animasyon",
+  "ig_caption": "Dünkü 1. bölümü gönderdiğin o arkadaşına finali de gönder 🎻👇\n\nKırmızı valiz açıldığında içinden para değil; 1994'te tam o vapurda tanışan müzisyen bir çiftin ilk kemanı, solmuş konser afişi ve '32. yılımız kutlu olsun' notu çıktı!\n\n#hikaye #istanbul #duygusal #animasyon",
+  "cover_title": "32 YILLIK VAPUR SIRRI!",
+  "flow_prompt": "Warm retro 2D Turkish storybook illustration inside an Istanbul ferry cabin with warm lamps and red suitcase.",
+  "script_v4": "Dün vapur çaycısı Hasan Abi, son gece vapurunda unutulan kırmızı valizi Kadıköy İskelesi'ndeki sarı şemsiyeli kadına yetiştirmişti! Kadın titreyen ellerle valizi bankın üstünde açtı — <short pause> içinden para değil, eski bir ahşap keman ve bin dokuz yüz doksan dört tarihli bir vapur bileti çıktı! Leyla Hanım gülümseyerek anlattı: “Eşimle otuz iki yıl önce tam bu gece vapurunda o keman çalarken tanıştık! Yıl dönümümüz için gizlice sürpriz hazırlamış ama telaştan vapurda unutmuş!” Ertesi sabah Boğaz kenarında üçü birlikte sıcacık çay içti, keman yeniden çaldı! Yeni hikâyemiz yarın başlıyor!",
+  "characters": [
+    {
+      "id": "hasan",
+      "name": "Hasan Abi",
+      "skin": "#e5b896",
+      "hairStyle": "short",
+      "hairColor": "#6d6862",
+      "outfitColor": "#2d4363",
+      "outfitAccent": "#f0e6cc",
+      "outfitPattern": "vest",
+      "collarColor": "#f4ebd4",
+      "mustache": true
+    },
+    {
+      "id": "leyla",
+      "name": "Leyla Hanım",
+      "skin": "#f0c6a8",
+      "hairStyle": "bun",
+      "hairColor": "#8c8279",
+      "outfitColor": "#c99b42",
+      "outfitAccent": "#f4ebd4",
+      "outfitPattern": "solid",
+      "collarColor": "#f4ebd4",
+      "earrings": true
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "note": "Recap: Gece iskelesinde valiz teslimi",
+      "backdrop": "kadikoy_gece",
+      "atmosphere": "rain",
+      "camZoomA": 1.02,
+      "camZoomB": 1.09,
+      "actors": [
+        {
+          "id": "hasan",
+          "x": 310,
+          "y": 1220,
+          "scale": 1.04,
+          "expression": "neutral",
+          "look": "right",
+          "talking": true
+        },
+        {
+          "id": "leyla",
+          "x": 770,
+          "y": 1220,
+          "scale": 1.04,
+          "expression": "shock",
+          "look": "left"
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "note": "Valiz açılıyor: Eski keman ve 1994 bileti!",
+      "anchor": "içinden para değil",
+      "fallback_frac": 0.23,
+      "backdrop": "vapur_masa",
+      "atmosphere": "sparkles",
+      "camZoomA": 1.0,
+      "camZoomB": 1.08,
+      "flash": true,
+      "thought": {
+        "x": 540,
+        "y": 460,
+        "text": "1994 KEMANI & BİLETİ!",
+        "emoji": "🎻"
+      },
+      "actors": []
+    },
+    {
+      "id": "s2",
+      "note": "Leyla Hanım 32 yıllık tanışma hikâyesini anlatıyor",
+      "anchor": "Leyla Hanım gülümseyerek",
+      "fallback_frac": 0.45,
+      "backdrop": "vapur_kamarasi",
+      "bgImage": "files/v52_gece_vapuru_b1/work/bg_s1.jpg",
+      "atmosphere": "night_glow",
+      "camZoomA": 1.04,
+      "camZoomB": 1.12,
+      "flash": true,
+      "gauge": {
+        "label": "DUYGU SKALASI",
+        "from": 0.3,
+        "to": 1.0,
+        "x": 540,
+        "y": 265,
+        "scale": 0.96
+      },
+      "actors": []
+    },
+    {
+      "id": "s3",
+      "note": "Final: Güneşli Kadıköy sahil çay bahçesinde çay keyfi!",
+      "anchor": "Ertesi sabah Boğaz",
+      "fallback_frac": 0.74,
+      "backdrop": "cay_bahcesi",
+      "atmosphere": "sunbeams",
+      "camZoomA": 1.0,
+      "camZoomB": 1.07,
+      "flash": true,
+      "actors": [
+        {
+          "id": "hasan",
+          "x": 310,
+          "y": 1220,
+          "scale": 1.05,
+          "expression": "happy",
+          "look": "right",
+          "prop": "tea"
+        },
+        {
+          "id": "leyla",
+          "x": 770,
+          "y": 1220,
+          "scale": 1.05,
+          "expression": "happy",
+          "look": "left",
+          "talking": true,
+          "prop": "tea"
+        }
+      ]
+    }
+  ]
+}

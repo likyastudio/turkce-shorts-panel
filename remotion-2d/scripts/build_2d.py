@@ -262,6 +262,25 @@ def main():
         "-map", "[out]", "-ar", "48000", "-ac", "2", "-b:a", "160k", str(mixed_mp3),
     ], check=True)
 
+    # 3b. Stage any custom story-matched scene illustrations into public/bgs/<slug>/
+    pub_bg_dir = REMOTION_DIR / "public" / "bgs" / slug
+    for sc in scenes:
+        bg_ref = sc.get("bgImage")
+        if bg_ref:
+            src_bg = Path(bg_ref)
+            if not src_bg.is_absolute():
+                cand1 = REPO / bg_ref
+                cand2 = work_dir / bg_ref
+                src_bg = cand1 if cand1.exists() else cand2
+            if src_bg.exists():
+                pub_bg_dir.mkdir(parents=True, exist_ok=True)
+                dst_name = src_bg.name
+                shutil.copy2(src_bg, pub_bg_dir / dst_name)
+                sc["bgImage"] = f"bgs/{slug}/{dst_name}"
+            else:
+                print(f"[2d][WARN] bgImage not found: {bg_ref} -> falling back to SVG backdrop")
+                sc.pop("bgImage", None)
+
     # 4. Write Remotion props & render 1080x1920 30fps MP4
     props = {
         "slug": slug,

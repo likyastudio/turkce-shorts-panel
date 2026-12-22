@@ -1,7 +1,19 @@
 import React from 'react';
 import { BackdropKind } from '../types';
+import { StoryBackdropExtra } from './StoryBackdrops';
 
 const INK = '#3a2314';
+
+const EXTRA_KINDS: BackdropKind[] = [
+  'vapur_iskele',
+  'vapur_kamarasi',
+  'vapur_masa',
+  'kadikoy_gece',
+  'cay_bahcesi',
+  'asansor',
+  'balkon',
+  'komurluk',
+];
 
 interface Props {
   kind: BackdropKind;
@@ -84,6 +96,9 @@ export const Foreground2D: React.FC<{ kind: BackdropKind }> = ({ kind }) => {
  * Warm retro 2D Turkish home & apartment backdrops matching the cozy thick-brown-ink storybook style.
  */
 export const Backdrop2D: React.FC<Props> = ({ kind, frame, fps, hideLamp }) => {
+  if (EXTRA_KINDS.includes(kind)) {
+    return <StoryBackdropExtra kind={kind} frame={frame} fps={fps} />;
+  }
   const t = frame / fps;
   const steamOffset = (t * 45) % 100;
   const lampSway = Math.sin(t * 1.4) * 2.2;

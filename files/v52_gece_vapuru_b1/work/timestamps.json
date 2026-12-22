@@ -1,0 +1,449 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "tr-tr-storyteller-1",
+  "duration": 42.648,
+  "language": "tr",
+  "words": [
+    {
+      "word": "Yağmurlu",
+      "start": 0.0,
+      "end": 0.44
+    },
+    {
+      "word": "bir",
+      "start": 0.44,
+      "end": 0.56
+    },
+    {
+      "word": "gecede",
+      "start": 0.56,
+      "end": 0.88
+    },
+    {
+      "word": "son",
+      "start": 1.28,
+      "end": 1.58
+    },
+    {
+      "word": "İstanbul",
+      "start": 1.58,
+      "end": 1.98
+    },
+    {
+      "word": "vapurunda",
+      "start": 1.98,
+      "end": 2.6
+    },
+    {
+      "word": "kırmızı",
+      "start": 2.6,
+      "end": 3.54
+    },
+    {
+      "word": "bir",
+      "start": 3.54,
+      "end": 3.64
+    },
+    {
+      "word": "valiz",
+      "start": 3.64,
+      "end": 3.94
+    },
+    {
+      "word": "bulsan",
+      "start": 3.94,
+      "end": 4.34
+    },
+    {
+      "word": "ne",
+      "start": 4.34,
+      "end": 4.86
+    },
+    {
+      "word": "yapardın?",
+      "start": 4.86,
+      "end": 5.24
+    },
+    {
+      "word": "Vapur",
+      "start": 6.0,
+      "end": 6.28
+    },
+    {
+      "word": "çaycısı",
+      "start": 6.28,
+      "end": 6.68
+    },
+    {
+      "word": "Hasan",
+      "start": 6.68,
+      "end": 6.88
+    },
+    {
+      "word": "Abi,",
+      "start": 6.88,
+      "end": 7.18
+    },
+    {
+      "word": "tüm",
+      "start": 7.62,
+      "end": 7.78
+    },
+    {
+      "word": "yolcular",
+      "start": 7.78,
+      "end": 8.14
+    },
+    {
+      "word": "indikten",
+      "start": 8.14,
+      "end": 8.66
+    },
+    {
+      "word": "sonra",
+      "start": 8.66,
+      "end": 8.9
+    },
+    {
+      "word": "boş",
+      "start": 8.9,
+      "end": 9.54
+    },
+    {
+      "word": "kamarada",
+      "start": 9.54,
+      "end": 10.12
+    },
+    {
+      "word": "o",
+      "start": 10.12,
+      "end": 10.52
+    },
+    {
+      "word": "eski",
+      "start": 10.52,
+      "end": 10.92
+    },
+    {
+      "word": "kırmızı",
+      "start": 10.92,
+      "end": 11.36
+    },
+    {
+      "word": "valizi",
+      "start": 11.36,
+      "end": 11.64
+    },
+    {
+      "word": "gördü!",
+      "start": 11.64,
+      "end": 12.28
+    },
+    {
+      "word": "Sapına",
+      "start": 12.82,
+      "end": 13.2
+    },
+    {
+      "word": "bağlı",
+      "start": 13.2,
+      "end": 13.52
+    },
+    {
+      "word": "pirinç",
+      "start": 13.52,
+      "end": 14.16
+    },
+    {
+      "word": "etiketin",
+      "start": 14.16,
+      "end": 14.52
+    },
+    {
+      "word": "altında",
+      "start": 14.52,
+      "end": 14.94
+    },
+    {
+      "word": "ıslak",
+      "start": 14.94,
+      "end": 15.74
+    },
+    {
+      "word": "bir",
+      "start": 15.74,
+      "end": 15.9
+    },
+    {
+      "word": "not",
+      "start": 15.9,
+      "end": 16.1
+    },
+    {
+      "word": "duruyordu:",
+      "start": 16.1,
+      "end": 16.5
+    },
+    {
+      "word": "“Bu",
+      "start": 17.3,
+      "end": 17.42
+    },
+    {
+      "word": "valizi",
+      "start": 17.42,
+      "end": 17.76
+    },
+    {
+      "word": "Kadıköy",
+      "start": 17.76,
+      "end": 18.54
+    },
+    {
+      "word": "İskelesi'nde",
+      "start": 18.54,
+      "end": 19.2
+    },
+    {
+      "word": "sarı",
+      "start": 19.2,
+      "end": 19.94
+    },
+    {
+      "word": "şemsiyeli",
+      "start": 19.94,
+      "end": 20.46
+    },
+    {
+      "word": "kadına",
+      "start": 20.46,
+      "end": 20.84
+    },
+    {
+      "word": "ver,",
+      "start": 20.84,
+      "end": 21.08
+    },
+    {
+      "word": "yoksa",
+      "start": 21.82,
+      "end": 22.2
+    },
+    {
+      "word": "otuz",
+      "start": 22.2,
+      "end": 22.51
+    },
+    {
+      "word": "iki",
+      "start": 22.51,
+      "end": 22.82
+    },
+    {
+      "word": "yıllık",
+      "start": 22.82,
+      "end": 23.28
+    },
+    {
+      "word": "emek",
+      "start": 23.28,
+      "end": 23.52
+    },
+    {
+      "word": "boşa",
+      "start": 23.52,
+      "end": 23.76
+    },
+    {
+      "word": "gider!”",
+      "start": 23.76,
+      "end": 23.98
+    },
+    {
+      "word": "Hasan",
+      "start": 24.76,
+      "end": 25.12
+    },
+    {
+      "word": "Abi",
+      "start": 25.12,
+      "end": 25.32
+    },
+    {
+      "word": "elindeki",
+      "start": 25.32,
+      "end": 25.74
+    },
+    {
+      "word": "çayı",
+      "start": 25.74,
+      "end": 25.96
+    },
+    {
+      "word": "bıraktı,",
+      "start": 25.96,
+      "end": 26.44
+    },
+    {
+      "word": "valizi",
+      "start": 26.7,
+      "end": 27.06
+    },
+    {
+      "word": "kapıp",
+      "start": 27.06,
+      "end": 27.46
+    },
+    {
+      "word": "yağmurun",
+      "start": 27.46,
+      "end": 28.06
+    },
+    {
+      "word": "altında",
+      "start": 28.06,
+      "end": 28.42
+    },
+    {
+      "word": "iskeleye",
+      "start": 28.42,
+      "end": 28.82
+    },
+    {
+      "word": "koştu!",
+      "start": 28.82,
+      "end": 29.2
+    },
+    {
+      "word": "Saat",
+      "start": 29.74,
+      "end": 30.18
+    },
+    {
+      "word": "tam",
+      "start": 30.18,
+      "end": 30.82
+    },
+    {
+      "word": "gece",
+      "start": 30.82,
+      "end": 31.1
+    },
+    {
+      "word": "yarısıydı.",
+      "start": 31.1,
+      "end": 32.18
+    },
+    {
+      "word": "Sisli",
+      "start": 32.32,
+      "end": 32.68
+    },
+    {
+      "word": "sokak",
+      "start": 32.68,
+      "end": 33.0
+    },
+    {
+      "word": "lambasının",
+      "start": 33.0,
+      "end": 33.44
+    },
+    {
+      "word": "altında",
+      "start": 33.44,
+      "end": 33.82
+    },
+    {
+      "word": "elinde",
+      "start": 33.82,
+      "end": 34.58
+    },
+    {
+      "word": "parlak",
+      "start": 34.58,
+      "end": 35.26
+    },
+    {
+      "word": "sarı",
+      "start": 35.26,
+      "end": 35.56
+    },
+    {
+      "word": "şemsiyeyle",
+      "start": 35.56,
+      "end": 36.16
+    },
+    {
+      "word": "duran",
+      "start": 36.16,
+      "end": 36.38
+    },
+    {
+      "word": "bir",
+      "start": 36.38,
+      "end": 36.48
+    },
+    {
+      "word": "kadın",
+      "start": 36.48,
+      "end": 36.66
+    },
+    {
+      "word": "yavaşça",
+      "start": 36.66,
+      "end": 37.39
+    },
+    {
+      "word": "arkasına",
+      "start": 37.39,
+      "end": 38.12
+    },
+    {
+      "word": "döndü!",
+      "start": 38.12,
+      "end": 38.46
+    },
+    {
+      "word": "O",
+      "start": 39.26,
+      "end": 39.4
+    },
+    {
+      "word": "kadının",
+      "start": 39.4,
+      "end": 39.68
+    },
+    {
+      "word": "kim",
+      "start": 39.68,
+      "end": 39.98
+    },
+    {
+      "word": "olduğunu",
+      "start": 39.98,
+      "end": 40.34
+    },
+    {
+      "word": "yarın",
+      "start": 40.34,
+      "end": 41.2
+    },
+    {
+      "word": "ikinci",
+      "start": 41.2,
+      "end": 41.62
+    },
+    {
+      "word": "bölümde",
+      "start": 41.62,
+      "end": 41.98
+    },
+    {
+      "word": "öğreneceksin!",
+      "start": 41.98,
+      "end": 42.46
+    }
+  ]
+}

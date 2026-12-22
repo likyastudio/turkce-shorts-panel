@@ -1,5 +1,6 @@
 import React from 'react';
-import { AbsoluteFill, Audio, interpolate, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { AbsoluteFill, Audio, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { AtmosphereOverlay } from './components/Atmosphere';
 import { Backdrop2D, Foreground2D } from './components/Backdrops';
 import { Character2D } from './components/Character2D';
 import { Subtitles2D } from './components/Subtitles';
@@ -24,15 +25,18 @@ export const RetroStory2D: React.FC<RetroEpisodeProps> = ({
   const dur = Math.max(0.05, scene.t1 - scene.t0);
   const p = Math.min(1, localT / dur);
 
-  // Smooth camera zoom & pan (guarantees subtle organic life on every frame -> 0 freeze frames)
-  const zoom = interpolate(p, [0, 1], [scene.camZoomA ?? 1.0, scene.camZoomB ?? 1.05]);
-  const camX = interpolate(p, [0, 1], [scene.camX_A ?? 0, scene.camX_B ?? 0]);
-  const camY = interpolate(p, [0, 1], [scene.camY_A ?? 0, scene.camY_B ?? 0]);
+  // Smooth camera zoom & pan + subtle organic handheld sway (0 freeze frames guaranteed)
+  const zoom = interpolate(p, [0, 1], [scene.camZoomA ?? 1.02, scene.camZoomB ?? 1.1]);
+  const swayX = Math.sin(t * 0.85) * 4.5;
+  const swayY = Math.cos(t * 0.65) * 3.5;
+  const camX = interpolate(p, [0, 1], [scene.camX_A ?? 0, scene.camX_B ?? 0]) + swayX;
+  const camY = interpolate(p, [0, 1], [scene.camY_A ?? 0, scene.camY_B ?? 0]) + swayY;
 
   // Real word-level speech detection for accurate lip-sync
   const isSpeakingNow = words.some((w) => t >= w.start && t <= w.end + 0.05);
 
   const charMap = Object.fromEntries(characters.map((c) => [c.id, c]));
+  const hasCustomBg = Boolean(scene.bgImage);
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#2a1a10', overflow: 'hidden' }}>
@@ -44,35 +48,60 @@ export const RetroStory2D: React.FC<RetroEpisodeProps> = ({
           position: 'absolute',
           inset: 0,
           transform: `translate(${camX}px, ${camY}px) scale(${zoom})`,
-          transformOrigin: '50% 45%',
+          transformOrigin: '50% 48%',
         }}
       >
-        <Backdrop2D kind={scene.backdrop} frame={frame} fps={fps} hideLamp={Boolean(scene.gauge)} />
+        {hasCustomBg ? (
+          <Img
+            src={staticFile(scene.bgImage!)}
+            style={{
+              position: 'absolute',
+              inset: 0,
+              width: 1080,
+              height: 1920,
+              objectFit: 'cover',
+            }}
+          />
+        ) : (
+          <Backdrop2D
+            kind={scene.backdrop === 'custom' ? 'salon' : scene.backdrop}
+            frame={frame}
+            fps={fps}
+            hideLamp={Boolean(scene.gauge)}
+          />
+        )}
 
-        {/* Layered 2D Puppet Characters */}
-        <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: 'absolute', inset: 0 }}>
-          {scene.gauge && <WallGauge spec={scene.gauge} localFrame={localFrame} fps={fps} />}
+        {/* Animated atmospheric particles / lighting matching the story scene */}
+        <AtmosphereOverlay kind={scene.atmosphere} frame={frame} fps={fps} />
 
-          {scene.actors.map((act) => {
-            const spec = charMap[act.id];
-            if (!spec) return null;
-            return (
-              <Character2D
-                key={act.id}
-                spec={spec}
-                state={act}
-                frame={frame}
-                fps={fps}
-                isSpeakingNow={isSpeakingNow}
-              />
-            );
-          })}
-        </svg>
+        {/* Layered 2D Puppet Characters & Gauge */}
+        {(scene.actors.length > 0 || scene.gauge) && (
+          <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: 'absolute', inset: 0 }}>
+            {scene.gauge && <WallGauge spec={scene.gauge} localFrame={localFrame} fps={fps} />}
 
-        {/* Foreground table / counter / blanket occlusion */}
-        <Foreground2D kind={scene.backdrop} />
+            {scene.actors.map((act) => {
+              const spec = charMap[act.id];
+              if (!spec) return null;
+              return (
+                <Character2D
+                  key={act.id}
+                  spec={spec}
+                  state={act}
+                  frame={frame}
+                  fps={fps}
+                  isSpeakingNow={isSpeakingNow}
+                />
+              );
+            })}
+          </svg>
+        )}
 
-        {/* Top-layer visual gags (thought bubble & phone close-up above table) */}
+        {/* Foreground table / counter / blanket occlusion (skipped for custom full-scene art) */}
+        {!hasCustomBg && !scene.hideForeground && scene.backdrop !== 'custom' && (
+          <Foreground2D kind={scene.backdrop} />
+        )}
+
+        {/* Top-layer visual gags (thought bubble & phone close-up above scene) */}
         {(scene.thought || scene.phonePopup) && (
           <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: 'absolute', inset: 0 }}>
             {scene.thought && <ThoughtBubble spec={scene.thought} localFrame={localFrame} fps={fps} />}

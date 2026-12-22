@@ -1,0 +1,153 @@
+{
+  "slug": "v52_gece_vapuru_b1",
+  "series_tag": "BÖLÜM 1 / 2",
+  "title": "Son Gece Vapurunda Unutulan Kırmızı Valiz ve Sarı Şemsiyeli Kadın! (Bölüm 1)",
+  "mp4_name": "AKILALMAZ_v52_Gece_Vapuru_Valiz_Bolum1.mp4",
+  "tts_provider": "gemini",
+  "gemini_voice": "tr-tr-storyteller-1",
+  "gemini_style": "warm, atmospheric Istanbul Turkish storyteller, brisk YouTube Shorts pacing, cinematic midnight mystery",
+  "stability": 0.48,
+  "mood": "mystery_comedy",
+  "music_seed": 52,
+  "tail_pad": 1.1,
+  "youtube_title": "Son Gece Vapurunda Unutulan Kırmızı Valizden Çıkan Not Herkesi Şoke Etti! ⛴️🧳 (Bölüm 1) #shorts",
+  "youtube_desc": "Yağmurlu bir İstanbul gecesinde son Boğaz vapurunda boş bir bankta kırmızı deri bir valiz unutuldu! Vapur çaycısı Hasan Abi sapındaki pirinç etikete bağlı notu okuyunca dondu kaldı: 'Kadıköy İskelesi'nde sarı şemsiyeli kadına ver!'\n\nDevamı yarın Bölüm 2'de!\n\n#Shorts #gizem #hikaye #istanbul #animasyon",
+  "ig_caption": "İstanbul vapurlarına ve gece hikâyelerine bayılan o arkadaşına gönder ⛴️👇\n\nSon gece vapurunda unutulan kırmızı deri valizin üstünde tek bir not vardı: 'Kadıköy İskelesi'nde sarı şemsiyeli kadına ver!' Hasan Abi yağmurun altında iskeleye inince sokak lambasının altında bir gölge döndü. Final yarın Bölüm 2'de!\n\n#gizem #hikaye #istanbul #animasyon",
+  "cover_title": "UNUTULAN KIRMIZI VALİZ!",
+  "flow_prompt": "Warm retro 2D Turkish storybook illustration of rainy midnight Istanbul Bosphorus ferry pier with vintage white ferry and solitary red leather suitcase on wooden bench.",
+  "script_v4": "Yağmurlu bir gecede son İstanbul vapurunda kırmızı bir valiz bulsan ne yapardın? Vapur çaycısı Hasan Abi, tüm yolcular indikten sonra boş kamarada o eski kırmızı valizi gördü! Sapına bağlı pirinç etiketin altında ıslak bir not duruyordu: “Bu valizi Kadıköy İskelesi'nde sarı şemsiyeli kadına ver, <short pause> yoksa otuz iki yıllık emek boşa gider!” Hasan Abi elindeki çayı bıraktı, valizi kapıp yağmurun altında iskeleye koştu! Saat tam gece yarısıydı. Sisli sokak lambasının altında elinde parlak sarı şemsiyeyle duran bir kadın yavaşça arkasına döndü! O kadının kim olduğunu yarın ikinci bölümde öğreneceksin!",
+  "characters": [
+    {
+      "id": "hasan",
+      "name": "Hasan Abi",
+      "skin": "#e5b896",
+      "hairStyle": "short",
+      "hairColor": "#6d6862",
+      "outfitColor": "#2d4363",
+      "outfitAccent": "#f0e6cc",
+      "outfitPattern": "vest",
+      "collarColor": "#f4ebd4",
+      "mustache": true
+    },
+    {
+      "id": "leyla",
+      "name": "Leyla Hanım",
+      "skin": "#f0c6a8",
+      "hairStyle": "bun",
+      "hairColor": "#8c8279",
+      "outfitColor": "#c99b42",
+      "outfitAccent": "#f4ebd4",
+      "outfitPattern": "solid",
+      "collarColor": "#f4ebd4",
+      "earrings": true
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "note": "Hook: Yağmurlu gece İstanbul vapur iskelesi (özel illüstrasyon)",
+      "backdrop": "vapur_iskele",
+      "bgImage": "files/v52_gece_vapuru_b1/work/bg_s0.jpg",
+      "atmosphere": "rain",
+      "camZoomA": 1.02,
+      "camZoomB": 1.12,
+      "actors": []
+    },
+    {
+      "id": "s1",
+      "note": "Vapur kamarasında Hasan Abi valizi buluyor (özel illüstrasyon)",
+      "anchor": "Vapur çaycısı Hasan",
+      "fallback_frac": 0.19,
+      "backdrop": "vapur_kamarasi",
+      "bgImage": "files/v52_gece_vapuru_b1/work/bg_s1.jpg",
+      "atmosphere": "steam",
+      "camZoomA": 1.0,
+      "camZoomB": 1.1,
+      "flash": true,
+      "actors": []
+    },
+    {
+      "id": "s2",
+      "note": "Vapur masasında pirinç etiket ve gizemli not",
+      "anchor": "Sapına bağlı pirinç",
+      "fallback_frac": 0.39,
+      "backdrop": "vapur_masa",
+      "atmosphere": "night_glow",
+      "camZoomA": 1.0,
+      "camZoomB": 1.07,
+      "flash": true,
+      "phonePopup": {
+        "header": "KIRMIZI VALİZ NOTU",
+        "message": "Kadıköy İskelesi'nde\nsarı şemsiyeli kadına ver,\nyoksa 32 yıllık emek gider!",
+        "sub": "Son Gece Vapuru · 00:00",
+        "accent": "#b83b2c"
+      },
+      "actors": []
+    },
+    {
+      "id": "s3",
+      "note": "Hasan Abi yağmurda Kadıköy İskelesi'ne koşuyor",
+      "anchor": "Hasan Abi elindeki",
+      "fallback_frac": 0.62,
+      "backdrop": "kadikoy_gece",
+      "atmosphere": "rain",
+      "camZoomA": 1.02,
+      "camZoomB": 1.09,
+      "flash": true,
+      "gauge": {
+        "label": "GİZEM SKALASI",
+        "from": 0.35,
+        "to": 0.98,
+        "x": 540,
+        "y": 265,
+        "scale": 0.96
+      },
+      "actors": [
+        {
+          "id": "hasan",
+          "x": 380,
+          "y": 1220,
+          "scale": 1.04,
+          "expression": "shock",
+          "look": "right",
+          "talking": true,
+          "sweat": true
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "note": "Cliffhanger: Sarı şemsiyeli kadın dönüyor!",
+      "anchor": "Sisli sokak lambasının",
+      "fallback_frac": 0.8,
+      "backdrop": "kadikoy_gece",
+      "atmosphere": "night_glow",
+      "camZoomA": 1.04,
+      "camZoomB": 1.12,
+      "flash": true,
+      "cliffhanger": {
+        "badge": "DEVAMI YARIN · BÖLÜM 2",
+        "title": "SARI ŞEMSİYELİ KADIN KİMDİ?!",
+        "sub": "32 yıllık valizin sırrı yarın!"
+      },
+      "actors": [
+        {
+          "id": "hasan",
+          "x": 300,
+          "y": 1230,
+          "scale": 1.0,
+          "expression": "shock",
+          "look": "right"
+        },
+        {
+          "id": "leyla",
+          "x": 780,
+          "y": 1220,
+          "scale": 1.02,
+          "expression": "neutral",
+          "look": "left"
+        }
+      ]
+    }
+  ]
+}

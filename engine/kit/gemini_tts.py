@@ -175,19 +175,35 @@ def synthesize_gemini(
             "speech_config": speech_config,
         },
     }
-    resp = requests.post(
-        f"{API_BASE}/interactions",
-        headers={
-            "x-goog-api-key": api_key,
-            "Content-Type": "application/json",
-        },
-        json=payload,
-        timeout=180,
-    )
-    if resp.status_code != 200:
-        raise RuntimeError(f"Gemini TTS HTTP {resp.status_code}: {resp.text[:800]}")
-    audio_b64 = _extract_audio_b64(resp.json())
-    out_wav.write_bytes(base64.b64decode(audio_b64))
+    import time
+    models_to_try = [model]
+    if model == "gemini-3.8-flash-tts":
+        models_to_try.append("gemini-3.8-flash-lite-tts")
+    last_err = ""
+    for mdl in models_to_try:
+        payload["model"] = mdl
+        for attempt in range(3):
+            resp = requests.post(
+                f"{API_BASE}/interactions",
+                headers={
+                    "x-goog-api-key": api_key,
+                    "Content-Type": "application/json",
+                },
+                json=payload,
+                timeout=180,
+            )
+            if resp.status_code == 200:
+                audio_b64 = _extract_audio_b64(resp.json())
+                out_wav.write_bytes(base64.b64decode(audio_b64))
+                return
+            last_err = f"Gemini TTS ({mdl}) HTTP {resp.status_code}: {resp.text[:500]}"
+            if resp.status_code in (429, 500, 502, 503, 504):
+                wait_s = 3 * (attempt + 1)
+                print(f"[gemini_tts] {mdl} HTTP {resp.status_code}, retrying in {wait_s}s...", flush=True)
+                time.sleep(wait_s)
+                continue
+            raise RuntimeError(last_err)
+    raise RuntimeError(last_err)
 
 
 def main():

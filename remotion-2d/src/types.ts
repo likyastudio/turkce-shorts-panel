@@ -80,7 +80,23 @@ export interface PhonePopupSpec {
   accent?: string;
 }
 
-export type BackdropKind = 'mutfak' | 'salon' | 'koridor' | 'apartman' | 'yatak_odasi';
+export type BackdropKind =
+  | 'mutfak'
+  | 'salon'
+  | 'koridor'
+  | 'apartman'
+  | 'yatak_odasi'
+  | 'vapur_iskele'
+  | 'vapur_kamarasi'
+  | 'vapur_masa'
+  | 'kadikoy_gece'
+  | 'cay_bahcesi'
+  | 'asansor'
+  | 'balkon'
+  | 'komurluk'
+  | 'custom';
+
+export type AtmosphereKind = 'none' | 'dust' | 'night_glow' | 'steam' | 'sunbeams' | 'rain' | 'sparkles';
 
 export interface SceneSpec {
   id: string;
@@ -90,6 +106,9 @@ export interface SceneSpec {
   t0: number;
   t1: number;
   backdrop: BackdropKind;
+  bgImage?: string;
+  atmosphere?: AtmosphereKind;
+  hideForeground?: boolean;
   camZoomA?: number;
   camZoomB?: number;
   camX_A?: number;

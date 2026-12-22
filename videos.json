@@ -1245,6 +1245,174 @@
     "duration": 47.77
   },
   {
+    "slug": "v46_asansor_kat3_b1",
+    "title": "Gece 01:00'de Kimsenin Yaşamadığı 3. Katta Kendiliğinden Açılan Asansör! (Bölüm 1)",
+    "status": "Hazır",
+    "script": "Her gece tam sıfır birde asansör boş bir katta durup kapıyı açsa ne yapardın? Yeni taşınan Kerem ve Seda, üç gece üst üste aynı tıkırtıyla uyandı! Asansör iki yıldır boş olan üçüncü katta duruyor, kapısı usulca açılıyor ama içeriden kimse inmiyordu! Sabah kapıcı Cemal Amca güldü: “Evladım o katta kedi bile yaşamıyor, elektrik tesisatı sağlam!” Kerem ikna olmadı! Dördüncü gece saat sıfır sıfır elli dokuzda feneri alıp kapı aralığından nöbete yattılar. Tam sıfır birde asansör yine durdu! Kapı açıldı ve içeriden karanlığa küçük bir gölge fırladı! O gölgenin kim olduğunu yarın ikinci bölümde göreceksin!",
+    "meta": {
+      "youtube": {
+        "title": "Asansör Her Gece 01:00'de Boş 3. Katta Durup Kapıyı Açıyordu! 🛗👀 (Bölüm 1) #shorts",
+        "description": "Yeni taşınan Kerem ve Seda, her gece tam 01:00'de apartman asansörünün kimsenin yaşamadığı 3. katta durup kapısını açtığını fark etti! Yönetici 'Düğme sağlam, o kat iki yıldır boş' deyince ikili feneri alıp nöbete yattı...\n\nDevamı yarın Bölüm 2'de!\n\n#Shorts #gizem #hikaye #apartman #animasyon"
+      },
+      "instagram": {
+        "caption": "Apartmandaki en ufak sese anında kapı deliğine koşan o arkadaşına gönder 👇\n\nKerem ve Seda'nın apartmanında asansör her gece tam 01:00'de iki yıldır boş olan 3. katta durup kapısını açıyordu! Fenerle dışarı çıktıklarında gördükleri şey kanlarını dondurdu. Final yarın Bölüm 2'de!\n\n#gizem #hikaye #animasyon #apartman"
+      },
+      "cover_title": "BOŞ 3. KATTA DURAN ASANSÖR!",
+      "flow_prompt": "Warm retro 2D Turkish storybook cartoon illustration in 9:16 vertical, thick dark-brown outlines, vintage hallway with open wooden-and-brass elevator glowing softly while a startled young Turkish couple in pajamas peek out with a flashlight. Clean upper 35%, zero text."
+    },
+    "words": 94,
+    "frames": 1264,
+    "voice": "files/v46_asansor_kat3_b1/work/voice.mp3",
+    "qa": "files/v46_asansor_kat3_b1/out/qa_sheet.jpg",
+    "video": "files/v46_asansor_kat3_b1/out/AKILALMAZ_v46_Asansor_Kat3_Bolum1.mp4",
+    "fileName": "AKILALMAZ_v46_Asansor_Kat3_Bolum1.mp4",
+    "sizeMB": 11.42,
+    "updated": "2026-12-22T12:13:52.262527+00:00",
+    "width": 1080,
+    "height": 1920,
+    "duration": 42.13
+  },
+  {
+    "slug": "v47_asansor_kat3_b2",
+    "title": "Gece 01:00'de Asansörü Çağıran Gölgenin Kim Olduğu Ortaya Çıktı! (Bölüm 2 Final)",
+    "status": "Hazır",
+    "script": "Dün Kerem ve Seda, gece sıfır birde boş üçüncü katta açılan asansörden fırlayan küçük gölgeyi görmüştü! Kerem feneri koridora tuttuğu an ikisi de kahkahaya boğuldu! Karşılarında arka ayakları üstüne kalkmış, patisiyle asansör düğmesine basan apartmanın tombul turuncu kedisi duruyordu! Meğer kapıcı Cemal Amca her gece sıfır birde kazan dairesini kontrol ederken kedi de sıcak kalorifer borusunun yanına çıkmak için asansöre binmeyi öğrenmiş! Cemal Amca gülerek ekledi: “Adı Asansör Paşa, üçüncü kat sıcak diye hep orada iner!” Şüphe skalası sıfıra indi, kediye hemen mama kondu! Yeni iki bölümlük gizem yarın başlıyor!",
+    "meta": {
+      "youtube": {
+        "title": "Boş 3. Katta Asansörü Her Gece Çağıran Meğer Oymuş! 🐱😂 (Bölüm 2) #shorts",
+        "description": "Dünkü bölümde Kerem ve Seda, gece 01:00'de boş 3. katta açılan asansörden fırlayan küçük gölgeyi görmüştü! Feneri tuttuklarında tüm apartmanı kahkahaya boğan gerçek ortaya çıktı!\n\nYarın yepyeni 2 bölümlük gizem başlıyor!\n\n#Shorts #hikaye #komedi #kedi #animasyon"
+      },
+      "instagram": {
+        "caption": "Dünkü 1. bölümü gönderdiğin arkadaşına finali de gönder 😂👇\n\nGece 01:00'de iki yıldır boş olan 3. katta asansör düğmesine basıp kapıyı açtıran gizemli misafir meğer apartmanın turuncu tekir kedisiymiş! Kalorifer borusunun sıcaklığını keşfedince kendine özel gece servisi kurmuş.\n\n#hikaye #komedi #animasyon #kedi"
+      },
+      "cover_title": "ASANSÖRÜ ÇAĞIRAN DEV SÜRPRİZ!",
+      "flow_prompt": "Warm retro 2D Turkish storybook cartoon illustration in 9:16 vertical, thick dark-brown outlines, cheeky orange tabby cat reaching up to press an elevator button while a laughing young Turkish couple in pajamas and a chuckling elderly janitor watch in delight. Clean upper 35%, zero text."
+    },
+    "words": 90,
+    "frames": 1134,
+    "voice": "files/v47_asansor_kat3_b2/work/voice.mp3",
+    "qa": "files/v47_asansor_kat3_b2/out/qa_sheet.jpg",
+    "video": "files/v47_asansor_kat3_b2/out/AKILALMAZ_v47_Asansor_Kat3_Bolum2.mp4",
+    "fileName": "AKILALMAZ_v47_Asansor_Kat3_Bolum2.mp4",
+    "sizeMB": 11.76,
+    "updated": "2026-12-22T12:14:00.308317+00:00",
+    "width": 1080,
+    "height": 1920,
+    "duration": 37.8
+  },
+  {
+    "slug": "v48_mandal_not_b1",
+    "title": "Üst Balkondan Her Sabah 08:15'te Düşen Şifreli Mandalların Sırrı! (Bölüm 1)",
+    "status": "Hazır",
+    "script": "Üst balkondan her sabah tam sekiz on beşte önüne notlu bir mandal düşse ne düşünürdün? Emekli öğretmen Aysel Hanım, dört gün üst üste aynı garip olayı yaşadı! İlk günkü mandalda sadece “Sıcak”, ikinci gün “Susam”, üçüncü gün “Çay”, dördüncü günse “Dokuz” yazıyordu! Aysel Hanım gözlüğünü düzeltip dedektif moduna geçti: “Üst kata yeni taşınan üniversiteli çocuk bana şifre mi yolluyor?” Beşinci sabah saat sekiz on beşte mandal yine düştü! Bu kez notta “Kapıyı aç!” yazıyordu! Aysel Hanım heyecanla kapıya yürüdü — o şifrenin kalpleri ısıtan sırrı yarın ikinci bölümde!",
+    "meta": {
+      "youtube": {
+        "title": "Üst Balkondan Her Sabah 08:15'te Notlu Mandal Düşüyordu! 🧺✉️ (Bölüm 1) #shorts",
+        "description": "Emekli öğretmen Aysel Hanım'ın balkonuna tam 4 sabah üst üste saat 08:15'te üst kattan bir tahta mandal düştü! Her mandalın ucunda sadece tek bir kelime yazıyordu: 'Sıcak', 'Susam', 'Çay', 'Saat Dokuz'! 5. sabah yukarı çıkmaya karar verdi...\n\nDevamı yarın Bölüm 2'de!\n\n#Shorts #gizem #hikaye #komşu #animasyon"
+      },
+      "instagram": {
+        "caption": "Üst komşusuyla sürekli balkon muhabbeti yapan o arkadaşına gönder 👇\n\nEmekli öğretmen Aysel Hanım'ın balkonuna 4 gün üst üste tam 08:15'te notlu mandallar düştü! Her birinde tek bir şifreli kelime yazıyordu. 5. sabah üst katın kapısını çalınca neyle karşılaştı? Final yarın Bölüm 2'de!\n\n#gizem #hikaye #animasyon #komşu"
+      },
+      "cover_title": "HER SABAH DÜŞEN ŞİFRELİ MANDAL!",
+      "flow_prompt": "Warm retro 2D Turkish storybook cartoon illustration in 9:16 vertical, thick dark-brown outlines, retired Turkish lady teacher with glasses on a sunny balcony holding a wooden clothespin with a tiny paper note looking up at the balcony above. Clean upper 35%, zero text."
+    },
+    "words": 88,
+    "frames": 1076,
+    "voice": "files/v48_mandal_not_b1/work/voice.mp3",
+    "qa": "files/v48_mandal_not_b1/out/qa_sheet.jpg",
+    "video": "files/v48_mandal_not_b1/out/AKILALMAZ_v48_Sifreli_Mandal_Bolum1.mp4",
+    "fileName": "AKILALMAZ_v48_Sifreli_Mandal_Bolum1.mp4",
+    "sizeMB": 9.99,
+    "updated": "2026-12-22T12:14:07.298048+00:00",
+    "width": 1080,
+    "height": 1920,
+    "duration": 35.88
+  },
+  {
+    "slug": "v49_mandal_not_b2",
+    "title": "5 Günlük Mandal Şifresi Çözüldü — Kapıyı Açınca Gözleri Doldu! (Bölüm 2 Final)",
+    "status": "Hazır",
+    "script": "Dün Aysel Hanım, beşinci mandaldaki “Kapıyı aç!” notunu okuyup heyecanla kapıya yürümüştü! Kapıyı açtığında karşısında elinde dumanı tüten susamlı simitlerle üst komşusu üniversiteli Arda duruyordu! Arda utanarak gülümsedi: “Hocam, ilk gün sizden mandal istemeye çekindim; eski öğrenciniz annem de ‘Aysel Hoca bulmacaları çok sever’ deyince kahvaltı davetini şifreye çevirdim!” Aysel Hanım'ın gözleri doldu: “Sıcak, susam, çay, saat dokuz! Demek o yüzden!” O sabah çaydanlık hiç soğumadı, apartmanda yepyeni bir dostluk başladı! Yeni iki bölümlük gizem yarın başlıyor!",
+    "meta": {
+      "youtube": {
+        "title": "5 Günlük Mandal Şifresi Çözüldü — Kapıda Bekleyen Sürpriz! 🥯☕ (Bölüm 2) #shorts",
+        "description": "Dünkü bölümde emekli öğretmen Aysel Hanım, 5. sabah 'Kapıyı aç!' yazan mandalı alıp kapıya yürümüştü! Karşısında duran genç komşunun sırrı hem gülümsetti hem gözleri doldurdu!\n\nYarın yepyeni 2 bölümlük gizem başlıyor!\n\n#Shorts #hikaye #komşu #duygusal #animasyon"
+      },
+      "instagram": {
+        "caption": "Komşuluğun hâlâ ölmediğini hatırlatmak istediğin o arkadaşına gönder ☕👇\n\nAysel Hanım kapıyı açtığında karşısında elinde sıcacık susamlı simitlerle yeni taşınan üniversiteli Arda duruyordu! İlk gün balkondan düşen mandalı geri istemeye utanınca kahvaltı davetini 5 günlük bulmacaya çevirmiş.\n\n#hikaye #komşu #animasyon #duygusal"
+      },
+      "cover_title": "MANDAL ŞİFRESİNİN TATLI SIRRI!",
+      "flow_prompt": "Warm retro 2D Turkish storybook cartoon illustration in 9:16 vertical, thick dark-brown outlines, sunlit Turkish kitchen where a beaming retired lady teacher with glasses and a happy young university student laugh over warm simit and tea glasses holding a wooden clothespin. Clean upper 35%, zero text."
+    },
+    "words": 77,
+    "frames": 1110,
+    "voice": "files/v49_mandal_not_b2/work/voice.mp3",
+    "qa": "files/v49_mandal_not_b2/out/qa_sheet.jpg",
+    "video": "files/v49_mandal_not_b2/out/AKILALMAZ_v49_Sifreli_Mandal_Bolum2.mp4",
+    "fileName": "AKILALMAZ_v49_Sifreli_Mandal_Bolum2.mp4",
+    "sizeMB": 12.99,
+    "updated": "2026-12-22T12:14:14.942272+00:00",
+    "width": 1080,
+    "height": 1920,
+    "duration": 37.01
+  },
+  {
+    "slug": "v50_eski_anahtar_b1",
+    "title": "Mutfak Tadilatında Çıkan 1989 Tarihli Anahtar ve Numarasız Kömürlük Kapısı! (Bölüm 1)",
+    "status": "Hazır",
+    "script": "Mutfak dolabını sökerken arkasından kırmızı kurdeleli, bin dokuz yüz seksen dokuz tarihli bir anahtar çıksa ne yapardın? Emre ve kardeşi Defne, dedelerinin eski evinde tam bunu yaşadı! Pirinç anahtarın sapına incecik harflerle “Kömürlük” kazınmıştı. İki kardeş dedelerine haber vermeden feneri alıp bodrum kata indi! En dip köşede, otuz yedi yıldır kimsenin açmadığı numarasız ahşap bir kapı vardı. Emre anahtarı kilide soktu, tık diye döndü! Kapı gıcırdayarak açıldığında içeride tozlu bir teneke bisküvi kutusu parlıyordu! O kutudan çıkan büyük sürpriz yarın ikinci bölümde!",
+    "meta": {
+      "youtube": {
+        "title": "Mutfak Dolabının Arkasından 1989 Tarihli Kırmızı Kurdeleli Anahtar Çıktı! 🗝️👀 (Bölüm 1) #shorts",
+        "description": "Eski evlerinin mutfağını yenileyen Emre ve kardeşi Defne, alt dolabın arkasında kırmızı kurdeleli 1989 tarihli bir pirinç anahtar buldu! Üstünde tek bir kelime kazılıydı: 'KÖMÜRLÜK'. Bodruma indiklerinde numarasız eski bir kapıya uydu...\n\nDevamı yarın Bölüm 2'de!\n\n#Shorts #gizem #hikaye #nostalji #animasyon"
+      },
+      "instagram": {
+        "caption": "Eski evlerde gizli hazine aramayı seven o arkadaşına gönder 👇\n\nEmre ve Defne mutfak dolabının arkasında kırmızı kurdeleli, 1989 tarihli bir pirinç anahtar buldu! Bodrumdaki numarasız kapıya tam uyunca nefeslerini tutup içeri girdiler. İçeriden ne çıktı? Final yarın Bölüm 2'de!\n\n#gizem #hikaye #animasyon #nostalji"
+      },
+      "cover_title": "1989 TARİHLİ GİZEMLİ ANAHTAR!",
+      "flow_prompt": "Warm retro 2D Turkish storybook cartoon illustration in 9:16 vertical, thick dark-brown outlines, young Turkish man in striped sweater and his sister kneeling by an open kitchen cabinet holding a glowing vintage brass key tied with red ribbon. Clean upper 35%, zero text."
+    },
+    "words": 82,
+    "frames": 1217,
+    "voice": "files/v50_eski_anahtar_b1/work/voice.mp3",
+    "qa": "files/v50_eski_anahtar_b1/out/qa_sheet.jpg",
+    "video": "files/v50_eski_anahtar_b1/out/AKILALMAZ_v50_Eski_Anahtar_1989_Bolum1.mp4",
+    "fileName": "AKILALMAZ_v50_Eski_Anahtar_1989_Bolum1.mp4",
+    "sizeMB": 12.35,
+    "updated": "2026-12-22T12:14:22.692990+00:00",
+    "width": 1080,
+    "height": 1920,
+    "duration": 40.58
+  },
+  {
+    "slug": "v51_eski_anahtar_b2",
+    "title": "37 Yıllık Teneke Kutudan Çıkan Zaman Kapsülü Herkesi Ağlattı! (Bölüm 2 Final)",
+    "status": "Hazır",
+    "script": "Dün Emre ve Defne, seksen dokuz tarihli anahtarla bodrumdaki numarasız kapıyı açıp tozlu bir teneke kutu bulmuştu! Kapağı kaldırdıklarında altın değil; eski aile fotoğrafları, bir cep saati ve üstünde “Torunlarıma” yazan bir teyp kaseti çıktı! Tam o an kapıda dedeleri gülümseyerek belirdi: “O anahtarı otuz yedi yıl önce dolabın arkasına ben sakladım! Bir gün bu mutfağı yenilerken bulun diye!” Kaseti taktıklarında dedelerinin gençlik sesi odayı doldurdu: “İyi ki varsınız çocuklar!” İki kardeş dedelerine sarıldı, gözler doldu! Yeni iki bölümlük gizem yarın başlıyor!",
+    "meta": {
+      "youtube": {
+        "title": "1989'dan Kalma Teneke Kutuyu Açtılar — İçinden Çıkan Kaset Herkesi Ağlattı! 📼🥹 (Bölüm 2) #shorts",
+        "description": "Dünkü bölümde Emre ve Defne, 1989 tarihli anahtarla bodrumdaki numarasız kapıyı açıp tozlu bir teneke kutu bulmuştu! Kapağı açtıklarında dedelerinin 37 yıl önce onlar için hazırladığı zaman kapsülü ortaya çıktı!\n\nBöyle 2 bölümlük hikâyelerin devamı için takip etmeyi unutma!\n\n#Shorts #hikaye #nostalji #duygusal #animasyon"
+      },
+      "instagram": {
+        "caption": "Dedesini ya da babaannesini çok özleyen o arkadaşına gönder 🥹👇\n\nEmre ve Defne 1989'dan kalma teneke kutuyu açtığında içinden altın değil; dedelerinin sesini kaydettiği bir teyp kaseti, eski fotoğraflar ve 'Torunlarım bu evi yenilerken açsın' yazan bir not çıktı!\n\n#hikaye #nostalji #duygusal #animasyon"
+      },
+      "cover_title": "37 YILLIK ZAMAN KAPSÜLÜ!",
+      "flow_prompt": "Warm retro 2D Turkish storybook cartoon illustration in 9:16 vertical, thick dark-brown outlines, excited young Turkish man and his sister opening a dusty vintage tin box glowing with sepia photos, cassette tapes, and a pocket watch while their smiling gray-haired grandfather beams in the doorway. Clean upper 35%, zero text."
+    },
+    "words": 82,
+    "frames": 1201,
+    "voice": "files/v51_eski_anahtar_b2/work/voice.mp3",
+    "qa": "files/v51_eski_anahtar_b2/out/qa_sheet.jpg",
+    "video": "files/v51_eski_anahtar_b2/out/AKILALMAZ_v51_Eski_Anahtar_1989_Bolum2.mp4",
+    "fileName": "AKILALMAZ_v51_Eski_Anahtar_1989_Bolum2.mp4",
+    "sizeMB": 11.68,
+    "updated": "2026-12-22T12:14:30.187613+00:00",
+    "width": 1080,
+    "height": 1920,
+    "duration": 40.04
+  },
+  {
     "slug": "long01_1453_karadan_gemiler",
     "title": "1453: Fatih 70 Gemiyi Bir Gecede Karadan Nasıl Yürüttü?",
     "status": "Hazır",

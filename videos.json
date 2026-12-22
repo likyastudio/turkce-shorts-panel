@@ -1413,6 +1413,62 @@
     "duration": 40.04
   },
   {
+    "slug": "v52_gece_vapuru_b1",
+    "title": "Son Gece Vapurunda Unutulan Kırmızı Valiz ve Sarı Şemsiyeli Kadın! (Bölüm 1)",
+    "status": "Hazır",
+    "script": "Yağmurlu bir gecede son İstanbul vapurunda kırmızı bir valiz bulsan ne yapardın? Vapur çaycısı Hasan Abi, tüm yolcular indikten sonra boş kamarada o eski kırmızı valizi gördü! Sapına bağlı pirinç etiketin altında ıslak bir not duruyordu: “Bu valizi Kadıköy İskelesi'nde sarı şemsiyeli kadına ver, yoksa otuz iki yıllık emek boşa gider!” Hasan Abi elindeki çayı bıraktı, valizi kapıp yağmurun altında iskeleye koştu! Saat tam gece yarısıydı. Sisli sokak lambasının altında elinde parlak sarı şemsiyeyle duran bir kadın yavaşça arkasına döndü! O kadının kim olduğunu yarın ikinci bölümde öğreneceksin!",
+    "meta": {
+      "youtube": {
+        "title": "Son Gece Vapurunda Unutulan Kırmızı Valizden Çıkan Not Herkesi Şoke Etti! ⛴️🧳 (Bölüm 1) #shorts",
+        "description": "Yağmurlu bir İstanbul gecesinde son Boğaz vapurunda boş bir bankta kırmızı deri bir valiz unutuldu! Vapur çaycısı Hasan Abi sapındaki pirinç etikete bağlı notu okuyunca dondu kaldı: 'Kadıköy İskelesi'nde sarı şemsiyeli kadına ver!'\n\nDevamı yarın Bölüm 2'de!\n\n#Shorts #gizem #hikaye #istanbul #animasyon"
+      },
+      "instagram": {
+        "caption": "İstanbul vapurlarına ve gece hikâyelerine bayılan o arkadaşına gönder ⛴️👇\n\nSon gece vapurunda unutulan kırmızı deri valizin üstünde tek bir not vardı: 'Kadıköy İskelesi'nde sarı şemsiyeli kadına ver!' Hasan Abi yağmurun altında iskeleye inince sokak lambasının altında bir gölge döndü. Final yarın Bölüm 2'de!\n\n#gizem #hikaye #istanbul #animasyon"
+      },
+      "cover_title": "UNUTULAN KIRMIZI VALİZ!",
+      "flow_prompt": "Warm retro 2D Turkish storybook illustration of rainy midnight Istanbul Bosphorus ferry pier with vintage white ferry and solitary red leather suitcase on wooden bench."
+    },
+    "words": 88,
+    "frames": 1313,
+    "voice": "files/v52_gece_vapuru_b1/work/voice.mp3",
+    "qa": "files/v52_gece_vapuru_b1/out/qa_sheet.jpg",
+    "video": "files/v52_gece_vapuru_b1/out/AKILALMAZ_v52_Gece_Vapuru_Valiz_Bolum1.mp4",
+    "fileName": "AKILALMAZ_v52_Gece_Vapuru_Valiz_Bolum1.mp4",
+    "sizeMB": 15.31,
+    "updated": "2026-12-22T13:19:01.953154+00:00",
+    "width": 1080,
+    "height": 1920,
+    "duration": 43.77
+  },
+  {
+    "slug": "v53_gece_vapuru_b2",
+    "title": "Kırmızı Valizden Çıkan 32 Yıllık Keman ve Boğaz Sırrı! (Bölüm 2 Final)",
+    "status": "Hazır",
+    "script": "Dün vapur çaycısı Hasan Abi, son gece vapurunda unutulan kırmızı valizi Kadıköy İskelesi'ndeki sarı şemsiyeli kadına yetiştirmişti! Kadın titreyen ellerle valizi bankın üstünde açtı — içinden para değil, eski bir ahşap keman ve bin dokuz yüz doksan dört tarihli bir vapur bileti çıktı! Leyla Hanım gülümseyerek anlattı: “Eşimle otuz iki yıl önce tam bu gece vapurunda o keman çalarken tanıştık! Yıl dönümümüz için gizlice sürpriz hazırlamış ama telaştan vapurda unutmuş!” Ertesi sabah Boğaz kenarında üçü birlikte sıcacık çay içti, keman yeniden çaldı! Yeni hikâyemiz yarın başlıyor!",
+    "meta": {
+      "youtube": {
+        "title": "Kırmızı Valiz Kadıköy İskelesi'nde Açıldı — İçinden Çıkan Şey Ağlattı! 🎻🥹 (Bölüm 2) #shorts",
+        "description": "Dünkü bölümde vapur çaycısı Hasan Abi, son gece vapurunda unutulan kırmızı valizi yağmur altında Kadıköy İskelesi'ndeki sarı şemsiyeli kadına yetiştirmişti! Valiz açılınca içinden çıkan 32 yıllık hatıra herkesin gözlerini doldurdu!\n\n#Shorts #hikaye #istanbul #duygusal #animasyon"
+      },
+      "instagram": {
+        "caption": "Dünkü 1. bölümü gönderdiğin o arkadaşına finali de gönder 🎻👇\n\nKırmızı valiz açıldığında içinden para değil; 1994'te tam o vapurda tanışan müzisyen bir çiftin ilk kemanı, solmuş konser afişi ve '32. yılımız kutlu olsun' notu çıktı!\n\n#hikaye #istanbul #duygusal #animasyon"
+      },
+      "cover_title": "32 YILLIK VAPUR SIRRI!",
+      "flow_prompt": "Warm retro 2D Turkish storybook illustration inside an Istanbul ferry cabin with warm lamps and red suitcase."
+    },
+    "words": 86,
+    "frames": 1164,
+    "voice": "files/v53_gece_vapuru_b2/work/voice.mp3",
+    "qa": "files/v53_gece_vapuru_b2/out/qa_sheet.jpg",
+    "video": "files/v53_gece_vapuru_b2/out/AKILALMAZ_v53_Gece_Vapuru_Valiz_Bolum2.mp4",
+    "fileName": "AKILALMAZ_v53_Gece_Vapuru_Valiz_Bolum2.mp4",
+    "sizeMB": 13.2,
+    "updated": "2026-12-22T13:19:19.532995+00:00",
+    "width": 1080,
+    "height": 1920,
+    "duration": 38.8
+  },
+  {
     "slug": "long01_1453_karadan_gemiler",
     "title": "1453: Fatih 70 Gemiyi Bir Gecede Karadan Nasıl Yürüttü?",
     "status": "Hazır",
